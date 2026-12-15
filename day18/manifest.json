@@ -1,0 +1,3567 @@
+{
+ "level": "b2",
+ "day": 18,
+ "count": 36,
+ "format": "mp3 mono 24kHz 64kbps",
+ "slowRatioMethod": null,
+ "slowRatioNote": null,
+ "timeline": {
+  "video_sec": 367.733333,
+  "audio_sec": 367.766009,
+  "intro_end_sec": 15.201,
+  "first_outro_sound_sec": 351.988,
+  "timelineAudioSec": 367.767,
+  "note": "video_sec and audio_sec are the measured 1080 streams; timelineAudioSec is the rendered timeline length"
+ },
+ "encode": {
+  "videoSlicing": {
+   "1080.mp4": {
+    "chunkFrames": 900,
+    "chunkCount": 13,
+    "frameCounts": [
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     232
+    ],
+    "totalFrames": 11032,
+    "basis": "render chunks out/part_*.mp4 concatenated with -c copy"
+   },
+   "720.mp4": {
+    "chunkFrames": 1400,
+    "chunkCount": 8,
+    "frameCounts": [
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1232
+    ],
+    "totalFrames": 11032,
+    "basis": "encode slices out/seg/720_s*.mp4 concatenated with -c copy"
+   },
+   "480.mp4": {
+    "chunkFrames": 1400,
+    "chunkCount": 8,
+    "frameCounts": [
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1232
+    ],
+    "totalFrames": 11032,
+    "basis": "encode slices out/seg/480_s*.mp4 concatenated with -c copy"
+   }
+  },
+  "videoSlicingNote": "measured per rendition from the files the encoder produced, not from a constant: the 1080 is the render chunks concatenated with -c copy, and the 720 and 480 are the encode slices concatenated with -c copy",
+  "x264": {
+   "720.mp4": "preset medium, crf 21, scale 720:1280, aac 96k",
+   "480.mp4": "preset medium, crf 23, scale 480:854, aac 96k (raised from the 80k default after the 80k encode overshot the true-peak gate; video untouched)"
+  },
+  "audioSource": "out/mix44.pcm remuxed into each rendition (never the 1080 master audio)",
+  "audioBitratesShipped": {
+   "1080.mp4": 129622,
+   "720.mp4": 98796,
+   "480.mp4": 98796
+  },
+  "audioBitrateSettings": {
+   "1080.mp4": "128k",
+   "720.mp4": "96k",
+   "480.mp4": "96k"
+  },
+  "audioBitrateSettingsNote": "the AAC encoder setting used for each rendition; the measured stream rate above is the average ffprobe reports for the shipped file and is not the setting",
+  "audioBitrateNote": "default audio bitrates: 1080 128k, 720 96k, 480 80k; the encoder settings actually used are in audioBitrateSettings and the measured average stream rates are in audioBitratesShipped, which is not the setting; raised above the default on 480.mp4 (96k encoder setting from the same PCM mix instead of the default 80k, because the default bitrate overshot the true-peak gate on this material). The overshoot figure was measured by the build side on the superseded default-bitrate encode; it was not reproduced by the partner side and that file no longer exists."
+ },
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "es-b2-day18-s01",
+   "es": "Antes de empezar, veamos los números del trimestre y lo que proponemos después.",
+   "ar": "قبل أن نبدأ، لننظر في أرقام الربع وفي ما نقترحه بعده.",
+   "bytes": 71853,
+   "start_sec": 16.151,
+   "speech_end_sec": 20.74,
+   "cue_start_sec": 16.151,
+   "cue_end_sec": 25.04,
+   "line_audio_start_sec": 16.151,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "es-b2-day18-s02",
+   "es": "De acuerdo, aunque te aviso de que el equipo está cansado de tantos cambios seguidos.",
+   "ar": "حسنًا، لكنني أنبهك إلى أن الفريق تعب من كثرة التغييرات المتتالية.",
+   "bytes": 70125,
+   "start_sec": 25.19,
+   "speech_end_sec": 29.558,
+   "cue_start_sec": 25.19,
+   "cue_end_sec": 33.858,
+   "line_audio_start_sec": 25.19,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "es-b2-day18-s03",
+   "es": "Lo entiendo. Conviene que lo hablemos hoy, porque el plazo de la propuesta acaba el viernes.",
+   "ar": "أتفهم ذلك. والأفضل أن نتحدث فيه اليوم، لأن موعد تقديم المقترح ينتهي يوم الجمعة.",
+   "bytes": 76269,
+   "start_sec": 34.008,
+   "speech_end_sec": 39.158,
+   "cue_start_sec": 34.008,
+   "cue_end_sec": 43.458,
+   "line_audio_start_sec": 34.008,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "es-b2-day18-s04",
+   "es": "Es importante que nadie se entere por un correo de algo que le afecta directamente.",
+   "ar": "من المهم ألا يعرف أحد من رسالة إلكترونية أمرًا يمسه مباشرة.",
+   "bytes": 70701,
+   "start_sec": 43.608,
+   "speech_end_sec": 48.062,
+   "cue_start_sec": 43.608,
+   "cue_end_sec": 52.362,
+   "line_audio_start_sec": 43.608,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "es-b2-day18-s05",
+   "es": "Estoy de acuerdo. Por eso he llamado a esta reunión y no he mandado nada escrito.",
+   "ar": "أوافق. لذلك دعوت إلى هذا الاجتماع ولم أرسل شيئًا مكتوبًا بعد.",
+   "bytes": 69357,
+   "start_sec": 52.512,
+   "speech_end_sec": 56.794,
+   "cue_start_sec": 52.512,
+   "cue_end_sec": 61.094,
+   "line_audio_start_sec": 52.512,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "es-b2-day18-s06",
+   "es": "Bien. Entonces dime qué propones, y te diré qué parte me convence y qué parte no.",
+   "ar": "طيب. قل لي إذن ما تقترحه، وأنا أقول لك أي جزء يقنعني وأي جزء لا.",
+   "bytes": 77037,
+   "start_sec": 61.244,
+   "speech_end_sec": 66.491,
+   "cue_start_sec": 61.244,
+   "cue_end_sec": 70.791,
+   "line_audio_start_sec": 61.244,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "es-b2-day18-s07",
+   "es": "Propongo cambiar el horario de atención dos días y concentrar el trabajo pesado por la mañana.",
+   "ar": "أقترح تغيير ساعات الاستقبال يومين في الأسبوع وتجميع العمل الشاق في الصباح.",
+   "bytes": 78957,
+   "start_sec": 70.941,
+   "speech_end_sec": 76.414,
+   "cue_start_sec": 70.941,
+   "cue_end_sec": 80.714,
+   "line_audio_start_sec": 70.941,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "es-b2-day18-s08",
+   "es": "Eso tiene sentido, aunque me preocupa que los clientes de la tarde se quejen otra vez.",
+   "ar": "هذا منطقي، وإن كان يقلقني أن يشكو عملاء الفترة المسائية مرة أخرى.",
+   "bytes": 71661,
+   "start_sec": 80.864,
+   "speech_end_sec": 85.437,
+   "cue_start_sec": 80.864,
+   "cue_end_sec": 89.737,
+   "line_audio_start_sec": 80.864,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "es-b2-day18-s09",
+   "es": "Puede pasar, pero conviene que probemos un mes antes de decidir si se queda o no.",
+   "ar": "قد يحدث ذلك، لكن الأفضل أن نجرّب شهرًا قبل أن نقرر الإبقاء عليه أو تركه.",
+   "bytes": 77229,
+   "start_sec": 89.887,
+   "speech_end_sec": 95.161,
+   "cue_start_sec": 89.887,
+   "cue_end_sec": 99.461,
+   "line_audio_start_sec": 89.887,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "es-b2-day18-s10",
+   "es": "Si lo probamos, quiero que quede claro cómo lo medimos y quién lo revisa.",
+   "ar": "إن جرّبناه، أريد أن يكون واضحًا كيف نقيسه ومن يراجعه.",
+   "bytes": 69165,
+   "start_sec": 99.611,
+   "speech_end_sec": 103.87,
+   "cue_start_sec": 99.611,
+   "cue_end_sec": 108.17,
+   "line_audio_start_sec": 99.611,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "es-b2-day18-s11",
+   "es": "Yo lo mido: número de quejas, tiempo de respuesta y horas extra del equipo.",
+   "ar": "أنا أقيسه: عدد الشكاوى، وزمن الاستجابة، وساعات العمل الإضافية للفريق.",
+   "bytes": 84141,
+   "start_sec": 108.32,
+   "speech_end_sec": 114.453,
+   "cue_start_sec": 108.32,
+   "cue_end_sec": 118.753,
+   "line_audio_start_sec": 108.32,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "es-b2-day18-s12",
+   "es": "Vale. Y si los números salen mal, ¿volvemos atrás sin discutirlo otra vez?",
+   "ar": "حسنًا. وإن جاءت الأرقام سيئة، هل نعود إلى ما كنا عليه دون جدال جديد؟",
+   "bytes": 70701,
+   "start_sec": 118.903,
+   "speech_end_sec": 123.346,
+   "cue_start_sec": 118.903,
+   "cue_end_sec": 127.646,
+   "line_audio_start_sec": 118.903,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "es-b2-day18-s13",
+   "es": "Sí, si el acuerdo está escrito antes, no hay discusión después. ¿Te parece justo?",
+   "ar": "نعم، إن كان الاتفاق مكتوبًا من قبل، فلا جدال بعده. أترى ذلك منصفًا؟",
+   "bytes": 77037,
+   "start_sec": 127.796,
+   "speech_end_sec": 133.027,
+   "cue_start_sec": 127.796,
+   "cue_end_sec": 137.327,
+   "line_audio_start_sec": 127.796,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "es-b2-day18-s14",
+   "es": "Me parece justo, siempre que no se cambie la regla a mitad del mes.",
+   "ar": "منصف، بشرط ألا تتغير القاعدة في منتصف الشهر.",
+   "bytes": 59757,
+   "start_sec": 137.477,
+   "speech_end_sec": 140.568,
+   "cue_start_sec": 137.477,
+   "cue_end_sec": 144.868,
+   "line_audio_start_sec": 137.477,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "es-b2-day18-s15",
+   "es": "No se cambiará. Y para que nadie se sienta engañado, que lo firme el equipo entero.",
+   "ar": "لن تتغير. وحتى لا يشعر أحد بأنه خُدع، فليوقّع الفريق كله على المقترح.",
+   "bytes": 76653,
+   "start_sec": 145.018,
+   "speech_end_sec": 150.201,
+   "cue_start_sec": 145.018,
+   "cue_end_sec": 154.501,
+   "line_audio_start_sec": 145.018,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "es-b2-day18-s16",
+   "es": "Eso es mucho pedir. Hay gente que no quiere firmar nada que venga de la dirección.",
+   "ar": "هذا كثير. هناك من لا يريد أن يوقّع أي شيء يأتي من الإدارة.",
+   "bytes": 79917,
+   "start_sec": 154.651,
+   "speech_end_sec": 160.256,
+   "cue_start_sec": 154.651,
+   "cue_end_sec": 164.556,
+   "line_audio_start_sec": 154.651,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "es-b2-day18-s17",
+   "es": "Entonces que lo proponga el equipo y no la dirección. Yo solo pongo los datos.",
+   "ar": "إذن فليقترحه الفريق لا الإدارة. أنا أضع الأرقام فقط.",
+   "bytes": 77421,
+   "start_sec": 164.706,
+   "speech_end_sec": 169.998,
+   "cue_start_sec": 164.706,
+   "cue_end_sec": 174.298,
+   "line_audio_start_sec": 164.706,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "es-b2-day18-s18",
+   "es": "Eso cambia las cosas, y te agradezco que lo plantees así y no al revés.",
+   "ar": "هذا يغيّر الأمر، وأشكرك لأنك طرحته بهذا الشكل لا على العكس.",
+   "bytes": 66861,
+   "start_sec": 174.448,
+   "speech_end_sec": 178.412,
+   "cue_start_sec": 174.448,
+   "cue_end_sec": 182.712,
+   "line_audio_start_sec": 174.448,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "es-b2-day18-s19",
+   "es": "No quiero ganar la discusión, quiero que el cambio funcione y dure más de dos semanas.",
+   "ar": "لا أريد أن أكسب الجدال، أريد أن ينجح التغيير ويستمر أكثر من أسبوعين.",
+   "bytes": 74733,
+   "start_sec": 182.862,
+   "speech_end_sec": 187.808,
+   "cue_start_sec": 182.862,
+   "cue_end_sec": 192.108,
+   "line_audio_start_sec": 182.862,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "es-b2-day18-s20",
+   "es": "Lo sé. Aun así, hay dos personas que se van a sentir señaladas con esto.",
+   "ar": "أعرف. ومع ذلك، هناك شخصان سيشعران بأن الأمر موجّه إليهما.",
+   "bytes": 72429,
+   "start_sec": 192.258,
+   "speech_end_sec": 196.919,
+   "cue_start_sec": 192.258,
+   "cue_end_sec": 201.219,
+   "line_audio_start_sec": 192.258,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 21,
+   "file": "day18-line021.mp3",
+   "sentence_id": "es-b2-day18-s21",
+   "es": "Hablemos con ellas antes de anunciarlo, y escuchemos qué proponen ellas mismas.",
+   "ar": "لنتحدث معهما قبل الإعلان، ولنسمع ما تقترحانه هما.",
+   "bytes": 72237,
+   "start_sec": 201.369,
+   "speech_end_sec": 206.005,
+   "cue_start_sec": 201.369,
+   "cue_end_sec": 210.305,
+   "line_audio_start_sec": 201.369,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 22,
+   "file": "day18-line022.mp3",
+   "sentence_id": "es-b2-day18-s22",
+   "es": "Me parece bien, aunque dudo que quieran proponer nada en una reunión con nosotros dos.",
+   "ar": "أرى ذلك حسنًا، وإن كنت أشك في أنهما سيقترحان شيئًا في اجتماع معنا نحن الاثنين.",
+   "bytes": 78957,
+   "start_sec": 210.455,
+   "speech_end_sec": 215.928,
+   "cue_start_sec": 210.455,
+   "cue_end_sec": 220.228,
+   "line_audio_start_sec": 210.455,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 23,
+   "file": "day18-line023.mp3",
+   "sentence_id": "es-b2-day18-s23",
+   "es": "Entonces que la prepare alguien de su turno, y que la presenten ellos el jueves.",
+   "ar": "إذن فليُعدّ المقترح أحد من نوبتهما، وليقدّماه هما يوم الخميس.",
+   "bytes": 68973,
+   "start_sec": 220.378,
+   "speech_end_sec": 224.602,
+   "cue_start_sec": 220.378,
+   "cue_end_sec": 228.902,
+   "line_audio_start_sec": 220.378,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 24,
+   "file": "day18-line024.mp3",
+   "sentence_id": "es-b2-day18-s24",
+   "es": "Eso puede funcionar. Si la presentan ellos, la propuesta no parece una orden.",
+   "ar": "هذا قد ينجح. إن قدّماه هما، لا يبدو المقترح أمرًا صادرًا.",
+   "bytes": 70317,
+   "start_sec": 229.052,
+   "speech_end_sec": 233.452,
+   "cue_start_sec": 229.052,
+   "cue_end_sec": 237.752,
+   "line_audio_start_sec": 229.052,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 25,
+   "file": "day18-line025.mp3",
+   "sentence_id": "es-b2-day18-s25",
+   "es": "Exacto. Y si sale mal, el equipo no dirá que la dirección decidió sin escuchar.",
+   "ar": "بالضبط. وإن ساءت النتيجة، لن يقول الفريق إن الإدارة قررت دون أن تسمع.",
+   "bytes": 74733,
+   "start_sec": 237.902,
+   "speech_end_sec": 242.848,
+   "cue_start_sec": 237.902,
+   "cue_end_sec": 247.148,
+   "line_audio_start_sec": 237.902,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 26,
+   "file": "day18-line026.mp3",
+   "sentence_id": "es-b2-day18-s26",
+   "es": "Bien pensado. Aun así, insisto en que necesitamos un mes entero para saber algo.",
+   "ar": "تفكير سليم. ومع ذلك، أصر على أننا نحتاج شهرًا كاملًا لنعرف شيئًا.",
+   "bytes": 78573,
+   "start_sec": 247.298,
+   "speech_end_sec": 252.733,
+   "cue_start_sec": 247.298,
+   "cue_end_sec": 257.033,
+   "line_audio_start_sec": 247.298,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 27,
+   "file": "day18-line027.mp3",
+   "sentence_id": "es-b2-day18-s27",
+   "es": "Un mes, con revisión a las dos semanas para corregir lo que no funcione.",
+   "ar": "شهرًا، مع مراجعة بعد أسبوعين لتصحيح ما لا ينجح.",
+   "bytes": 67437,
+   "start_sec": 257.183,
+   "speech_end_sec": 261.234,
+   "cue_start_sec": 257.183,
+   "cue_end_sec": 265.534,
+   "line_audio_start_sec": 257.183,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 28,
+   "file": "day18-line028.mp3",
+   "sentence_id": "es-b2-day18-s28",
+   "es": "De acuerdo. ¿Y el presupuesto? Porque cambiar horarios puede costar más de lo que parece.",
+   "ar": "حسنًا. وماذا عن الميزانية؟ لأن تغيير الساعات قد يكلف أكثر مما يبدو.",
+   "bytes": 79533,
+   "start_sec": 265.684,
+   "speech_end_sec": 271.246,
+   "cue_start_sec": 265.684,
+   "cue_end_sec": 275.546,
+   "line_audio_start_sec": 265.684,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 29,
+   "file": "day18-line029.mp3",
+   "sentence_id": "es-b2-day18-s29",
+   "es": "He mirado los números: no cuesta más, si no pagamos horas extra por la tarde.",
+   "ar": "نظرت في الأرقام: لا يكلف أكثر، إن لم ندفع ساعات إضافية في المساء.",
+   "bytes": 73197,
+   "start_sec": 275.696,
+   "speech_end_sec": 280.462,
+   "cue_start_sec": 275.696,
+   "cue_end_sec": 284.762,
+   "line_audio_start_sec": 275.696,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 30,
+   "file": "day18-line030.mp3",
+   "sentence_id": "es-b2-day18-s30",
+   "es": "Eso hay que verlo con administración, porque ellos llevan las cuentas y no nosotros.",
+   "ar": "هذا يجب أن نراه مع الشؤون الإدارية، فهي تحمل الحسابات لا نحن.",
+   "bytes": 68205,
+   "start_sec": 284.912,
+   "speech_end_sec": 289.037,
+   "cue_start_sec": 284.912,
+   "cue_end_sec": 293.337,
+   "line_audio_start_sec": 284.912,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 31,
+   "file": "day18-line031.mp3",
+   "sentence_id": "es-b2-day18-s31",
+   "es": "Hablo con ellos mañana y te mando lo que digan antes de la reunión del jueves.",
+   "ar": "أتحدث معهم غدًا وأرسل لك ما يقولونه قبل اجتماع الخميس.",
+   "bytes": 67629,
+   "start_sec": 293.487,
+   "speech_end_sec": 297.542,
+   "cue_start_sec": 293.487,
+   "cue_end_sec": 301.842,
+   "line_audio_start_sec": 293.487,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 32,
+   "file": "day18-line032.mp3",
+   "sentence_id": "es-b2-day18-s32",
+   "es": "Perfecto. Y una última cosa: que nadie se entere de esto por un mensaje suelto.",
+   "ar": "ممتاز. وأمر أخير: ألا يعرف أحد بهذا من رسالة منفردة.",
+   "bytes": 83949,
+   "start_sec": 301.992,
+   "speech_end_sec": 308.09,
+   "cue_start_sec": 301.992,
+   "cue_end_sec": 312.39,
+   "line_audio_start_sec": 301.992,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 33,
+   "file": "day18-line033.mp3",
+   "sentence_id": "es-b2-day18-s33",
+   "es": "Lo anunciamos todos el mismo día y con las mismas palabras, para que no haya rumores.",
+   "ar": "نعلنه كلنا في اليوم نفسه وبالكلمات نفسها، حتى لا تنتشر الشائعات.",
+   "bytes": 73773,
+   "start_sec": 312.54,
+   "speech_end_sec": 317.373,
+   "cue_start_sec": 312.54,
+   "cue_end_sec": 321.673,
+   "line_audio_start_sec": 312.54,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 34,
+   "file": "day18-line034.mp3",
+   "sentence_id": "es-b2-day18-s34",
+   "es": "Así me gusta. Si lo hacemos así, creo que la gente lo aceptará sin mucho ruido.",
+   "ar": "هكذا أحب الأمر. إن فعلناها بهذا الشكل، أظن أن الناس سيقبلونها بهدوء.",
+   "bytes": 70893,
+   "start_sec": 321.823,
+   "speech_end_sec": 326.299,
+   "cue_start_sec": 321.823,
+   "cue_end_sec": 330.599,
+   "line_audio_start_sec": 321.823,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 35,
+   "file": "day18-line035.mp3",
+   "sentence_id": "es-b2-day18-s35",
+   "es": "Gracias. Entonces quedamos: propuesta del equipo, un mes de prueba y revisión a las dos semanas.",
+   "ar": "شكرًا. إذن نتفق: مقترح من الفريق، وشهر تجربة، ومراجعة بعد أسبوعين.",
+   "bytes": 86253,
+   "start_sec": 330.749,
+   "speech_end_sec": 337.148,
+   "cue_start_sec": 330.749,
+   "cue_end_sec": 341.448,
+   "line_audio_start_sec": 330.749,
+   "tail_after_sec": 4.45,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  },
+  {
+   "line": 36,
+   "file": "day18-line036.mp3",
+   "sentence_id": "es-b2-day18-s36",
+   "es": "Quedamos. Y si funciona, el mérito es del equipo, no nuestro, que quede claro desde hoy.",
+   "ar": "نتفق. وإن نجح، فالفضل للفريق لا لنا، وليكن هذا واضحًا من اليوم.",
+   "bytes": 44589,
+   "start_sec": 341.598,
+   "speech_end_sec": 346.938,
+   "cue_start_sec": 341.598,
+   "cue_end_sec": 347.088,
+   "line_audio_start_sec": 341.598,
+   "tail_after_sec": 0.0,
+   "take1_start_sec": null,
+   "take1_end_sec": null,
+   "take2_start_sec": null,
+   "take2_end_sec": null,
+   "take3_start_sec": null,
+   "take3_end_sec": null
+  }
+ ],
+ "replacements": [],
+ "singleTakeTiming": {
+  "threshold": "max(8% of the speech-window peak, local bed peak + 6 dB)",
+  "bedPeakMethod": "renderer bed regenerated from its own pad function, scaled by the day gain, measured over the bed window recorded per line",
+  "ceiling": 1.0,
+  "reviewBelow": 0.9,
+  "movementNote": "the movement from the previous pass is threshold-only: the search region change had zero effect on every line (spanChange equals the threshold-driven change to 4 dp), because every crossing sits well inside both regions. The bed sampling interval moved from \"previous speech end .. next start, padded 1 s\" to \"speech_end + 0.300 .. cue_end\", which changed its end as well as its start, so the measured bed peak moved up on some lines and down on others. Where it fell, the bed + 6 dB threshold fell, crossings were detected later and the span lengthened; where it rose, the threshold rose and the span shortened. That is why the ratios moved in both directions.",
+  "lines": [
+   {
+    "line": 1,
+    "startSec": 16.151,
+    "speechEndSec": 20.74,
+    "cueStartSec": 16.151,
+    "cueEndSec": 25.04,
+    "intendedDur": 4.589,
+    "searchWindow": [
+     15.651,
+     21.24
+    ],
+    "thr8": 0.068428,
+    "bedWindow": [
+     21.04,
+     25.04
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.2092,
+    "ratio": 0.9172,
+    "firstSpeech": 16.4546,
+    "lastSpeech": 20.6638,
+    "headMargin": 0.3036,
+    "tailMargin": 0.0762,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      15.151,
+      21.74
+     ],
+     "threshold": 0.094686,
+     "measuredSpan": 4.2092,
+     "ratio": 0.9172,
+     "firstSpeech": 16.4546,
+     "lastSpeech": 20.6638
+    },
+    "spanChange": -0.0,
+    "ratioChange": -0.0,
+    "thresholdChange": 0.012398
+   },
+   {
+    "line": 2,
+    "startSec": 25.19,
+    "speechEndSec": 29.558,
+    "cueStartSec": 25.19,
+    "cueEndSec": 33.858,
+    "intendedDur": 4.368,
+    "searchWindow": [
+     24.69,
+     30.058
+    ],
+    "thr8": 0.069878,
+    "bedWindow": [
+     29.858,
+     33.858
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.1918,
+    "ratio": 0.9597,
+    "firstSpeech": 25.2882,
+    "lastSpeech": 29.4799,
+    "headMargin": 0.0982,
+    "tailMargin": 0.0781,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      24.19,
+      30.558
+     ],
+     "threshold": 0.082655,
+     "measuredSpan": 4.1961,
+     "ratio": 0.9606,
+     "firstSpeech": 25.288,
+     "lastSpeech": 29.484
+    },
+    "spanChange": -0.0043,
+    "ratioChange": -0.001,
+    "thresholdChange": 0.024429
+   },
+   {
+    "line": 3,
+    "startSec": 34.008,
+    "speechEndSec": 39.158,
+    "cueStartSec": 34.008,
+    "cueEndSec": 43.458,
+    "intendedDur": 5.15,
+    "searchWindow": [
+     33.508,
+     39.658
+    ],
+    "thr8": 0.071221,
+    "bedWindow": [
+     39.458,
+     43.458
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.6765,
+    "ratio": 0.9081,
+    "firstSpeech": 34.303,
+    "lastSpeech": 38.9795,
+    "headMargin": 0.295,
+    "tailMargin": 0.1785,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      33.008,
+      40.158
+     ],
+     "threshold": 0.100891,
+     "measuredSpan": 4.6765,
+     "ratio": 0.9081,
+     "firstSpeech": 34.303,
+     "lastSpeech": 38.9795
+    },
+    "spanChange": -0.0,
+    "ratioChange": -0.0,
+    "thresholdChange": 0.006193
+   },
+   {
+    "line": 4,
+    "startSec": 43.608,
+    "speechEndSec": 48.062,
+    "cueStartSec": 43.608,
+    "cueEndSec": 52.362,
+    "intendedDur": 4.454,
+    "searchWindow": [
+     43.108,
+     48.562
+    ],
+    "thr8": 0.071121,
+    "bedWindow": [
+     48.362,
+     52.362
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.052357,
+    "thrBed6": 0.104466,
+    "threshold": 0.104466,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.2107,
+    "ratio": 0.9454,
+    "firstSpeech": 43.6333,
+    "lastSpeech": 47.8441,
+    "headMargin": 0.0253,
+    "tailMargin": 0.2179,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      42.608,
+      49.062
+     ],
+     "threshold": 0.104466,
+     "measuredSpan": 4.2107,
+     "ratio": 0.9454,
+     "firstSpeech": 43.6333,
+     "lastSpeech": 47.8441
+    },
+    "spanChange": 0.0,
+    "ratioChange": 0.0,
+    "thresholdChange": 0.0
+   },
+   {
+    "line": 5,
+    "startSec": 52.512,
+    "speechEndSec": 56.794,
+    "cueStartSec": 52.512,
+    "cueEndSec": 61.094,
+    "intendedDur": 4.282,
+    "searchWindow": [
+     52.012,
+     57.294
+    ],
+    "thr8": 0.070413,
+    "bedWindow": [
+     57.094,
+     61.094
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.041426,
+    "thrBed6": 0.082655,
+    "threshold": 0.082655,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 3.8458,
+    "ratio": 0.8981,
+    "firstSpeech": 52.8466,
+    "lastSpeech": 56.6924,
+    "headMargin": 0.3346,
+    "tailMargin": 0.1016,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      51.512,
+      57.794
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 3.8162,
+     "ratio": 0.8912,
+     "firstSpeech": 52.8466,
+     "lastSpeech": 56.6628
+    },
+    "spanChange": 0.0296,
+    "ratioChange": 0.0069,
+    "thresholdChange": -0.024429
+   },
+   {
+    "line": 6,
+    "startSec": 61.244,
+    "speechEndSec": 66.491,
+    "cueStartSec": 61.244,
+    "cueEndSec": 70.791,
+    "intendedDur": 5.247,
+    "searchWindow": [
+     60.744,
+     66.991
+    ],
+    "thr8": 0.071357,
+    "bedWindow": [
+     66.791,
+     70.791
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.041426,
+    "thrBed6": 0.082655,
+    "threshold": 0.082655,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 5.1006,
+    "ratio": 0.9721,
+    "firstSpeech": 61.2572,
+    "lastSpeech": 66.3578,
+    "headMargin": 0.0132,
+    "tailMargin": 0.1332,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      60.244,
+      67.491
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 5.08,
+     "ratio": 0.9682,
+     "firstSpeech": 61.2574,
+     "lastSpeech": 66.3373
+    },
+    "spanChange": 0.0207,
+    "ratioChange": 0.0039,
+    "thresholdChange": -0.024429
+   },
+   {
+    "line": 7,
+    "startSec": 70.941,
+    "speechEndSec": 76.414,
+    "cueStartSec": 70.941,
+    "cueEndSec": 80.714,
+    "intendedDur": 5.473,
+    "searchWindow": [
+     70.441,
+     76.914
+    ],
+    "thr8": 0.069861,
+    "bedWindow": [
+     76.714,
+     80.714
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.041103,
+    "thrBed6": 0.082012,
+    "threshold": 0.082012,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 5.1248,
+    "ratio": 0.9364,
+    "firstSpeech": 71.1922,
+    "lastSpeech": 76.317,
+    "headMargin": 0.2512,
+    "tailMargin": 0.097,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      69.941,
+      77.414
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 5.115,
+     "ratio": 0.9346,
+     "firstSpeech": 71.1939,
+     "lastSpeech": 76.3089
+    },
+    "spanChange": 0.0098,
+    "ratioChange": 0.0018,
+    "thresholdChange": -0.025072
+   },
+   {
+    "line": 8,
+    "startSec": 80.864,
+    "speechEndSec": 85.437,
+    "cueStartSec": 80.864,
+    "cueEndSec": 89.737,
+    "intendedDur": 4.573,
+    "searchWindow": [
+     80.364,
+     85.937
+    ],
+    "thr8": 0.072109,
+    "bedWindow": [
+     85.737,
+     89.737
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.033489,
+    "thrBed6": 0.066819,
+    "threshold": 0.072109,
+    "governing": "8% of speech-window peak",
+    "measuredSpan": 4.2385,
+    "ratio": 0.9269,
+    "firstSpeech": 81.1365,
+    "lastSpeech": 85.375,
+    "headMargin": 0.2725,
+    "tailMargin": 0.062,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      79.864,
+      86.437
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.2086,
+     "ratio": 0.9203,
+     "firstSpeech": 81.1367,
+     "lastSpeech": 85.3454
+    },
+    "spanChange": 0.0299,
+    "ratioChange": 0.0065,
+    "thresholdChange": -0.034974
+   },
+   {
+    "line": 9,
+    "startSec": 89.887,
+    "speechEndSec": 95.161,
+    "cueStartSec": 89.887,
+    "cueEndSec": 99.461,
+    "intendedDur": 5.274,
+    "searchWindow": [
+     89.387,
+     95.661
+    ],
+    "thr8": 0.068225,
+    "bedWindow": [
+     95.461,
+     99.461
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.031539,
+    "thrBed6": 0.062929,
+    "threshold": 0.068225,
+    "governing": "8% of speech-window peak",
+    "measuredSpan": 4.9032,
+    "ratio": 0.9297,
+    "firstSpeech": 90.1817,
+    "lastSpeech": 95.0849,
+    "headMargin": 0.2947,
+    "tailMargin": 0.0761,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      88.887,
+      96.161
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.8967,
+     "ratio": 0.9285,
+     "firstSpeech": 90.1819,
+     "lastSpeech": 95.0786
+    },
+    "spanChange": 0.0065,
+    "ratioChange": 0.0012,
+    "thresholdChange": -0.038859
+   },
+   {
+    "line": 10,
+    "startSec": 99.611,
+    "speechEndSec": 103.87,
+    "cueStartSec": 99.611,
+    "cueEndSec": 108.17,
+    "intendedDur": 4.259,
+    "searchWindow": [
+     99.111,
+     104.37
+    ],
+    "thr8": 0.07283,
+    "bedWindow": [
+     104.17,
+     108.17
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.041426,
+    "thrBed6": 0.082655,
+    "threshold": 0.082655,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.1297,
+    "ratio": 0.9696,
+    "firstSpeech": 99.6344,
+    "lastSpeech": 103.7641,
+    "headMargin": 0.0234,
+    "tailMargin": 0.1059,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      98.611,
+      104.87
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.0938,
+     "ratio": 0.9612,
+     "firstSpeech": 99.6377,
+     "lastSpeech": 103.7315
+    },
+    "spanChange": 0.0359,
+    "ratioChange": 0.0084,
+    "thresholdChange": -0.024429
+   },
+   {
+    "line": 11,
+    "startSec": 108.32,
+    "speechEndSec": 114.453,
+    "cueStartSec": 108.32,
+    "cueEndSec": 118.753,
+    "intendedDur": 6.133,
+    "searchWindow": [
+     107.82,
+     114.953
+    ],
+    "thr8": 0.070334,
+    "bedWindow": [
+     114.753,
+     118.753
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.038355,
+    "thrBed6": 0.076528,
+    "threshold": 0.076528,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 5.7673,
+    "ratio": 0.9404,
+    "firstSpeech": 108.6125,
+    "lastSpeech": 114.3799,
+    "headMargin": 0.2925,
+    "tailMargin": 0.0731,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      107.32,
+      115.453
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 5.7582,
+     "ratio": 0.9389,
+     "firstSpeech": 108.6128,
+     "lastSpeech": 114.371
+    },
+    "spanChange": 0.0091,
+    "ratioChange": 0.0015,
+    "thresholdChange": -0.030556
+   },
+   {
+    "line": 12,
+    "startSec": 118.903,
+    "speechEndSec": 123.346,
+    "cueStartSec": 118.903,
+    "cueEndSec": 127.646,
+    "intendedDur": 4.443,
+    "searchWindow": [
+     118.403,
+     123.846
+    ],
+    "thr8": 0.072732,
+    "bedWindow": [
+     123.646,
+     127.646
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.041426,
+    "thrBed6": 0.082655,
+    "threshold": 0.082655,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.0853,
+    "ratio": 0.9195,
+    "firstSpeech": 119.1889,
+    "lastSpeech": 123.2742,
+    "headMargin": 0.2859,
+    "tailMargin": 0.0718,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      117.903,
+      124.346
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.0849,
+     "ratio": 0.9194,
+     "firstSpeech": 119.189,
+     "lastSpeech": 123.2738
+    },
+    "spanChange": 0.0004,
+    "ratioChange": 0.0001,
+    "thresholdChange": -0.024429
+   },
+   {
+    "line": 13,
+    "startSec": 127.796,
+    "speechEndSec": 133.027,
+    "cueStartSec": 127.796,
+    "cueEndSec": 137.327,
+    "intendedDur": 5.231,
+    "searchWindow": [
+     127.296,
+     133.527
+    ],
+    "thr8": 0.068379,
+    "bedWindow": [
+     133.327,
+     137.327
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.045654,
+    "thrBed6": 0.091092,
+    "threshold": 0.091092,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 5.1362,
+    "ratio": 0.9819,
+    "firstSpeech": 127.8249,
+    "lastSpeech": 132.9611,
+    "headMargin": 0.0289,
+    "tailMargin": 0.0659,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      126.796,
+      134.027
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 5.136,
+     "ratio": 0.9818,
+     "firstSpeech": 127.825,
+     "lastSpeech": 132.9611
+    },
+    "spanChange": 0.0002,
+    "ratioChange": 0.0,
+    "thresholdChange": -0.015991
+   },
+   {
+    "line": 14,
+    "startSec": 137.477,
+    "speechEndSec": 140.568,
+    "cueStartSec": 137.477,
+    "cueEndSec": 144.868,
+    "intendedDur": 3.091,
+    "searchWindow": [
+     136.977,
+     141.068
+    ],
+    "thr8": 0.070537,
+    "bedWindow": [
+     140.868,
+     144.868
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 2.9982,
+    "ratio": 0.97,
+    "firstSpeech": 137.4921,
+    "lastSpeech": 140.4903,
+    "headMargin": 0.0151,
+    "tailMargin": 0.0777,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      136.477,
+      141.568
+     ],
+     "threshold": 0.089167,
+     "measuredSpan": 3.0,
+     "ratio": 0.9705,
+     "firstSpeech": 137.4905,
+     "lastSpeech": 140.4905
+    },
+    "spanChange": -0.0018,
+    "ratioChange": -0.0006,
+    "thresholdChange": 0.017916
+   },
+   {
+    "line": 15,
+    "startSec": 145.018,
+    "speechEndSec": 150.201,
+    "cueStartSec": 145.018,
+    "cueEndSec": 154.501,
+    "intendedDur": 5.183,
+    "searchWindow": [
+     144.518,
+     150.701
+    ],
+    "thr8": 0.070869,
+    "bedWindow": [
+     150.501,
+     154.501
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.7438,
+    "ratio": 0.9153,
+    "firstSpeech": 145.3571,
+    "lastSpeech": 150.1009,
+    "headMargin": 0.3391,
+    "tailMargin": 0.1001,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      144.018,
+      151.201
+     ],
+     "threshold": 0.082655,
+     "measuredSpan": 4.7443,
+     "ratio": 0.9154,
+     "firstSpeech": 145.3567,
+     "lastSpeech": 150.101
+    },
+    "spanChange": -0.0005,
+    "ratioChange": -0.0001,
+    "thresholdChange": 0.024429
+   },
+   {
+    "line": 16,
+    "startSec": 154.651,
+    "speechEndSec": 160.256,
+    "cueStartSec": 154.651,
+    "cueEndSec": 164.556,
+    "intendedDur": 5.605,
+    "searchWindow": [
+     154.151,
+     160.756
+    ],
+    "thr8": 0.072185,
+    "bedWindow": [
+     160.556,
+     164.556
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 5.1132,
+    "ratio": 0.9123,
+    "firstSpeech": 154.9941,
+    "lastSpeech": 160.1073,
+    "headMargin": 0.3431,
+    "tailMargin": 0.1487,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      153.651,
+      161.256
+     ],
+     "threshold": 0.082655,
+     "measuredSpan": 5.1479,
+     "ratio": 0.9185,
+     "firstSpeech": 154.9939,
+     "lastSpeech": 160.1419
+    },
+    "spanChange": -0.0347,
+    "ratioChange": -0.0062,
+    "thresholdChange": 0.024429
+   },
+   {
+    "line": 17,
+    "startSec": 164.706,
+    "speechEndSec": 169.998,
+    "cueStartSec": 164.706,
+    "cueEndSec": 174.298,
+    "intendedDur": 5.292,
+    "searchWindow": [
+     164.206,
+     170.498
+    ],
+    "thr8": 0.070234,
+    "bedWindow": [
+     170.298,
+     174.298
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.9014,
+    "ratio": 0.9262,
+    "firstSpeech": 165.0021,
+    "lastSpeech": 169.9034,
+    "headMargin": 0.2961,
+    "tailMargin": 0.0946,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      163.706,
+      170.998
+     ],
+     "threshold": 0.082655,
+     "measuredSpan": 4.9093,
+     "ratio": 0.9277,
+     "firstSpeech": 165.0021,
+     "lastSpeech": 169.9114
+    },
+    "spanChange": -0.0079,
+    "ratioChange": -0.0015,
+    "thresholdChange": 0.024429
+   },
+   {
+    "line": 18,
+    "startSec": 174.448,
+    "speechEndSec": 178.412,
+    "cueStartSec": 174.448,
+    "cueEndSec": 182.712,
+    "intendedDur": 3.964,
+    "searchWindow": [
+     173.948,
+     178.912
+    ],
+    "thr8": 0.072175,
+    "bedWindow": [
+     178.712,
+     182.712
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 3.8507,
+    "ratio": 0.9714,
+    "firstSpeech": 174.4696,
+    "lastSpeech": 178.3204,
+    "headMargin": 0.0216,
+    "tailMargin": 0.0916,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      173.448,
+      179.412
+     ],
+     "threshold": 0.088094,
+     "measuredSpan": 3.8737,
+     "ratio": 0.9772,
+     "firstSpeech": 174.4692,
+     "lastSpeech": 178.3428
+    },
+    "spanChange": -0.0229,
+    "ratioChange": -0.0058,
+    "thresholdChange": 0.01899
+   },
+   {
+    "line": 19,
+    "startSec": 182.862,
+    "speechEndSec": 187.808,
+    "cueStartSec": 182.862,
+    "cueEndSec": 192.108,
+    "intendedDur": 4.946,
+    "searchWindow": [
+     182.362,
+     188.308
+    ],
+    "thr8": 0.068435,
+    "bedWindow": [
+     188.108,
+     192.108
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.051137,
+    "thrBed6": 0.102032,
+    "threshold": 0.102032,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.5761,
+    "ratio": 0.9252,
+    "firstSpeech": 183.1643,
+    "lastSpeech": 187.7404,
+    "headMargin": 0.3023,
+    "tailMargin": 0.0676,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      181.862,
+      188.808
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.5761,
+     "ratio": 0.9252,
+     "firstSpeech": 183.1643,
+     "lastSpeech": 187.7404
+    },
+    "spanChange": 0.0,
+    "ratioChange": 0.0,
+    "thresholdChange": -0.005052
+   },
+   {
+    "line": 20,
+    "startSec": 192.258,
+    "speechEndSec": 196.919,
+    "cueStartSec": 192.258,
+    "cueEndSec": 201.219,
+    "intendedDur": 4.661,
+    "searchWindow": [
+     191.758,
+     197.419
+    ],
+    "thr8": 0.07283,
+    "bedWindow": [
+     197.219,
+     201.219
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.041426,
+    "thrBed6": 0.082655,
+    "threshold": 0.082655,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.51,
+    "ratio": 0.9676,
+    "firstSpeech": 192.2761,
+    "lastSpeech": 196.7861,
+    "headMargin": 0.0181,
+    "tailMargin": 0.1329,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      191.258,
+      197.919
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.5083,
+     "ratio": 0.9672,
+     "firstSpeech": 192.2775,
+     "lastSpeech": 196.7857
+    },
+    "spanChange": 0.0018,
+    "ratioChange": 0.0004,
+    "thresholdChange": -0.024429
+   },
+   {
+    "line": 21,
+    "startSec": 201.369,
+    "speechEndSec": 206.005,
+    "cueStartSec": 201.369,
+    "cueEndSec": 210.305,
+    "intendedDur": 4.636,
+    "searchWindow": [
+     200.869,
+     206.505
+    ],
+    "thr8": 0.072258,
+    "bedWindow": [
+     206.305,
+     210.305
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.038357,
+    "thrBed6": 0.076532,
+    "threshold": 0.076532,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.2442,
+    "ratio": 0.9155,
+    "firstSpeech": 201.635,
+    "lastSpeech": 205.8792,
+    "headMargin": 0.266,
+    "tailMargin": 0.1258,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      200.369,
+      207.005
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.2307,
+     "ratio": 0.9126,
+     "firstSpeech": 201.6351,
+     "lastSpeech": 205.8658
+    },
+    "spanChange": 0.0134,
+    "ratioChange": 0.0029,
+    "thresholdChange": -0.030551
+   },
+   {
+    "line": 22,
+    "startSec": 210.455,
+    "speechEndSec": 215.928,
+    "cueStartSec": 210.455,
+    "cueEndSec": 220.228,
+    "intendedDur": 5.473,
+    "searchWindow": [
+     209.955,
+     216.428
+    ],
+    "thr8": 0.071558,
+    "bedWindow": [
+     216.228,
+     220.228
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.038355,
+    "thrBed6": 0.076528,
+    "threshold": 0.076528,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 5.1112,
+    "ratio": 0.9339,
+    "firstSpeech": 210.7531,
+    "lastSpeech": 215.8643,
+    "headMargin": 0.2981,
+    "tailMargin": 0.0637,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      209.455,
+      216.928
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 5.087,
+     "ratio": 0.9295,
+     "firstSpeech": 210.7577,
+     "lastSpeech": 215.8447
+    },
+    "spanChange": 0.0242,
+    "ratioChange": 0.0044,
+    "thresholdChange": -0.030556
+   },
+   {
+    "line": 23,
+    "startSec": 220.378,
+    "speechEndSec": 224.602,
+    "cueStartSec": 220.378,
+    "cueEndSec": 228.902,
+    "intendedDur": 4.224,
+    "searchWindow": [
+     219.878,
+     225.102
+    ],
+    "thr8": 0.069954,
+    "bedWindow": [
+     224.902,
+     228.902
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.038355,
+    "thrBed6": 0.076528,
+    "threshold": 0.076528,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 3.8461,
+    "ratio": 0.9105,
+    "firstSpeech": 220.6981,
+    "lastSpeech": 224.5442,
+    "headMargin": 0.3201,
+    "tailMargin": 0.0578,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      219.378,
+      225.602
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 3.8302,
+     "ratio": 0.9068,
+     "firstSpeech": 220.6988,
+     "lastSpeech": 224.529
+    },
+    "spanChange": 0.0159,
+    "ratioChange": 0.0038,
+    "thresholdChange": -0.030556
+   },
+   {
+    "line": 24,
+    "startSec": 229.052,
+    "speechEndSec": 233.452,
+    "cueStartSec": 229.052,
+    "cueEndSec": 237.752,
+    "intendedDur": 4.4,
+    "searchWindow": [
+     228.552,
+     233.952
+    ],
+    "thr8": 0.07217,
+    "bedWindow": [
+     233.752,
+     237.752
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.041426,
+    "thrBed6": 0.082655,
+    "threshold": 0.082655,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.0967,
+    "ratio": 0.9311,
+    "firstSpeech": 229.2754,
+    "lastSpeech": 233.3721,
+    "headMargin": 0.2234,
+    "tailMargin": 0.0799,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      228.052,
+      234.452
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.0965,
+     "ratio": 0.931,
+     "firstSpeech": 229.2755,
+     "lastSpeech": 233.372
+    },
+    "spanChange": 0.0002,
+    "ratioChange": 0.0001,
+    "thresholdChange": -0.024429
+   },
+   {
+    "line": 25,
+    "startSec": 237.902,
+    "speechEndSec": 242.848,
+    "cueStartSec": 237.902,
+    "cueEndSec": 247.148,
+    "intendedDur": 4.946,
+    "searchWindow": [
+     237.402,
+     243.348
+    ],
+    "thr8": 0.069561,
+    "bedWindow": [
+     243.148,
+     247.148
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.047455,
+    "thrBed6": 0.094686,
+    "threshold": 0.094686,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.5324,
+    "ratio": 0.9164,
+    "firstSpeech": 238.2074,
+    "lastSpeech": 242.7398,
+    "headMargin": 0.3054,
+    "tailMargin": 0.1082,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      236.902,
+      243.848
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.5313,
+     "ratio": 0.9162,
+     "firstSpeech": 238.2074,
+     "lastSpeech": 242.7387
+    },
+    "spanChange": 0.001,
+    "ratioChange": 0.0002,
+    "thresholdChange": -0.012398
+   },
+   {
+    "line": 26,
+    "startSec": 247.298,
+    "speechEndSec": 252.733,
+    "cueStartSec": 247.298,
+    "cueEndSec": 257.033,
+    "intendedDur": 5.435,
+    "searchWindow": [
+     246.798,
+     253.233
+    ],
+    "thr8": 0.071262,
+    "bedWindow": [
+     253.033,
+     257.033
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.049818,
+    "thrBed6": 0.099401,
+    "threshold": 0.099401,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 5.2456,
+    "ratio": 0.9652,
+    "firstSpeech": 247.314,
+    "lastSpeech": 252.5596,
+    "headMargin": 0.016,
+    "tailMargin": 0.1734,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      246.298,
+      253.733
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 5.2434,
+     "ratio": 0.9647,
+     "firstSpeech": 247.314,
+     "lastSpeech": 252.5574
+    },
+    "spanChange": 0.0022,
+    "ratioChange": 0.0004,
+    "thresholdChange": -0.007683
+   },
+   {
+    "line": 27,
+    "startSec": 257.183,
+    "speechEndSec": 261.234,
+    "cueStartSec": 257.183,
+    "cueEndSec": 265.534,
+    "intendedDur": 4.051,
+    "searchWindow": [
+     256.683,
+     261.734
+    ],
+    "thr8": 0.06958,
+    "bedWindow": [
+     261.534,
+     265.534
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 3.5828,
+    "ratio": 0.8844,
+    "firstSpeech": 257.5131,
+    "lastSpeech": 261.096,
+    "headMargin": 0.3301,
+    "tailMargin": 0.138,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      256.183,
+      262.234
+     ],
+     "threshold": 0.104466,
+     "measuredSpan": 3.5828,
+     "ratio": 0.8844,
+     "firstSpeech": 257.5131,
+     "lastSpeech": 261.096
+    },
+    "spanChange": 0.0,
+    "ratioChange": 0.0,
+    "thresholdChange": 0.002618
+   },
+   {
+    "line": 28,
+    "startSec": 265.684,
+    "speechEndSec": 271.246,
+    "cueStartSec": 265.684,
+    "cueEndSec": 275.546,
+    "intendedDur": 5.562,
+    "searchWindow": [
+     265.184,
+     271.746
+    ],
+    "thr8": 0.070977,
+    "bedWindow": [
+     271.546,
+     275.546
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 5.3935,
+    "ratio": 0.9697,
+    "firstSpeech": 265.742,
+    "lastSpeech": 271.1355,
+    "headMargin": 0.058,
+    "tailMargin": 0.1105,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      264.684,
+      272.246
+     ],
+     "threshold": 0.104466,
+     "measuredSpan": 5.4024,
+     "ratio": 0.9713,
+     "firstSpeech": 265.742,
+     "lastSpeech": 271.1444
+    },
+    "spanChange": -0.0089,
+    "ratioChange": -0.0016,
+    "thresholdChange": 0.002618
+   },
+   {
+    "line": 29,
+    "startSec": 275.696,
+    "speechEndSec": 280.462,
+    "cueStartSec": 275.696,
+    "cueEndSec": 284.762,
+    "intendedDur": 4.766,
+    "searchWindow": [
+     275.196,
+     280.962
+    ],
+    "thr8": 0.072688,
+    "bedWindow": [
+     280.762,
+     284.762
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.3671,
+    "ratio": 0.9163,
+    "firstSpeech": 276.0074,
+    "lastSpeech": 280.3745,
+    "headMargin": 0.3114,
+    "tailMargin": 0.0875,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      274.696,
+      281.462
+     ],
+     "threshold": 0.082655,
+     "measuredSpan": 4.3737,
+     "ratio": 0.9177,
+     "firstSpeech": 276.0072,
+     "lastSpeech": 280.3809
+    },
+    "spanChange": -0.0066,
+    "ratioChange": -0.0014,
+    "thresholdChange": 0.024429
+   },
+   {
+    "line": 30,
+    "startSec": 284.912,
+    "speechEndSec": 289.037,
+    "cueStartSec": 284.912,
+    "cueEndSec": 293.337,
+    "intendedDur": 4.125,
+    "searchWindow": [
+     284.412,
+     289.537
+    ],
+    "thr8": 0.072932,
+    "bedWindow": [
+     289.337,
+     293.337
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.053669,
+    "thrBed6": 0.107084,
+    "threshold": 0.107084,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.0121,
+    "ratio": 0.9726,
+    "firstSpeech": 284.9352,
+    "lastSpeech": 288.9473,
+    "headMargin": 0.0232,
+    "tailMargin": 0.0897,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      283.912,
+      290.037
+     ],
+     "threshold": 0.082655,
+     "measuredSpan": 4.0239,
+     "ratio": 0.9755,
+     "firstSpeech": 284.9338,
+     "lastSpeech": 288.9578
+    },
+    "spanChange": -0.0118,
+    "ratioChange": -0.0029,
+    "thresholdChange": 0.024429
+   },
+   {
+    "line": 31,
+    "startSec": 293.487,
+    "speechEndSec": 297.542,
+    "cueStartSec": 293.487,
+    "cueEndSec": 301.842,
+    "intendedDur": 4.055,
+    "searchWindow": [
+     292.987,
+     298.042
+    ],
+    "thr8": 0.070237,
+    "bedWindow": [
+     297.842,
+     301.842
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.047455,
+    "thrBed6": 0.094686,
+    "threshold": 0.094686,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 3.7063,
+    "ratio": 0.914,
+    "firstSpeech": 293.7475,
+    "lastSpeech": 297.4538,
+    "headMargin": 0.2605,
+    "tailMargin": 0.0882,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      292.487,
+      298.542
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 3.6837,
+     "ratio": 0.9084,
+     "firstSpeech": 293.7559,
+     "lastSpeech": 297.4397
+    },
+    "spanChange": 0.0226,
+    "ratioChange": 0.0056,
+    "thresholdChange": -0.012398
+   },
+   {
+    "line": 32,
+    "startSec": 301.992,
+    "speechEndSec": 308.09,
+    "cueStartSec": 301.992,
+    "cueEndSec": 312.39,
+    "intendedDur": 6.098,
+    "searchWindow": [
+     301.492,
+     308.59
+    ],
+    "thr8": 0.072834,
+    "bedWindow": [
+     308.39,
+     312.39
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.052357,
+    "thrBed6": 0.104466,
+    "threshold": 0.104466,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 5.7155,
+    "ratio": 0.9373,
+    "firstSpeech": 302.2367,
+    "lastSpeech": 307.9522,
+    "headMargin": 0.2447,
+    "tailMargin": 0.1378,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      300.992,
+      309.09
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 5.7039,
+     "ratio": 0.9354,
+     "firstSpeech": 302.2367,
+     "lastSpeech": 307.9406
+    },
+    "spanChange": 0.0116,
+    "ratioChange": 0.0019,
+    "thresholdChange": -0.002618
+   },
+   {
+    "line": 33,
+    "startSec": 312.54,
+    "speechEndSec": 317.373,
+    "cueStartSec": 312.54,
+    "cueEndSec": 321.673,
+    "intendedDur": 4.833,
+    "searchWindow": [
+     312.04,
+     317.873
+    ],
+    "thr8": 0.071316,
+    "bedWindow": [
+     317.673,
+     321.673
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.045654,
+    "thrBed6": 0.091092,
+    "threshold": 0.091092,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.4783,
+    "ratio": 0.9266,
+    "firstSpeech": 312.7961,
+    "lastSpeech": 317.2745,
+    "headMargin": 0.2561,
+    "tailMargin": 0.0985,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      311.54,
+      318.373
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.4645,
+     "ratio": 0.9238,
+     "firstSpeech": 312.7962,
+     "lastSpeech": 317.2607
+    },
+    "spanChange": 0.0138,
+    "ratioChange": 0.0029,
+    "thresholdChange": -0.015991
+   },
+   {
+    "line": 34,
+    "startSec": 321.823,
+    "speechEndSec": 326.299,
+    "cueStartSec": 321.823,
+    "cueEndSec": 330.599,
+    "intendedDur": 4.476,
+    "searchWindow": [
+     321.323,
+     326.799
+    ],
+    "thr8": 0.073135,
+    "bedWindow": [
+     326.599,
+     330.599
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.041103,
+    "thrBed6": 0.082012,
+    "threshold": 0.082012,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.2352,
+    "ratio": 0.9462,
+    "firstSpeech": 321.8474,
+    "lastSpeech": 326.0826,
+    "headMargin": 0.0244,
+    "tailMargin": 0.2164,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      320.823,
+      327.299
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.2337,
+     "ratio": 0.9459,
+     "firstSpeech": 321.8474,
+     "lastSpeech": 326.0812
+    },
+    "spanChange": 0.0015,
+    "ratioChange": 0.0003,
+    "thresholdChange": -0.025072
+   },
+   {
+    "line": 35,
+    "startSec": 330.749,
+    "speechEndSec": 337.148,
+    "cueStartSec": 330.749,
+    "cueEndSec": 341.448,
+    "intendedDur": 6.399,
+    "searchWindow": [
+     330.249,
+     337.648
+    ],
+    "thr8": 0.070205,
+    "bedWindow": [
+     337.448,
+     341.448
+    ],
+    "bedWindowBasis": "speech_end + 0.300 .. cue_end",
+    "bedWindowLen": 4.0,
+    "bedPeak": 0.041426,
+    "thrBed6": 0.082655,
+    "threshold": 0.082655,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 6.0528,
+    "ratio": 0.9459,
+    "firstSpeech": 330.957,
+    "lastSpeech": 337.0098,
+    "headMargin": 0.208,
+    "tailMargin": 0.1382,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      329.749,
+      338.148
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 6.05,
+     "ratio": 0.9455,
+     "firstSpeech": 330.9572,
+     "lastSpeech": 337.0072
+    },
+    "spanChange": 0.0028,
+    "ratioChange": 0.0004,
+    "thresholdChange": -0.024429
+   },
+   {
+    "line": 36,
+    "startSec": 341.598,
+    "speechEndSec": 346.938,
+    "cueStartSec": 341.598,
+    "cueEndSec": 347.088,
+    "intendedDur": 5.34,
+    "searchWindow": [
+     341.098,
+     347.438
+    ],
+    "thr8": 0.071787,
+    "bedWindow": [
+     341.448,
+     341.598
+    ],
+    "bedWindowBasis": "fallback: previous cue_end .. start (last line)",
+    "bedWindowLen": 0.15,
+    "bedPeak": 0.044912,
+    "thrBed6": 0.089612,
+    "threshold": 0.089612,
+    "governing": "bed peak + 6 dB",
+    "measuredSpan": 4.9811,
+    "ratio": 0.9328,
+    "firstSpeech": 341.8553,
+    "lastSpeech": 346.8364,
+    "headMargin": 0.2573,
+    "tailMargin": 0.1016,
+    "insideWindow": true,
+    "previousPass": {
+     "searchWindow": [
+      340.598,
+      347.938
+     ],
+     "threshold": 0.107084,
+     "measuredSpan": 4.9795,
+     "ratio": 0.9325,
+     "firstSpeech": 341.8558,
+     "lastSpeech": 346.8353
+    },
+    "spanChange": 0.0016,
+    "ratioChange": 0.0003,
+    "thresholdChange": -0.017472
+   }
+  ],
+  "gaps": [
+   {
+    "afterLine": 1,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 20.74,
+     "gapEnd": 25.19,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      19.74,
+      20.74
+     ],
+     "gapPeakDbfs": -25.41,
+     "referencePeakDbfs": -5.14,
+     "excessOverReferenceDb": -20.28,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 25.04,
+     "gapEnd": 25.19,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      24.04,
+      25.04
+     ],
+     "gapPeakDbfs": -28.65,
+     "referencePeakDbfs": -27.68,
+     "excessOverReferenceDb": -0.98,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 2,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 29.558,
+     "gapEnd": 34.008,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      28.558,
+      29.558
+     ],
+     "gapPeakDbfs": -25.41,
+     "referencePeakDbfs": -2.81,
+     "excessOverReferenceDb": -22.6,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 33.858,
+     "gapEnd": 34.008,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      32.858,
+      33.858
+     ],
+     "gapPeakDbfs": -28.17,
+     "referencePeakDbfs": -25.64,
+     "excessOverReferenceDb": -2.53,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 3,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 39.158,
+     "gapEnd": 43.608,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      38.158,
+      39.158
+     ],
+     "gapPeakDbfs": -25.38,
+     "referencePeakDbfs": -3.05,
+     "excessOverReferenceDb": -22.32,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 43.458,
+     "gapEnd": 43.608,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      42.458,
+      43.458
+     ],
+     "gapPeakDbfs": -27.12,
+     "referencePeakDbfs": -25.38,
+     "excessOverReferenceDb": -1.74,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 4,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 48.062,
+     "gapEnd": 52.512,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      47.062,
+      48.062
+     ],
+     "gapPeakDbfs": -25.42,
+     "referencePeakDbfs": -2.47,
+     "excessOverReferenceDb": -22.96,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 52.362,
+     "gapEnd": 52.512,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      51.362,
+      52.362
+     ],
+     "gapPeakDbfs": -25.42,
+     "referencePeakDbfs": -25.62,
+     "excessOverReferenceDb": 0.2,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 5,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 56.794,
+     "gapEnd": 61.244,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      55.794,
+      56.794
+     ],
+     "gapPeakDbfs": -27.64,
+     "referencePeakDbfs": -2.26,
+     "excessOverReferenceDb": -25.38,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 61.094,
+     "gapEnd": 61.244,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      60.094,
+      61.094
+     ],
+     "gapPeakDbfs": -28.11,
+     "referencePeakDbfs": -27.64,
+     "excessOverReferenceDb": -0.47,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 6,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 66.491,
+     "gapEnd": 70.941,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      65.491,
+      66.491
+     ],
+     "gapPeakDbfs": -27.67,
+     "referencePeakDbfs": -3.74,
+     "excessOverReferenceDb": -23.93,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 70.791,
+     "gapEnd": 70.941,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      69.791,
+      70.791
+     ],
+     "gapPeakDbfs": -27.67,
+     "referencePeakDbfs": -27.7,
+     "excessOverReferenceDb": 0.03,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 7,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 76.414,
+     "gapEnd": 80.864,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      75.414,
+      76.414
+     ],
+     "gapPeakDbfs": -27.6,
+     "referencePeakDbfs": -4.79,
+     "excessOverReferenceDb": -22.81,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 80.714,
+     "gapEnd": 80.864,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      79.714,
+      80.714
+     ],
+     "gapPeakDbfs": -27.6,
+     "referencePeakDbfs": -27.75,
+     "excessOverReferenceDb": 0.15,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 8,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 85.437,
+     "gapEnd": 89.887,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      84.437,
+      85.437
+     ],
+     "gapPeakDbfs": -29.07,
+     "referencePeakDbfs": -1.81,
+     "excessOverReferenceDb": -27.26,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 89.737,
+     "gapEnd": 89.887,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      88.737,
+      89.737
+     ],
+     "gapPeakDbfs": -29.07,
+     "referencePeakDbfs": -29.53,
+     "excessOverReferenceDb": 0.46,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 9,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 95.161,
+     "gapEnd": 99.611,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      94.161,
+      95.161
+     ],
+     "gapPeakDbfs": -29.47,
+     "referencePeakDbfs": -4.56,
+     "excessOverReferenceDb": -24.91,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 99.461,
+     "gapEnd": 99.611,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      98.461,
+      99.461
+     ],
+     "gapPeakDbfs": -30.03,
+     "referencePeakDbfs": -30.41,
+     "excessOverReferenceDb": 0.38,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 10,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 103.87,
+     "gapEnd": 108.32,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      102.87,
+      103.87
+     ],
+     "gapPeakDbfs": -27.68,
+     "referencePeakDbfs": -1.27,
+     "excessOverReferenceDb": -26.4,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 108.17,
+     "gapEnd": 108.32,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      107.17,
+      108.17
+     ],
+     "gapPeakDbfs": -33.38,
+     "referencePeakDbfs": -33.33,
+     "excessOverReferenceDb": -0.05,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 11,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 114.453,
+     "gapEnd": 118.903,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      113.453,
+      114.453
+     ],
+     "gapPeakDbfs": -27.77,
+     "referencePeakDbfs": -5.87,
+     "excessOverReferenceDb": -21.89,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 118.753,
+     "gapEnd": 118.903,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      117.753,
+      118.753
+     ],
+     "gapPeakDbfs": -33.41,
+     "referencePeakDbfs": -33.37,
+     "excessOverReferenceDb": -0.04,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 12,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 123.346,
+     "gapEnd": 127.796,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      122.346,
+      123.346
+     ],
+     "gapPeakDbfs": -26.93,
+     "referencePeakDbfs": -0.83,
+     "excessOverReferenceDb": -26.1,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 127.646,
+     "gapEnd": 127.796,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      126.646,
+      127.646
+     ],
+     "gapPeakDbfs": -33.7,
+     "referencePeakDbfs": -33.3,
+     "excessOverReferenceDb": -0.4,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 13,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 133.027,
+     "gapEnd": 137.477,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      132.027,
+      133.027
+     ],
+     "gapPeakDbfs": -26.06,
+     "referencePeakDbfs": -1.37,
+     "excessOverReferenceDb": -24.69,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 137.327,
+     "gapEnd": 137.477,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      136.327,
+      137.327
+     ],
+     "gapPeakDbfs": -33.37,
+     "referencePeakDbfs": -33.38,
+     "excessOverReferenceDb": 0.01,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 14,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 140.568,
+     "gapEnd": 145.018,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      139.568,
+      140.568
+     ],
+     "gapPeakDbfs": -25.4,
+     "referencePeakDbfs": -2.74,
+     "excessOverReferenceDb": -22.66,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 144.868,
+     "gapEnd": 145.018,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      143.868,
+      144.868
+     ],
+     "gapPeakDbfs": -28.32,
+     "referencePeakDbfs": -27.63,
+     "excessOverReferenceDb": -0.68,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 15,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 150.201,
+     "gapEnd": 154.651,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      149.201,
+      150.201
+     ],
+     "gapPeakDbfs": -25.4,
+     "referencePeakDbfs": -4.66,
+     "excessOverReferenceDb": -20.74,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 154.501,
+     "gapEnd": 154.651,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      153.501,
+      154.501
+     ],
+     "gapPeakDbfs": -27.78,
+     "referencePeakDbfs": -27.63,
+     "excessOverReferenceDb": -0.15,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 16,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 160.256,
+     "gapEnd": 164.706,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      159.256,
+      160.256
+     ],
+     "gapPeakDbfs": -25.41,
+     "referencePeakDbfs": -2.07,
+     "excessOverReferenceDb": -23.34,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 164.556,
+     "gapEnd": 164.706,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      163.556,
+      164.556
+     ],
+     "gapPeakDbfs": -27.88,
+     "referencePeakDbfs": -27.57,
+     "excessOverReferenceDb": -0.3,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 17,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 169.998,
+     "gapEnd": 174.448,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      168.998,
+      169.998
+     ],
+     "gapPeakDbfs": -25.37,
+     "referencePeakDbfs": -1.93,
+     "excessOverReferenceDb": -23.45,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 174.298,
+     "gapEnd": 174.448,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      173.298,
+      174.298
+     ],
+     "gapPeakDbfs": -28.03,
+     "referencePeakDbfs": -26.54,
+     "excessOverReferenceDb": -1.49,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 18,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 178.412,
+     "gapEnd": 182.862,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      177.412,
+      178.412
+     ],
+     "gapPeakDbfs": -25.4,
+     "referencePeakDbfs": -4.97,
+     "excessOverReferenceDb": -20.44,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 182.712,
+     "gapEnd": 182.862,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      181.712,
+      182.712
+     ],
+     "gapPeakDbfs": -25.64,
+     "referencePeakDbfs": -25.4,
+     "excessOverReferenceDb": -0.24,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 19,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 187.808,
+     "gapEnd": 192.258,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      186.808,
+      187.808
+     ],
+     "gapPeakDbfs": -25.62,
+     "referencePeakDbfs": -1.36,
+     "excessOverReferenceDb": -24.27,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 192.108,
+     "gapEnd": 192.258,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      191.108,
+      192.108
+     ],
+     "gapPeakDbfs": -25.62,
+     "referencePeakDbfs": -25.77,
+     "excessOverReferenceDb": 0.15,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 20,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 196.919,
+     "gapEnd": 201.369,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      195.919,
+      196.919
+     ],
+     "gapPeakDbfs": -27.67,
+     "referencePeakDbfs": -2.1,
+     "excessOverReferenceDb": -25.57,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 201.219,
+     "gapEnd": 201.369,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      200.219,
+      201.219
+     ],
+     "gapPeakDbfs": -28.02,
+     "referencePeakDbfs": -27.67,
+     "excessOverReferenceDb": -0.35,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 21,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 206.005,
+     "gapEnd": 210.455,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      205.005,
+      206.005
+     ],
+     "gapPeakDbfs": -27.85,
+     "referencePeakDbfs": -5.39,
+     "excessOverReferenceDb": -22.46,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 210.305,
+     "gapEnd": 210.455,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      209.305,
+      210.305
+     ],
+     "gapPeakDbfs": -27.85,
+     "referencePeakDbfs": -28.32,
+     "excessOverReferenceDb": 0.47,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 22,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 215.928,
+     "gapEnd": 220.378,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      214.928,
+      215.928
+     ],
+     "gapPeakDbfs": -27.88,
+     "referencePeakDbfs": -1.33,
+     "excessOverReferenceDb": -26.55,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 220.228,
+     "gapEnd": 220.378,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      219.228,
+      220.228
+     ],
+     "gapPeakDbfs": -27.88,
+     "referencePeakDbfs": -28.32,
+     "excessOverReferenceDb": 0.43,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 23,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 224.602,
+     "gapEnd": 229.052,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      223.602,
+      224.602
+     ],
+     "gapPeakDbfs": -27.89,
+     "referencePeakDbfs": -4.13,
+     "excessOverReferenceDb": -23.77,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 228.902,
+     "gapEnd": 229.052,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      227.902,
+      228.902
+     ],
+     "gapPeakDbfs": -32.12,
+     "referencePeakDbfs": -33.36,
+     "excessOverReferenceDb": 1.24,
+     "flagAbovePlus1Db": true
+    },
+    "reviewNote": "flagged, not cleared. The gap peak is 1.24 dB above the peak of the 1.0 s immediately before the gap (-32.12 dBFS against -33.36 dBFS). Measured on the staged 1080 at 44.1 kHz: 136 samples in the gap exceed the reference peak, and they are not contiguous. They sit in 5 runs of 6, 23, 31, 36 and 40 samples, and the first to the last of them spans 3,223 samples, which is 73.08 ms. That structure is the cycle-level crest of the modulated bed rather than one continuous swell, and it is not a speech tail: the gap carries only the bed, the peak is 31.3 dB below the loudest speech peak of the day (-0.78 dBFS), and the crossing pattern repeats at the bed partials. The peer describes the same event as a smooth swell over about 60 ms peaking 24.6 dB below their loudest speech peak; the extent agrees within the resolution of the edges and the level differs with the reference used for the loudest speech peak."
+   },
+   {
+    "afterLine": 24,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 233.452,
+     "gapEnd": 237.902,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      232.452,
+      233.452
+     ],
+     "gapPeakDbfs": -27.09,
+     "referencePeakDbfs": -1.72,
+     "excessOverReferenceDb": -25.36,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 237.752,
+     "gapEnd": 237.902,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      236.752,
+      237.752
+     ],
+     "gapPeakDbfs": -33.41,
+     "referencePeakDbfs": -33.35,
+     "excessOverReferenceDb": -0.06,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 25,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 242.848,
+     "gapEnd": 247.298,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      241.848,
+      242.848
+     ],
+     "gapPeakDbfs": -25.65,
+     "referencePeakDbfs": -5.41,
+     "excessOverReferenceDb": -20.24,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 247.148,
+     "gapEnd": 247.298,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      246.148,
+      247.148
+     ],
+     "gapPeakDbfs": -33.38,
+     "referencePeakDbfs": -33.26,
+     "excessOverReferenceDb": -0.12,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 26,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 252.733,
+     "gapEnd": 257.183,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      251.733,
+      252.733
+     ],
+     "gapPeakDbfs": -25.62,
+     "referencePeakDbfs": -4.11,
+     "excessOverReferenceDb": -21.51,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 257.033,
+     "gapEnd": 257.183,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      256.033,
+      257.033
+     ],
+     "gapPeakDbfs": -33.35,
+     "referencePeakDbfs": -33.32,
+     "excessOverReferenceDb": -0.02,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 27,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 261.234,
+     "gapEnd": 265.684,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      260.234,
+      261.234
+     ],
+     "gapPeakDbfs": -25.4,
+     "referencePeakDbfs": -7.48,
+     "excessOverReferenceDb": -17.92,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 265.534,
+     "gapEnd": 265.684,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      264.534,
+      265.534
+     ],
+     "gapPeakDbfs": -30.34,
+     "referencePeakDbfs": -27.93,
+     "excessOverReferenceDb": -2.41,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 28,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 271.246,
+     "gapEnd": 275.696,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      270.246,
+      271.246
+     ],
+     "gapPeakDbfs": -25.42,
+     "referencePeakDbfs": -1.04,
+     "excessOverReferenceDb": -24.38,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 275.546,
+     "gapEnd": 275.696,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      274.546,
+      275.546
+     ],
+     "gapPeakDbfs": -30.65,
+     "referencePeakDbfs": -27.86,
+     "excessOverReferenceDb": -2.79,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 29,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 280.462,
+     "gapEnd": 284.912,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      279.462,
+      280.462
+     ],
+     "gapPeakDbfs": -25.43,
+     "referencePeakDbfs": -0.83,
+     "excessOverReferenceDb": -24.6,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 284.762,
+     "gapEnd": 284.912,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      283.762,
+      284.762
+     ],
+     "gapPeakDbfs": -28.32,
+     "referencePeakDbfs": -27.65,
+     "excessOverReferenceDb": -0.66,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 30,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 289.037,
+     "gapEnd": 293.487,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      288.037,
+      289.037
+     ],
+     "gapPeakDbfs": -25.42,
+     "referencePeakDbfs": -3.79,
+     "excessOverReferenceDb": -21.63,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 293.337,
+     "gapEnd": 293.487,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      292.337,
+      293.337
+     ],
+     "gapPeakDbfs": -26.78,
+     "referencePeakDbfs": -25.42,
+     "excessOverReferenceDb": -1.36,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 31,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 297.542,
+     "gapEnd": 301.992,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      296.542,
+      297.542
+     ],
+     "gapPeakDbfs": -25.95,
+     "referencePeakDbfs": -2.89,
+     "excessOverReferenceDb": -23.06,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 301.842,
+     "gapEnd": 301.992,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      300.842,
+      301.842
+     ],
+     "gapPeakDbfs": -25.95,
+     "referencePeakDbfs": -26.47,
+     "excessOverReferenceDb": 0.53,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 32,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 308.09,
+     "gapEnd": 312.54,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      307.09,
+      308.09
+     ],
+     "gapPeakDbfs": -25.44,
+     "referencePeakDbfs": -2.55,
+     "excessOverReferenceDb": -22.89,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 312.39,
+     "gapEnd": 312.54,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      311.39,
+      312.39
+     ],
+     "gapPeakDbfs": -25.44,
+     "referencePeakDbfs": -25.65,
+     "excessOverReferenceDb": 0.21,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 33,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 317.373,
+     "gapEnd": 321.823,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      316.373,
+      317.373
+     ],
+     "gapPeakDbfs": -26.45,
+     "referencePeakDbfs": -2.16,
+     "excessOverReferenceDb": -24.29,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 321.673,
+     "gapEnd": 321.823,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      320.673,
+      321.673
+     ],
+     "gapPeakDbfs": -26.45,
+     "referencePeakDbfs": -26.81,
+     "excessOverReferenceDb": 0.36,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 34,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 326.299,
+     "gapEnd": 330.749,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      325.299,
+      326.299
+     ],
+     "gapPeakDbfs": -27.76,
+     "referencePeakDbfs": -2.08,
+     "excessOverReferenceDb": -25.68,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 330.599,
+     "gapEnd": 330.749,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      329.599,
+      330.599
+     ],
+     "gapPeakDbfs": -27.85,
+     "referencePeakDbfs": -27.76,
+     "excessOverReferenceDb": -0.08,
+     "flagAbovePlus1Db": false
+    }
+   },
+   {
+    "afterLine": 35,
+    "ours_speechEnd_to_nextStart": {
+     "gapStart": 337.148,
+     "gapEnd": 341.598,
+     "gapLen": 4.45,
+     "referenceInterval": [
+      336.148,
+      337.148
+     ],
+     "gapPeakDbfs": -26.95,
+     "referencePeakDbfs": -3.42,
+     "excessOverReferenceDb": -23.53,
+     "flagAbovePlus1Db": false
+    },
+    "theirs_cueEnd_to_nextCueStart": {
+     "gapStart": 341.448,
+     "gapEnd": 341.598,
+     "gapLen": 0.15,
+     "referenceInterval": [
+      340.448,
+      341.448
+     ],
+     "gapPeakDbfs": -26.95,
+     "referencePeakDbfs": -27.66,
+     "excessOverReferenceDb": 0.71,
+     "flagAbovePlus1Db": false
+    }
+   }
+  ]
+ },
+ "tailFade": {
+  "outroEndSec": 366.217,
+  "fadeStartSec": 366.217,
+  "fadeEndSec": 367.267,
+  "fadeSpanSec": 1.05,
+  "trueSilenceSec": 0.5,
+  "audioEndSec": 367.767,
+  "pcmLastNonZeroSampleSec": 367.248,
+  "note": "the bed-only region after the final outro clip is ramped linearly to zero and the last 0.50 s of the PCM is held at exactly zero; the video is copied untouched and the audio re-encoded from this PCM in all three renditions"
+ },
+ "packRecord": {
+  "note": "the exact inputs this day was built from",
+  "packPath": "/downloads/b2-day18-w.tar-4991c005.gz",
+  "packSha256": "5c0d7f589b128b95ee9eb5e7135d000cd5a3ea9c25e276b9ff729f77d5a32f5b",
+  "packBytes": 8983436,
+  "sourcePackSha256": "5c0d7f589b128b95ee9eb5e7135d000cd5a3ea9c25e276b9ff729f77d5a32f5b",
+  "timelinePath": "jobs/day18/segmeta.json",
+  "timelineSha256": "215190a19a4dcde64cdd736b6a2bd6c30e94b61e9fccc65639aef258657fe031",
+  "timelineSamples": 16218505,
+  "timelineSampleRate": 44100,
+  "timelineSeconds": 367.767,
+  "installedTakes": [],
+  "encodeException": {
+   "rendition": "480",
+   "bitrate": "96k",
+   "defaultBitrate": "80k",
+   "reason": "at 80k the 480 measured -0.06 dBTP, above the -0.2 dBTP gate; re-encoded at 96k from the same PCM mix, which reads -0.62 dBTP. Video untouched.",
+   "measuredAt80k": -0.06,
+   "measuredAt96k": -0.62
+  },
+  "tailFade": {
+   "see": "manifest.tailFade",
+   "fadeEndsSec": 367.226,
+   "trueSilenceSec": 0.5
+  }
+ },
+ "sourceToStagedDeltaNote": "diagnostic only: staged 1080 audible-span ratio minus the final-pack source wav audible-span ratio, both the 5%-of-peak measurement. Not the mp3 cross-check and not either full-clip figure. The staged 1080 figure at the manifest take offsets still governs; the sign and size of this shift are not predictable from the shipped audio.",
+ "replacementsNote": "takes replaced after the pack was issued: line, what it read before, what it reads now, and why. An empty list means the day shipped with its pack takes.",
+ "methods": {
+  "stagedGoverning": "decode the staged 1080 audio to mono 44.1 kHz; slice the normal take from take1_start_sec to take1_end_sec and the slow take from take2_start_sec to take2_end_sec; for each slice peak-normalise to 0.9, trim to the first and last sample above 0.01 keeping 10 ms before and 50 ms after, then take the span between the first and last sample above 5% of that slice peak; stagedGoverning is slow span over normal span. stagedFullClip is the same two windows by duration, (take2_end_sec - take2_start_sec) / (take1_end_sec - take1_start_sec), with no trimming and no normalisation. This is the governing gate, band 1.15-2.00 inclusive. stagedFullClip is a DURATION ratio that does not govern: it is the ratio of the two trimmed clip durations at the manifest take windows (timeline basis), and it differs from the audible-span figure by however much silence each take window carries and can fall either side of it, so the two are never presented as if they should agree. A duration ratio taken on the untrimmed wav files instead (10.760 s over 6.040 s on day 17 s01 = 1.7815 against 10.411 over 5.485 = 1.8982 on the trimmed clips) is a different denominator and is never quoted without naming its basis.",
+  "mp3CrossCheck": "decode the shipped line mp3 to mono 44.1 kHz, RMS in 10 ms frames, audible extent from the first to the last frame above -40 dBFS, candidate cuts at every ordered pair of sub--40 dBFS runs inside it, keep pairs leaving three blocks of at least 0.5 s whose duration over its manifest take window is 0.85-1.02, take the smallest spread; governing is the 5%-of-peak span ratio on the chosen blocks, full clip their duration ratio. Evidence that the three expected takes are present, not a gate: its block edges are the frame-level quiet points, not the manifest windows, so it can differ from the staged figure by 0.05-0.08 where the takes differ in lead and tail silence, and the direction of that difference is not predictable from the shipped audio. Per line, mp3Diagnostics records the admissible-pair count, the chosen cuts relative to the first audible frame, the window ratios and the spread. mp3FullClip is a duration ratio that does not govern and is never a second gate.",
+  "dryTakeCrossCheck": "mp3Governing and mp3FullClip are a DRY-TAKE CROSS-CHECK on the shipped line mp3. It tracks the source wav, not the staged mix, so it is not a second measurement of the staged audio and the two are never averaged. The staged 1080 audible-span ratio alone governs acceptance. Per line, headroomToCeiling is 2.00 minus the higher of the staged and dry-take readings, and nearCeiling is true when that higher reading is 1.92 or above (within 0.08 of the ceiling)."
+ },
+ "frameCheck": {
+  "expectedFrames": 11032,
+  "expectedFramesBasis": "the decoded frame count of the 1080, which is the source video copied through to the 720 and 480; not the audio timeline length",
+  "timelineSec": 367.767,
+  "timelineSecLabel": "rendered timeline length, recorded separately and not a frame expectation",
+  "fps": 30,
+  "renditions": {
+   "1080.mp4": 11032,
+   "720.mp4": 11032,
+   "480.mp4": 11032
+  },
+  "pass": true
+ },
+ "measuredStreams": {
+  "1080.mp4": {
+   "frames": 11032,
+   "videoSec": 367.733333,
+   "audioSec": 367.766009,
+   "bytes": 29458175
+  },
+  "720.mp4": {
+   "frames": 11032,
+   "videoSec": 367.733333,
+   "audioSec": 367.766009,
+   "bytes": 18716750
+  },
+  "480.mp4": {
+   "frames": 11032,
+   "videoSec": 367.733333,
+   "audioSec": 367.766009,
+   "bytes": 13160347
+  }
+ },
+ "audio": {
+  "gainAppliedDb": -0.2,
+  "gainMethod": "ebur128 integrated on mix44.pcm, gain = round(-17.3 - integrated, 2), applied once on PCM, no second pass; refused if the computed gain leaves +-6 dB",
+  "mixIntegratedBeforeGainLufs": -17.1,
+  "mixTruePeakBeforeGainDbtp": -0.5,
+  "targetLufs": -17.3,
+  "targetLufsNote": "the gain is computed so the mix integrates to -17.3 LUFS before delivery normalisation; the delivered renditions then measure about -17.35 to -17.45, inside the -17.2 delivery target with true peak at or below -0.2 dBTP",
+  "renditions": {
+   "1080.mp4": {
+    "lufs": -17.42,
+    "truePeakDbtp": -0.77,
+    "lra": 19.4,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "720.mp4": {
+    "lufs": -17.44,
+    "truePeakDbtp": -0.62,
+    "lra": 19.4,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "480.mp4": {
+    "lufs": -17.44,
+    "truePeakDbtp": -0.62,
+    "lra": 19.4,
+    "fullScaleSamples": 0,
+    "pass": true
+   }
+  },
+  "truePeakGate": "every rendition at or below -0.2 dBTP"
+ },
+ "renditions": {
+  "1080.mp4": {
+   "joinedSha256": "5320e19a1b0e5b96a781f652af784cc5e33b743a010112c020eda3053c2a0ad4",
+   "joinedBytes": 29458175,
+   "parts": [
+    "1080.mp4.part01",
+    "1080.mp4.part02"
+   ],
+   "partBytes": [
+    24000000,
+    5458175
+   ]
+  },
+  "720.mp4": {
+   "joinedSha256": "df90620b05d7b5b4fc876faf549a4b3bf70cb8403ee09bda6c9b6b947edaa851",
+   "joinedBytes": 18716750,
+   "parts": [
+    "720.mp4.part01"
+   ],
+   "partBytes": [
+    18716750
+   ]
+  },
+  "480.mp4": {
+   "joinedSha256": "446b647d973fa3dd033f88f314f7971b53bc176dcc7199b886d52d8eea20c762",
+   "joinedBytes": 13160347,
+   "parts": [
+    "480.mp4.part01"
+   ],
+   "partBytes": [
+    13160347
+   ]
+  }
+ }
+}
