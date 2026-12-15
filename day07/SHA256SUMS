@@ -1,0 +1,25 @@
+c9509ddf90a99ff1dd67713d0a102fadd8cd2b3236cdf1189b9f0f9650b89bd6  1080.mp4
+# 1080.mp4 is the rejoined file: cat 1080.mp4.part01 1080.mp4.part02 > 1080.mp4  (sha256sum -c flags this one line until the parts are rejoined)
+# 1080.mp4 joined size 31953411 bytes (24000000 + 7953411)
+907ac413d1df258c0a18442813a68537196c33660fbd46c4056b9e1f20acc5d0  1080.mp4.part01
+4a9b7c7b42cb28f695119c00aefff255c99f81ebd4a61e2e0a806c0246ead89d  1080.mp4.part02
+e2cbda9513c7f453f08dd21e57bc9cf5f05dd0ed8162e6554763799be8be14dd  480.mp4
+# 480.mp4 is the rejoined file: cat 480.mp4.part01 > 480.mp4  (sha256sum -c flags this one line until the parts are rejoined)
+# 480.mp4 joined size 12950426 bytes (12950426)
+e2cbda9513c7f453f08dd21e57bc9cf5f05dd0ed8162e6554763799be8be14dd  480.mp4.part01
+f3965b19fd95fe57b2b15908782e38e3013b5b1d1d52f8557afe157a752b10e5  720.mp4
+# 720.mp4 is the rejoined file: cat 720.mp4.part01 > 720.mp4  (sha256sum -c flags this one line until the parts are rejoined)
+# 720.mp4 joined size 19738169 bytes (19738169)
+f3965b19fd95fe57b2b15908782e38e3013b5b1d1d52f8557afe157a752b10e5  720.mp4.part01
+7634aa0e73cd3e4b794cae828cb0d37cc0ba64363e96e7ded7050bf6ece635ae  ar.vtt
+89794cb3d358a7cb0d76edc7558cdc8372604c510cafe766efc384f8b7f5ecae  lines/day07-line001.mp3
+e6e6b96c94bebb9ea6ba6c1aee063a1266b3419e98aecbb4310953eb5984f61f  lines/day07-line002.mp3
+67fc116aa06a6b75a4b187838af197a46a1beac97cd512b71b2c460f8e5ed0c7  lines/day07-line003.mp3
+efd580309a3be573d12ed24be0b752f1264cfa05f7f2664aa7e7658a902bbfae  lines/day07-line004.mp3
+f6a74a85e9ec5f7c2c77c5756138dbe046e273ebe7cce822cf8eb18066c44bd5  lines/day07-line005.mp3
+fb1909c5aa21df650dff62463c66e2a08e34c8d1a836e94c5724907b66602331  lines/day07-line006.mp3
+5b21328c8582bcae36cbfaa6bb6d7937eb5612fc85c98b4a40eb542f5e09a612  lines/day07-line007.mp3
+c0826266ac51b90807b2ed2431ba3b7c71ca032f7cf2e1b9b9d194dee76c0716  lines/day07-line008.mp3
+a25b5d2cb6625007d8043af4be3a62c5e1422ee45b4db4637885a218731d89ef  lines/day07-line009.mp3
+85fcda850fe13b6ba1b87595a0826be8fd293485bc91e803566ee7f00c11389d  lines/day07-line010.mp3
+da22dcc1aae6b9c0de02b0355f91602f97b5fc1bd6a08e0386a451f3580de756  manifest.json
