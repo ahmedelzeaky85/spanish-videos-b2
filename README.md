@@ -6,6 +6,8 @@ Derived file: `1080.mp4` is not in `SHA256SUMS` as a physical object; it is the 
 
 The release set for each day is the set its manifest declares, item by item: the three renditions, the caption and the line clips, plus the two record files. Nothing else in a staging folder is part of the release, even when it is listed and hashes correctly.
 
+Day 30 carries two renditions, 720p and 480p, and no 1080p, and that is deliberate rather than an omission. Its 1080 is 106,023,072 bytes, which is 101.11 MiB against GitHub's 100 MiB repository file limit, so it cannot be a blob here; its digest is 158962e8d86d2ff183169df4c938b5d514fc8ae71bd6c85409d7f956a460cf1d. The 720 at 65.52 MB and the 480 at 45.45 MB are both present and both verified. A release asset was tried, tagged to d088e91, and verified to serve those exact bytes, and was rejected because it sends no access-control-allow-origin header on either the 302 or the 200 while raw.githubusercontent.com does and the app fetches renditions cross-origin, so it would have played for nobody; the release and its tag were then deleted. LFS would serve a pointer rather than the media, a re-encode would change accepted bytes, and object storage would cost egress. The app's quality list is the ordered 480p, 720p, 1080p, 240p and it picks the first rendition present, so a learner on day 30 gets 480p by default exactly as on every other day and can choose 720p.
+
 | day | line clips | 1080.mp4 sha256 (derived) | video sec |
 |---|---|---|---|
 | day01 | 10 | 4efcfe53ab5c9f001fe9c39e74d323047a9ca5cb73931015af1f1122724810af | 316.867 |
