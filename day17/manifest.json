@@ -1,0 +1,808 @@
+{
+ "level": "b2",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "slowRatioMethod": "ONE METHOD: audible span at 5% of peak, measured on the source wav takes here and on the staged 1080 in the report block. slowRatioGate and slowRatio are the SOURCE WAV governing figure; the staged governing and staged full-clip figures are measured after render from the take windows below and are quoted in the block. Definitions: span ratio measured on the wav takes, each clip peak-normalised to 0.9, trimmed to the first and last sample above 0.01 keeping 10 ms before and 50 ms after, span between the first and last sample above 5% of that clip peak. slowRatioGateDb is the same span at a -40 dBFS floor. slowRatioFullTake (whole-file slow over whole-file normal, edge pauses included) is REPORTING ONLY and is not a gate. slowRatioGateDb is the same span at a -40 dBFS floor and is a DIAGNOSTIC ONLY: it is never the number quoted in a report block. The gate is the staged governing figure, never the mp3 file durations, which carry every take for the line and encoder padding at both edges.",
+ "slowRatioNote": "logged, not used to pass or fail a day by itself; the pre-render duration gate refuses a day whose slow take is below 1.15 or above 2.00 times its normal take",
+ "timeline": {
+  "video_sec": 305.766667,
+  "audio_sec": 305.76,
+  "intro_end_sec": 14.829,
+  "first_outro_sound_sec": 288.351,
+  "timelineAudioSec": 305.782,
+  "note": "video_sec and audio_sec are the measured 1080 streams; timelineAudioSec is the rendered timeline length"
+ },
+ "encode": {
+  "sliceFrames": 1100,
+  "sliceNote": "each rendition is encoded in 1100-frame slices and concatenated with -c copy, because a longer slice outruns a single run on this one-CPU box",
+  "x264": {
+   "720.mp4": "preset medium, crf 21, scale 720:1280, aac 96k",
+   "480.mp4": "preset medium, crf 23, scale 480:854, aac 80k"
+  },
+  "audioSource": "out/mix44.pcm remuxed into each rendition (never the 1080 master audio)",
+  "audioBitratesShipped": {
+   "1080.mp4": 133549,
+   "720.mp4": 98900,
+   "480.mp4": 82379
+  },
+  "audioBitrateNote": "nominal audio bitrates: 1080 128k, 720 96k, 480 80k"
+ },
+ "takeGate": {
+  "gate": "slowRatioGate",
+  "gateRule": "audible-span ratio, slow take over normal take: each clip peak-normalised to 0.9, trimmed to the first and last sample above 0.01 (10 ms lead-in, 50 ms tail kept), span measured between the first and last sample above 5% of that clip peak",
+  "band": "1.15-2.00, no allowance",
+  "governsOn": "staged media (the rendered 1080), same 5%-of-peak window rule, take windows below",
+  "linesOverBand": [],
+  "gateRange": [
+   1.581,
+   1.92
+  ],
+  "secondary": "slowRatioFullTake (whole-file slow over whole-file normal) and slowRatioGateDb (-40 dBFS window) are recorded per line but are not the gate",
+  "gateRangeMeaning": "verified staged audible-span range (staged 1080 at manifest take offsets), not the source-wav range",
+  "sourceWavRange": [
+   1.597,
+   1.842
+  ],
+  "stagedRangeFullClip": [
+   1.582,
+   1.899
+  ]
+ },
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "es-b2-day17-s01",
+   "es": "Cuando dijo que el problema era de organización, dio en el clavo, aunque en la sala nadie quería reconocerlo.",
+   "ar": "حين قال إن المشكلة في التنظيم، أصاب كبد الحقيقة، وإن لم يرد أحد في القاعة أن يعترف بذلك.",
+   "bytes": 215661,
+   "start_sec": 15.779,
+   "speech_end_sec": 38.357,
+   "cue_start_sec": 15.779,
+   "cue_end_sec": 42.657,
+   "line_audio_start_sec": 15.779,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.898,
+   "slowRatioGate": 1.842,
+   "slowRatioGateDb": 1.908,
+   "take1_start_sec": 15.779,
+   "take1_end_sec": 21.263,
+   "take2_start_sec": 21.763,
+   "take2_end_sec": 32.175,
+   "take3_start_sec": 32.675,
+   "take3_end_sec": 38.357,
+   "slow_ratio": 1.842,
+   "slow_ratio_db": 1.908,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.92,
+   "stagedFullClip": 1.899,
+   "sourceToStagedDelta": 0.078,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.842,
+   "mp3FullClip": 1.85,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.41,
+     16.32
+    ],
+    "windowRatios": [
+     0.987,
+     0.961,
+     0.957
+    ],
+    "spread": 0.0291,
+    "quietRuns": 48
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.92,
+   "headroomToCeiling": 0.08,
+   "nearCeiling": true
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "es-b2-day17-s02",
+   "es": "Estaba en las nubes durante toda la reunión, y al final tuvo que preguntarme de qué habíamos hablado.",
+   "ar": "كان شارد الذهن طوال الاجتماع، وفي النهاية اضطر أن يسألني عمّ تحدثنا.",
+   "bytes": 227181,
+   "start_sec": 42.807,
+   "speech_end_sec": 66.827,
+   "cue_start_sec": 42.807,
+   "cue_end_sec": 71.127,
+   "line_audio_start_sec": 42.807,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.635,
+   "slowRatioGate": 1.664,
+   "slowRatioGateDb": 1.641,
+   "take1_start_sec": 42.807,
+   "take1_end_sec": 49.184,
+   "take2_start_sec": 49.684,
+   "take2_end_sec": 60.106,
+   "take3_start_sec": 60.606,
+   "take3_end_sec": 66.827,
+   "slow_ratio": 1.664,
+   "slow_ratio_db": 1.641,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.594,
+   "stagedFullClip": 1.634,
+   "sourceToStagedDelta": -0.07,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.661,
+   "mp3FullClip": 1.662,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.29,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.03,
+     16.93
+    ],
+    "windowRatios": [
+     0.946,
+     0.961,
+     0.979
+    ],
+    "spread": 0.0334,
+    "quietRuns": 38
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.661,
+   "headroomToCeiling": 0.339,
+   "nearCeiling": false
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "es-b2-day17-s03",
+   "es": "Metí la pata en la cena: pregunté por su marido sin saber que se habían separado el mes pasado.",
+   "ar": "أخطأت في العشاء: سألت عن زوجها وأنا لا أعرف أنهما انفصلا الشهر الماضي.",
+   "bytes": 195309,
+   "start_sec": 71.277,
+   "speech_end_sec": 91.302,
+   "cue_start_sec": 71.277,
+   "cue_end_sec": 95.602,
+   "line_audio_start_sec": 71.277,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.645,
+   "slowRatioGate": 1.734,
+   "slowRatioGateDb": 1.652,
+   "take1_start_sec": 71.277,
+   "take1_end_sec": 76.54,
+   "take2_start_sec": 77.04,
+   "take2_end_sec": 85.697,
+   "take3_start_sec": 86.197,
+   "take3_end_sec": 91.302,
+   "slow_ratio": 1.734,
+   "slow_ratio_db": 1.652,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.657,
+   "stagedFullClip": 1.645,
+   "sourceToStagedDelta": -0.077,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.734,
+   "mp3FullClip": 1.731,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.24,
+    "chosenCutsSecRelativeToFirstAudible": [
+     4.95,
+     14.1
+    ],
+    "windowRatios": [
+     0.941,
+     0.99,
+     0.985
+    ],
+    "spread": 0.0494,
+    "quietRuns": 35
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.734,
+   "headroomToCeiling": 0.266,
+   "nearCeiling": false
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "es-b2-day17-s04",
+   "es": "No te lo tomes a mal, pero ese comentario tuyo fue echar leña al fuego delante de todo el mundo.",
+   "ar": "لا تأخذ الأمر على أنه إساءة، لكن تعليقك ذاك كان صبًّا للزيت على النار أمام الجميع.",
+   "bytes": 214125,
+   "start_sec": 95.752,
+   "speech_end_sec": 118.135,
+   "cue_start_sec": 95.752,
+   "cue_end_sec": 122.435,
+   "line_audio_start_sec": 95.752,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.773,
+   "slowRatioGate": 1.813,
+   "slowRatioGateDb": 1.781,
+   "take1_start_sec": 95.752,
+   "take1_end_sec": 101.266,
+   "take2_start_sec": 101.766,
+   "take2_end_sec": 111.541,
+   "take3_start_sec": 112.041,
+   "take3_end_sec": 118.135,
+   "slow_ratio": 1.813,
+   "slow_ratio_db": 1.781,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.874,
+   "stagedFullClip": 1.773,
+   "sourceToStagedDelta": 0.061,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.814,
+   "mp3FullClip": 1.813,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.25,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.19,
+     15.48
+    ],
+    "windowRatios": [
+     0.941,
+     0.963,
+     0.953
+    ],
+    "spread": 0.0214,
+    "quietRuns": 44
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.874,
+   "headroomToCeiling": 0.126,
+   "nearCeiling": false
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "es-b2-day17-s05",
+   "es": "Cuesta un ojo de la cara, pero el piso está tan bien situado que al final hemos dicho que sí.",
+   "ar": "السعر باهظ جدًا، لكن الشقة في موقع جيد إلى حد أننا وافقنا في النهاية.",
+   "bytes": 218925,
+   "start_sec": 122.585,
+   "speech_end_sec": 145.556,
+   "cue_start_sec": 122.585,
+   "cue_end_sec": 149.856,
+   "line_audio_start_sec": 122.585,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.77,
+   "slowRatioGate": 1.729,
+   "slowRatioGateDb": 1.778,
+   "take1_start_sec": 122.585,
+   "take1_end_sec": 128.447,
+   "take2_start_sec": 128.947,
+   "take2_end_sec": 139.321,
+   "take3_start_sec": 139.821,
+   "take3_end_sec": 145.556,
+   "slow_ratio": 1.729,
+   "slow_ratio_db": 1.778,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.727,
+   "stagedFullClip": 1.77,
+   "sourceToStagedDelta": -0.002,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.729,
+   "mp3FullClip": 1.771,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.8,
+     16.63
+    ],
+    "windowRatios": [
+     0.989,
+     0.99,
+     0.987
+    ],
+    "spread": 0.0031,
+    "quietRuns": 51
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.729,
+   "headroomToCeiling": 0.271,
+   "nearCeiling": false
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "es-b2-day17-s06",
+   "es": "Se le fue el santo al cielo y olvidó la cita más importante de todo el trimestre, aunque la tenía apuntada.",
+   "ar": "غاب عن ذهنه الموعد الأهم في الربع كله، وإن كان قد دوّنه عنده.",
+   "bytes": 228141,
+   "start_sec": 150.006,
+   "speech_end_sec": 174.145,
+   "cue_start_sec": 150.006,
+   "cue_end_sec": 178.445,
+   "line_audio_start_sec": 150.006,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.591,
+   "slowRatioGate": 1.597,
+   "slowRatioGateDb": 1.596,
+   "take1_start_sec": 150.006,
+   "take1_end_sec": 156.608,
+   "take2_start_sec": 157.108,
+   "take2_end_sec": 167.609,
+   "take3_start_sec": 168.109,
+   "take3_end_sec": 174.145,
+   "slow_ratio": 1.597,
+   "slow_ratio_db": 1.596,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.598,
+   "stagedFullClip": 1.591,
+   "sourceToStagedDelta": 0.001,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.598,
+   "mp3FullClip": 1.599,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.02,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.51,
+     17.5
+    ],
+    "windowRatios": [
+     0.986,
+     0.991,
+     0.987
+    ],
+    "spread": 0.0053,
+    "quietRuns": 55
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.598,
+   "headroomToCeiling": 0.402,
+   "nearCeiling": false
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "es-b2-day17-s07",
+   "es": "Ese chico promete, pero habla por los codos y a veces se pierde en los detalles menos importantes.",
+   "ar": "هذا الشاب واعد، لكنه يتكلم كثيرًا بلا توقف، وأحيانًا يضيع في التفاصيل الأقل أهمية.",
+   "bytes": 221805,
+   "start_sec": 178.595,
+   "speech_end_sec": 201.941,
+   "cue_start_sec": 178.595,
+   "cue_end_sec": 206.241,
+   "line_audio_start_sec": 178.595,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.609,
+   "slowRatioGate": 1.647,
+   "slowRatioGateDb": 1.615,
+   "take1_start_sec": 178.595,
+   "take1_end_sec": 184.836,
+   "take2_start_sec": 185.336,
+   "take2_end_sec": 195.379,
+   "take3_start_sec": 195.879,
+   "take3_end_sec": 201.941,
+   "slow_ratio": 1.647,
+   "slow_ratio_db": 1.615,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.643,
+   "stagedFullClip": 1.609,
+   "sourceToStagedDelta": -0.004,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.65,
+   "mp3FullClip": 1.648,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.3,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.88,
+     16.42
+    ],
+    "windowRatios": [
+     0.942,
+     0.965,
+     0.953
+    ],
+    "spread": 0.0227,
+    "quietRuns": 54
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.65,
+   "headroomToCeiling": 0.35,
+   "nearCeiling": false
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "es-b2-day17-s08",
+   "es": "Está claro que no te caen bien, pero no hace falta que le pongas la zancadilla delante de los demás.",
+   "ar": "من الواضح أنه لا يعجبك، لكن لا حاجة إلى أن تعرقله أمام الآخرين.",
+   "bytes": 209901,
+   "start_sec": 206.391,
+   "speech_end_sec": 228.239,
+   "cue_start_sec": 206.391,
+   "cue_end_sec": 232.539,
+   "line_audio_start_sec": 206.391,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.782,
+   "slowRatioGate": 1.809,
+   "slowRatioGateDb": 1.791,
+   "take1_start_sec": 206.391,
+   "take1_end_sec": 211.938,
+   "take2_start_sec": 212.438,
+   "take2_end_sec": 222.326,
+   "take3_start_sec": 222.826,
+   "take3_end_sec": 228.239,
+   "slow_ratio": 1.809,
+   "slow_ratio_db": 1.791,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.784,
+   "stagedFullClip": 1.783,
+   "sourceToStagedDelta": -0.025,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.809,
+   "mp3FullClip": 1.795,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.47,
+     15.86
+    ],
+    "windowRatios": [
+     0.986,
+     0.993,
+     0.935
+    ],
+    "spread": 0.0583,
+    "quietRuns": 45
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.809,
+   "headroomToCeiling": 0.191,
+   "nearCeiling": false
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "es-b2-day17-s09",
+   "es": "Me quedé de piedra cuando me dijo que se mudaba a otra ciudad y dejaba el trabajo la semana siguiente.",
+   "ar": "تسمّرت في مكاني حين قال لي إنه سينتقل إلى مدينة أخرى ويترك العمل الأسبوع القادم.",
+   "bytes": 223917,
+   "start_sec": 232.689,
+   "speech_end_sec": 256.293,
+   "cue_start_sec": 232.689,
+   "cue_end_sec": 260.593,
+   "line_audio_start_sec": 232.689,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.616,
+   "slowRatioGate": 1.628,
+   "slowRatioGateDb": 1.622,
+   "take1_start_sec": 232.689,
+   "take1_end_sec": 239.203,
+   "take2_start_sec": 239.703,
+   "take2_end_sec": 250.231,
+   "take3_start_sec": 250.731,
+   "take3_end_sec": 256.293,
+   "slow_ratio": 1.628,
+   "slow_ratio_db": 1.622,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.628,
+   "stagedFullClip": 1.616,
+   "sourceToStagedDelta": 0.0,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.628,
+   "mp3FullClip": 1.634,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.39,
+     17.45
+    ],
+    "windowRatios": [
+     0.981,
+     0.992,
+     0.983
+    ],
+    "spread": 0.0107,
+    "quietRuns": 39
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.628,
+   "headroomToCeiling": 0.372,
+   "nearCeiling": false
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "es-b2-day17-s10",
+   "es": "Cuidado con estas expresiones en un correo formal: suenan muy bien en la calle y muy mal por escrito.",
+   "ar": "احذروا هذه التعابير في رسالة رسمية: تبدو جيدة في الشارع وسيئة جدًا في الكتابة.",
+   "bytes": 182445,
+   "start_sec": 260.743,
+   "speech_end_sec": 283.301,
+   "cue_start_sec": 260.743,
+   "cue_end_sec": 283.451,
+   "line_audio_start_sec": 260.743,
+   "tail_after_sec": 0.0,
+   "slowRatioFullTake": 1.582,
+   "slowRatioGate": 1.66,
+   "slowRatioGateDb": 1.588,
+   "take1_start_sec": 260.743,
+   "take1_end_sec": 266.914,
+   "take2_start_sec": 267.414,
+   "take2_end_sec": 277.176,
+   "take3_start_sec": 277.676,
+   "take3_end_sec": 283.301,
+   "slow_ratio": 1.66,
+   "slow_ratio_db": 1.588,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.581,
+   "stagedFullClip": 1.582,
+   "sourceToStagedDelta": -0.079,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.66,
+   "mp3FullClip": 1.588,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.07,
+     16.36
+    ],
+    "windowRatios": [
+     0.984,
+     0.988,
+     0.926
+    ],
+    "spread": 0.0613,
+    "quietRuns": 40
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.66,
+   "headroomToCeiling": 0.34,
+   "nearCeiling": false
+  }
+ ],
+ "replacements": [
+  {
+   "line": "s01",
+   "sentence_id": "es-b2-day17-s01",
+   "before": {
+    "file": "w/s01-S.wav",
+    "bytes": 581840,
+    "sha256": "3a6655d002417799050f20ecc1c2292ecb71ffe35446c1a895445e492118ade0",
+    "sourceScreen": 2.128
+   },
+   "after": {
+    "file": "w/s01-S.wav",
+    "bytes": 524240,
+    "sha256": "1340570267bc529bc87598717ff4dc04eef554a6efa5ba9a7c148ea0507f0272",
+    "sourceScreen": 1.8421
+   },
+   "reason": "slow take screened 2.128 on the source wav, above the day's 1.95 pre-build threshold"
+  },
+  {
+   "line": "s08",
+   "sentence_id": "es-b2-day17-s08",
+   "before": {
+    "file": "w/s08-S.wav",
+    "bytes": 530000,
+    "sha256": "67c59be8322e8e25607cc1b1110fa185b56e6304367d14e87869b2286f77b76a",
+    "sourceScreen": 1.95
+   },
+   "after": {
+    "file": "w/s08-S.wav",
+    "bytes": 497360,
+    "sha256": "38e30ae5b110722d765ff67bcc497b666a950bf37bb63e80fe3147db079dccdd",
+    "sourceScreen": 1.8088
+   },
+   "reason": "slow take screened exactly on the day's 1.95 pre-build threshold"
+  },
+  {
+   "line": "s04",
+   "sentence_id": "es-b2-day17-s04",
+   "before": {
+    "file": "w/s04-S.wav",
+    "bytes": 524240,
+    "sha256": "f4b814dd37589534b4642f5fd9ea8fb10936b718841d136aba38a19f326040f6",
+    "sourceScreen": 1.931
+   },
+   "after": {
+    "file": "w/s04-S.wav",
+    "bytes": 491600,
+    "sha256": "18a07d3d5a9d8b5102c589019b549f27e6aec113212383c3ab4f50aada09f68d",
+    "sourceScreen": 1.8132
+   },
+   "reason": "retaken as margin at the reviewer's request, 1.931 was inside the 1.95 threshold but within 0.08 of the ceiling"
+  }
+ ],
+ "packRecord": {
+  "note": "the exact inputs this day was built and screened from: the installed pack tar, the regenerated timeline, and the takes that were replaced",
+  "packPath": "/downloads/b2-day17-w-final.tar.gz",
+  "packSha256": "35de357bdb1187573b6ab7c9b355860822c7edece7ac112dfa20020dd5ae7f4c",
+  "packBytes": 10806963,
+  "sourcePackPath": "/downloads/b2-day17-w.tar-632c7d5e.gz",
+  "sourcePackSha256": "979a8ecf693c8415dac9270c046096871c272ed251e551c72ea2b0a6494bf7ab",
+  "sourcePackBytes": 10899293,
+  "timelinePath": "jobs/day17/segmeta.json",
+  "timelineSha256": "c6ee6670fc829fc71ef44fc16f8d7e5e18a9bc090c75d0abca1ac9de732ea4b7",
+  "timelineSamples": 13484971,
+  "timelineSampleRate": 44100,
+  "timelineSeconds": 305.782,
+  "installedTakes": [
+   {
+    "line": "s01",
+    "file": "w/s01-S.wav",
+    "bytes": 524240,
+    "sha256": "1340570267bc529bc87598717ff4dc04eef554a6efa5ba9a7c148ea0507f0272",
+    "replacedSha256": "3a6655d002417799050f20ecc1c2292ecb71ffe35446c1a895445e492118ade0",
+    "replacedScreen": 2.128,
+    "screen": 1.8421,
+    "reason": "slow take screened 2.128 on the source wav, above the day's 1.95 pre-build threshold",
+    "replacedBytes": 581840
+   },
+   {
+    "line": "s08",
+    "file": "w/s08-S.wav",
+    "bytes": 497360,
+    "sha256": "38e30ae5b110722d765ff67bcc497b666a950bf37bb63e80fe3147db079dccdd",
+    "replacedScreen": 1.95,
+    "screen": 1.8088,
+    "reason": "slow take screened exactly on the day's 1.95 pre-build threshold",
+    "replacedSha256": "67c59be8322e8e25607cc1b1110fa185b56e6304367d14e87869b2286f77b76a",
+    "replacedBytes": 530000
+   },
+   {
+    "line": "s04",
+    "file": "w/s04-S.wav",
+    "bytes": 491600,
+    "sha256": "18a07d3d5a9d8b5102c589019b549f27e6aec113212383c3ab4f50aada09f68d",
+    "replacedScreen": 1.931,
+    "screen": 1.8132,
+    "reason": "retaken as margin at the reviewer's request, 1.931 was inside the 1.95 threshold but within 0.08 of the ceiling",
+    "replacedSha256": "f4b814dd37589534b4642f5fd9ea8fb10936b718841d136aba38a19f326040f6",
+    "replacedBytes": 524240
+   }
+  ],
+  "sensitivity45": {
+   "note": "sensitivity check only, on the three replaced lines; the gate stays at 5% of peak",
+   "gate": "5% of peak",
+   "s01": 1.8421,
+   "s08": 1.811,
+   "s04": 1.8133
+  },
+  "renderPause": {
+   "note": "the render was stopped and resumed across a hold; the resume fell on a standard 900-frame render-chunk boundary, so the 1080 carries no join that the eleven accepted days do not also carry",
+   "resumeFrame": 5400,
+   "resumeSeconds": 180.0,
+   "renderChunkFrames": 900,
+   "videoJoinsFrames": [
+    900,
+    1800,
+    2700,
+    3600,
+    4500,
+    5400,
+    6300,
+    7200,
+    8100,
+    9000
+   ],
+   "audioJoins": "none: one continuous AAC-LC 128k encode from mix44.pcm in every rendition",
+   "boundaryInTake": "s07 normal take, window 178.595-184.836 s; no discontinuity across it"
+  }
+ },
+ "sourceToStagedDeltaNote": "diagnostic only: staged 1080 audible-span ratio minus the final-pack source wav audible-span ratio, both the 5%-of-peak measurement. Not the mp3 cross-check and not either full-clip figure. The staged 1080 figure at the manifest take offsets still governs; the sign and size of this shift are not predictable from the shipped audio.",
+ "replacementsNote": "takes replaced after the pack was issued: line, what it read before, what it reads now, and why. An empty list means the day shipped with its pack takes.",
+ "methods": {
+  "stagedGoverning": "decode the staged 1080 audio to mono 44.1 kHz; slice the normal take from take1_start_sec to take1_end_sec and the slow take from take2_start_sec to take2_end_sec; for each slice peak-normalise to 0.9, trim to the first and last sample above 0.01 keeping 10 ms before and 50 ms after, then take the span between the first and last sample above 5% of that slice peak; stagedGoverning is slow span over normal span. stagedFullClip is the same two windows by duration, (take2_end_sec - take2_start_sec) / (take1_end_sec - take1_start_sec), with no trimming and no normalisation. This is the governing gate, band 1.15-2.00 inclusive. stagedFullClip is a DURATION ratio that does not govern: it is the ratio of the two trimmed clip durations at the manifest take windows (timeline basis), and it differs from the audible-span figure by however much silence each take window carries and can fall either side of it, so the two are never presented as if they should agree. A duration ratio taken on the untrimmed wav files instead (10.760 s over 6.040 s on day 17 s01 = 1.7815 against 10.411 over 5.485 = 1.8982 on the trimmed clips) is a different denominator and is never quoted without naming its basis.",
+  "mp3CrossCheck": "decode the shipped line mp3 to mono 44.1 kHz, RMS in 10 ms frames, audible extent from the first to the last frame above -40 dBFS, candidate cuts at every ordered pair of sub--40 dBFS runs inside it, keep pairs leaving three blocks of at least 0.5 s whose duration over its manifest take window is 0.85-1.02, take the smallest spread; governing is the 5%-of-peak span ratio on the chosen blocks, full clip their duration ratio. Evidence that the three expected takes are present, not a gate: its block edges are the frame-level quiet points, not the manifest windows, so it can differ from the staged figure by 0.05-0.08 where the takes differ in lead and tail silence, and the direction of that difference is not predictable from the shipped audio. Per line, mp3Diagnostics records the admissible-pair count, the chosen cuts relative to the first audible frame, the window ratios and the spread. mp3FullClip is a duration ratio that does not govern and is never a second gate.",
+  "dryTakeCrossCheck": "mp3Governing and mp3FullClip are a DRY-TAKE CROSS-CHECK on the shipped line mp3. It tracks the source wav, not the staged mix, so it is not a second measurement of the staged audio and the two are never averaged. The staged 1080 audible-span ratio alone governs acceptance. Per line, headroomToCeiling is 2.00 minus the higher of the staged and dry-take readings, and nearCeiling is true when that higher reading is 1.92 or above (within 0.08 of the ceiling)."
+ },
+ "frameCheck": {
+  "expectedFrames": 9173,
+  "timelineSec": 305.782,
+  "timelineSecLabel": "rendered timeline length, not the measured 1080 stream duration",
+  "fps": 30,
+  "renditions": {
+   "1080.mp4": 9173,
+   "720.mp4": 9173,
+   "480.mp4": 9173
+  },
+  "pass": true
+ },
+ "measuredStreams": {
+  "1080.mp4": {
+   "frames": 9173,
+   "videoSec": 305.766667,
+   "audioSec": 305.76,
+   "bytes": 30802524
+  },
+  "720.mp4": {
+   "frames": 9173,
+   "videoSec": 305.766667,
+   "audioSec": 305.780998,
+   "bytes": 19022960
+  },
+  "480.mp4": {
+   "frames": 9173,
+   "videoSec": 305.766667,
+   "audioSec": 305.780998,
+   "bytes": 12465600
+  }
+ },
+ "audio": {
+  "gainAppliedDb": -0.9,
+  "gainMethod": "ebur128 integrated on mix44.pcm, gain = round(-17.3 - integrated, 2), applied once on PCM, no second pass; refused if the computed gain leaves +-6 dB",
+  "mixIntegratedBeforeGainLufs": -16.4,
+  "mixTruePeakBeforeGainDbtp": -0.6,
+  "targetLufs": -17.3,
+  "targetLufsNote": "the gain is computed so the mix integrates to -17.3 LUFS before delivery normalisation; the delivered renditions then measure about -17.35 to -17.45, inside the -17.2 delivery target with true peak at or below -0.2 dBTP",
+  "renditions": {
+   "1080.mp4": {
+    "lufs": -17.36,
+    "truePeakDbtp": -1.47,
+    "lra": 6.5,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "720.mp4": {
+    "lufs": -17.38,
+    "truePeakDbtp": -1.42,
+    "lra": 6.5,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "480.mp4": {
+    "lufs": -17.37,
+    "truePeakDbtp": -1.11,
+    "lra": 6.5,
+    "fullScaleSamples": 0,
+    "pass": true
+   }
+  },
+  "truePeakGate": "every rendition at or below -0.2 dBTP"
+ },
+ "renditions": {
+  "1080.mp4": {
+   "joinedSha256": "1ff50f5f66adb59c2d9d1168731431a79f7df44884d6221d9bc310e8a3d81229",
+   "joinedBytes": 30802524,
+   "parts": [
+    "1080.mp4.part01",
+    "1080.mp4.part02"
+   ],
+   "partBytes": [
+    24000000,
+    6802524
+   ]
+  },
+  "720.mp4": {
+   "joinedSha256": "c21df5f13fefcb57b4fc65997b40f7fe8b5ef5026bf016e708295f0efc418568",
+   "joinedBytes": 19022960,
+   "parts": [
+    "720.mp4.part01"
+   ],
+   "partBytes": [
+    19022960
+   ]
+  },
+  "480.mp4": {
+   "joinedSha256": "44172fbaeea90b90e043131b72166aabbb3d76c4c7c04614cbfc5919db44ef35",
+   "joinedBytes": 12465600,
+   "parts": [
+    "480.mp4.part01"
+   ],
+   "partBytes": [
+    12465600
+   ]
+  }
+ }
+}
