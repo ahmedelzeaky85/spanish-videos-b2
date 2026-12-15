@@ -1,0 +1,1907 @@
+{
+ "level": "b2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "slowRatioMethod": "ONE METHOD: audible span at 5% of peak, measured on the source wav takes here and on the staged 1080 in the report block. slowRatioGate and slowRatio are the SOURCE WAV governing figure; the staged governing and staged full-clip figures are measured after render from the take windows below and are quoted in the block. Definitions: span ratio measured on the wav takes, each clip peak-normalised to 0.9, trimmed to the first and last sample above 0.01 keeping 10 ms before and 50 ms after, span between the first and last sample above 5% of that clip peak. slowRatioGateDb is the same span at a -40 dBFS floor. slowRatioFullTake (whole-file slow over whole-file normal, edge pauses included) is REPORTING ONLY and is not a gate. slowRatioGateDb is the same span at a -40 dBFS floor and is a DIAGNOSTIC ONLY: it is never the number quoted in a report block. The gate is the staged governing figure, never the mp3 file durations, which carry every take for the line and encoder padding at both edges.",
+ "slowRatioNote": "logged, not used to pass or fail a day by itself; the pre-render duration gate refuses a day whose slow take is below 1.15 or above 2.00 times its normal take",
+ "timeline": {
+  "video_sec": 291.2,
+  "audio_sec": 291.17,
+  "intro_end_sec": 14.493,
+  "first_outro_sound_sec": 272.106,
+  "timelineAudioSec": 291.227,
+  "note": "video_sec and audio_sec are the measured 1080 streams; timelineAudioSec is the rendered timeline length"
+ },
+ "lineageRecord": {
+  "whatThisIs": "every event of this day build lineage, in the order written, carried inside this checksummed file. Identities are given in full, 64 hex characters, never as a prefix. atUtc is a write time, not the time the operation began.",
+  "eventCount": 18,
+  "counts": {
+   "sourceScreen": 8,
+   "timeline": 8,
+   "renderStart": 2
+  },
+  "howStartsAreRecorded": "a render start entry is written only when at least one chunk of the render is missing or short at the moment the run reaches the render, so a run that only encoded, gained, muxed or re-checked after the chunks were complete wrote no start entry because it rendered nothing. startKind says first or restart, and a restart carries an interruption field saying what the record shows about the run before it.",
+  "timestampFormatScope": {
+   "lineageAtUtc": "extended ISO 8601 with a +00:00 offset at second precision, exactly as the build runner writes it. It is preserved as recorded: not reformatted to the screen format and no milliseconds invented for it.",
+   "screenTimestamps": "YYYYMMDDTHHMMSS.sssZ with Z meaning UTC. This rule applies to the screen record timestamps and to the manifest screen fields, and to nothing else.",
+   "note": "the two formats are different on purpose and neither rule covers the other; atUtc is a write time, see atUtcMeaning on every event"
+  },
+  "installedTakeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+  "currentTimelineSha256": null,
+  "events": [
+   {
+    "event": "sourceScreen",
+    "atUtc": "2026-12-13T09:11:13+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "screen": "the take screen, run before or after the render as the event order shows (script name and path omitted from this copy)",
+    "verdict": "pass",
+    "inputCount": 34,
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered."
+   },
+   {
+    "event": "timeline",
+    "atUtc": "2026-12-13T09:11:14+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "timelineSha256": "33097a899d59dbb03405074ce0f112932853b9cbbcf5abbe5036c2f87085a177",
+    "mode": "regenerated",
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "inputs": {
+     "intro-1.wav": "1d66ea8586d83173de85c405349b757cb4fa1c0b810e0725c122cf791006d252",
+     "intro-2.wav": "12bd1f9a71652be849ae1ffcf0292a9fab8c72b0ea74654d933ae43e2a7b03d9",
+     "outro-1.wav": "0032b5176d7f02b52257b71b397130658ed98bc8eaa0e99f85bb9d4bab59e4de",
+     "outro-2.wav": "8f490f9911e5b466d6ac9568f6544f301f71e8864a658d604fcf6a033ccaa7fa",
+     "s01-S.wav": "7da118f7b018716729cf711ed0d1572a1b2e9ac6f734f816f129e36cb1c9f83b",
+     "s01-a.wav": "63a9a96b03c4acbc71590b4cd894a0dcf1bb39b2edd1a259231f8e680c116b20",
+     "s01-t3.wav": "f2746becc1fc61115f03833ecb7deb455af66a148c45762cd6cc5f9470dbe713",
+     "s02-S.wav": "f62df3f79b4d8cecbb6bc31871baf2324c3146753fe82c4ac2ee662e37779762",
+     "s02-a.wav": "01b79f6bca0b51509ae2107b61126170e46cacc6849416f86d30772e53a9178a",
+     "s02-t3.wav": "f4bd7a8b15f74e707f4952d1a8cbcf5d44decd30f3b3ecc30cfc9889f0e3d9e3",
+     "s03-S.wav": "0cdc8b3eee7f6c37b8b7ba33af08cb3da4880918ff1433eae3be7ba420619628",
+     "s03-a.wav": "c2e8c6dd58b513d319e1d4b18a370c38fa965df750f3010f384e6430b2e190f4",
+     "s03-t3.wav": "61cadfdfa43e8a3bc3fbeea838e7165d5b06b8fd90c0dcf09038239091b1536b",
+     "s04-S.wav": "a97aeb41f07314d6ceb27561d6b52993fa15da6f65c46602db65d8f08352d2db",
+     "s04-a.wav": "decd65df1045b5726200b7267b00069f4922a1f7ff3c6c28969de4335688da08",
+     "s04-t3.wav": "76d354f586c307fff1f43328d5fe4877f1bc9f92e97cc3ca888313a565041f1b",
+     "s05-S.wav": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297",
+     "s05-a.wav": "e7096284ba9cfb04b04120aaa3d876022029a5bf4de6d94d21a118e8a8dc2508",
+     "s05-t3.wav": "6fbfb31cb14179a45c71d375117a0e4efd4525faef1aff8f97bbf74888d9b630",
+     "s06-S.wav": "4a23dabd52e05b4772a78e7b493289c80cf35d12bbf2db74d85427617825fd2d",
+     "s06-a.wav": "d7b222b00adb4b7e21c1a3b7d08182c96b65d51e7c2e60787d69a64209cd8dee",
+     "s06-t3.wav": "8dc547d068a5f658fc9cffcd9da05dd6ffa06cffa647f1828f2d1147be52e753",
+     "s07-S.wav": "f2c4eea87511019085937238fabb38d149381210fbcfe9be1153707e8bb097e2",
+     "s07-a.wav": "32340a8740eb756649c5210af72e0cbe4a6d25caf064360995124846d161728f",
+     "s07-t3.wav": "fede89502990ffe8014b044832c1a111df3e3580ae46cbc2c8f49e4d3f5fc1e4",
+     "s08-S.wav": "39ca04c64e8bfbbb5b16a33ff7b9ccba2d742cd8172f97000d6e0b27b0a63083",
+     "s08-a.wav": "2758b9baca8acdcc55a2644edafd464ac3a69314980210c031f0dcb606281965",
+     "s08-t3.wav": "215d6b2569fe1fab8dce379b18a0259bed215919d0cc4884166e136c0db0e244",
+     "s09-S.wav": "2eaae59038f61371a039a77e65d6810a86a744389406a8e1ab4e4e9f46077ab5",
+     "s09-a.wav": "c904fc07414929ff8dca7c5890f2eec1514c427f7b4d01e7fbee73ad1c1d3a28",
+     "s09-t3.wav": "078092952ddab69cb02a61b87afa75643f178e8a201a7f8dc6b878a9d766f115",
+     "s10-S.wav": "a36c0cb988c08c49ac67134cdbffc8d349bb09080af2d9e00ce70e79ab94dbe5",
+     "s10-a.wav": "7fc2dcea8200cc7381667db2aa4277a0310c44c50a756f72e3c8352e1d0cb1ca",
+     "s10-t3.wav": "0d46955e6e60b80e187362cb8c1f48b303e9e642b6bdc875c4de6173f75e1c4c"
+    },
+    "previousTimelineSha256": null,
+    "regeneratedWithIdenticalDigest": false,
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered."
+   },
+   {
+    "event": "renderStart",
+    "atUtc": "2026-12-13T09:11:14+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "timelineSha256": "33097a899d59dbb03405074ce0f112932853b9cbbcf5abbe5036c2f87085a177",
+    "totalFrames": 8736,
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "startIndex": 1,
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered.",
+    "startKind": "first"
+   },
+   {
+    "event": "sourceScreen",
+    "atUtc": "2026-12-13T09:13:17+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "screen": "the take screen, run before or after the render as the event order shows (script name and path omitted from this copy)",
+    "verdict": "pass",
+    "inputCount": 34,
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered."
+   },
+   {
+    "event": "timeline",
+    "atUtc": "2026-12-13T09:13:17+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "timelineSha256": "33097a899d59dbb03405074ce0f112932853b9cbbcf5abbe5036c2f87085a177",
+    "mode": "reused",
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "inputs": {
+     "intro-1.wav": "1d66ea8586d83173de85c405349b757cb4fa1c0b810e0725c122cf791006d252",
+     "intro-2.wav": "12bd1f9a71652be849ae1ffcf0292a9fab8c72b0ea74654d933ae43e2a7b03d9",
+     "outro-1.wav": "0032b5176d7f02b52257b71b397130658ed98bc8eaa0e99f85bb9d4bab59e4de",
+     "outro-2.wav": "8f490f9911e5b466d6ac9568f6544f301f71e8864a658d604fcf6a033ccaa7fa",
+     "s01-S.wav": "7da118f7b018716729cf711ed0d1572a1b2e9ac6f734f816f129e36cb1c9f83b",
+     "s01-a.wav": "63a9a96b03c4acbc71590b4cd894a0dcf1bb39b2edd1a259231f8e680c116b20",
+     "s01-t3.wav": "f2746becc1fc61115f03833ecb7deb455af66a148c45762cd6cc5f9470dbe713",
+     "s02-S.wav": "f62df3f79b4d8cecbb6bc31871baf2324c3146753fe82c4ac2ee662e37779762",
+     "s02-a.wav": "01b79f6bca0b51509ae2107b61126170e46cacc6849416f86d30772e53a9178a",
+     "s02-t3.wav": "f4bd7a8b15f74e707f4952d1a8cbcf5d44decd30f3b3ecc30cfc9889f0e3d9e3",
+     "s03-S.wav": "0cdc8b3eee7f6c37b8b7ba33af08cb3da4880918ff1433eae3be7ba420619628",
+     "s03-a.wav": "c2e8c6dd58b513d319e1d4b18a370c38fa965df750f3010f384e6430b2e190f4",
+     "s03-t3.wav": "61cadfdfa43e8a3bc3fbeea838e7165d5b06b8fd90c0dcf09038239091b1536b",
+     "s04-S.wav": "a97aeb41f07314d6ceb27561d6b52993fa15da6f65c46602db65d8f08352d2db",
+     "s04-a.wav": "decd65df1045b5726200b7267b00069f4922a1f7ff3c6c28969de4335688da08",
+     "s04-t3.wav": "76d354f586c307fff1f43328d5fe4877f1bc9f92e97cc3ca888313a565041f1b",
+     "s05-S.wav": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297",
+     "s05-a.wav": "e7096284ba9cfb04b04120aaa3d876022029a5bf4de6d94d21a118e8a8dc2508",
+     "s05-t3.wav": "6fbfb31cb14179a45c71d375117a0e4efd4525faef1aff8f97bbf74888d9b630",
+     "s06-S.wav": "4a23dabd52e05b4772a78e7b493289c80cf35d12bbf2db74d85427617825fd2d",
+     "s06-a.wav": "d7b222b00adb4b7e21c1a3b7d08182c96b65d51e7c2e60787d69a64209cd8dee",
+     "s06-t3.wav": "8dc547d068a5f658fc9cffcd9da05dd6ffa06cffa647f1828f2d1147be52e753",
+     "s07-S.wav": "f2c4eea87511019085937238fabb38d149381210fbcfe9be1153707e8bb097e2",
+     "s07-a.wav": "32340a8740eb756649c5210af72e0cbe4a6d25caf064360995124846d161728f",
+     "s07-t3.wav": "fede89502990ffe8014b044832c1a111df3e3580ae46cbc2c8f49e4d3f5fc1e4",
+     "s08-S.wav": "39ca04c64e8bfbbb5b16a33ff7b9ccba2d742cd8172f97000d6e0b27b0a63083",
+     "s08-a.wav": "2758b9baca8acdcc55a2644edafd464ac3a69314980210c031f0dcb606281965",
+     "s08-t3.wav": "215d6b2569fe1fab8dce379b18a0259bed215919d0cc4884166e136c0db0e244",
+     "s09-S.wav": "2eaae59038f61371a039a77e65d6810a86a744389406a8e1ab4e4e9f46077ab5",
+     "s09-a.wav": "c904fc07414929ff8dca7c5890f2eec1514c427f7b4d01e7fbee73ad1c1d3a28",
+     "s09-t3.wav": "078092952ddab69cb02a61b87afa75643f178e8a201a7f8dc6b878a9d766f115",
+     "s10-S.wav": "a36c0cb988c08c49ac67134cdbffc8d349bb09080af2d9e00ce70e79ab94dbe5",
+     "s10-a.wav": "7fc2dcea8200cc7381667db2aa4277a0310c44c50a756f72e3c8352e1d0cb1ca",
+     "s10-t3.wav": "0d46955e6e60b80e187362cb8c1f48b303e9e642b6bdc875c4de6173f75e1c4c"
+    },
+    "inputsMatch": true,
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered."
+   },
+   {
+    "event": "renderStart",
+    "atUtc": "2026-12-13T09:13:26+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "timelineSha256": "33097a899d59dbb03405074ce0f112932853b9cbbcf5abbe5036c2f87085a177",
+    "totalFrames": 8736,
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "startIndex": 2,
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered.",
+    "startKind": "restart",
+    "interruption": "the first invocation of the build runner was terminated by the execution time limit while it was rendering. What the record shows: start 1 wrote 6 of the 10 chunks and no mux, and start 2 followed 132 s later on the same take-set digest and the same timeline hash. The termination itself is observed on the build side, not recorded by the runner, and is stated here as that rather than inferred from the failure shape."
+   },
+   {
+    "event": "sourceScreen",
+    "atUtc": "2026-12-13T09:15:07+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "screen": "the take screen, run before or after the render as the event order shows (script name and path omitted from this copy)",
+    "verdict": "pass",
+    "inputCount": 34,
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered."
+   },
+   {
+    "event": "timeline",
+    "atUtc": "2026-12-13T09:15:07+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "timelineSha256": "33097a899d59dbb03405074ce0f112932853b9cbbcf5abbe5036c2f87085a177",
+    "mode": "reused",
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "inputs": {
+     "intro-1.wav": "1d66ea8586d83173de85c405349b757cb4fa1c0b810e0725c122cf791006d252",
+     "intro-2.wav": "12bd1f9a71652be849ae1ffcf0292a9fab8c72b0ea74654d933ae43e2a7b03d9",
+     "outro-1.wav": "0032b5176d7f02b52257b71b397130658ed98bc8eaa0e99f85bb9d4bab59e4de",
+     "outro-2.wav": "8f490f9911e5b466d6ac9568f6544f301f71e8864a658d604fcf6a033ccaa7fa",
+     "s01-S.wav": "7da118f7b018716729cf711ed0d1572a1b2e9ac6f734f816f129e36cb1c9f83b",
+     "s01-a.wav": "63a9a96b03c4acbc71590b4cd894a0dcf1bb39b2edd1a259231f8e680c116b20",
+     "s01-t3.wav": "f2746becc1fc61115f03833ecb7deb455af66a148c45762cd6cc5f9470dbe713",
+     "s02-S.wav": "f62df3f79b4d8cecbb6bc31871baf2324c3146753fe82c4ac2ee662e37779762",
+     "s02-a.wav": "01b79f6bca0b51509ae2107b61126170e46cacc6849416f86d30772e53a9178a",
+     "s02-t3.wav": "f4bd7a8b15f74e707f4952d1a8cbcf5d44decd30f3b3ecc30cfc9889f0e3d9e3",
+     "s03-S.wav": "0cdc8b3eee7f6c37b8b7ba33af08cb3da4880918ff1433eae3be7ba420619628",
+     "s03-a.wav": "c2e8c6dd58b513d319e1d4b18a370c38fa965df750f3010f384e6430b2e190f4",
+     "s03-t3.wav": "61cadfdfa43e8a3bc3fbeea838e7165d5b06b8fd90c0dcf09038239091b1536b",
+     "s04-S.wav": "a97aeb41f07314d6ceb27561d6b52993fa15da6f65c46602db65d8f08352d2db",
+     "s04-a.wav": "decd65df1045b5726200b7267b00069f4922a1f7ff3c6c28969de4335688da08",
+     "s04-t3.wav": "76d354f586c307fff1f43328d5fe4877f1bc9f92e97cc3ca888313a565041f1b",
+     "s05-S.wav": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297",
+     "s05-a.wav": "e7096284ba9cfb04b04120aaa3d876022029a5bf4de6d94d21a118e8a8dc2508",
+     "s05-t3.wav": "6fbfb31cb14179a45c71d375117a0e4efd4525faef1aff8f97bbf74888d9b630",
+     "s06-S.wav": "4a23dabd52e05b4772a78e7b493289c80cf35d12bbf2db74d85427617825fd2d",
+     "s06-a.wav": "d7b222b00adb4b7e21c1a3b7d08182c96b65d51e7c2e60787d69a64209cd8dee",
+     "s06-t3.wav": "8dc547d068a5f658fc9cffcd9da05dd6ffa06cffa647f1828f2d1147be52e753",
+     "s07-S.wav": "f2c4eea87511019085937238fabb38d149381210fbcfe9be1153707e8bb097e2",
+     "s07-a.wav": "32340a8740eb756649c5210af72e0cbe4a6d25caf064360995124846d161728f",
+     "s07-t3.wav": "fede89502990ffe8014b044832c1a111df3e3580ae46cbc2c8f49e4d3f5fc1e4",
+     "s08-S.wav": "39ca04c64e8bfbbb5b16a33ff7b9ccba2d742cd8172f97000d6e0b27b0a63083",
+     "s08-a.wav": "2758b9baca8acdcc55a2644edafd464ac3a69314980210c031f0dcb606281965",
+     "s08-t3.wav": "215d6b2569fe1fab8dce379b18a0259bed215919d0cc4884166e136c0db0e244",
+     "s09-S.wav": "2eaae59038f61371a039a77e65d6810a86a744389406a8e1ab4e4e9f46077ab5",
+     "s09-a.wav": "c904fc07414929ff8dca7c5890f2eec1514c427f7b4d01e7fbee73ad1c1d3a28",
+     "s09-t3.wav": "078092952ddab69cb02a61b87afa75643f178e8a201a7f8dc6b878a9d766f115",
+     "s10-S.wav": "a36c0cb988c08c49ac67134cdbffc8d349bb09080af2d9e00ce70e79ab94dbe5",
+     "s10-a.wav": "7fc2dcea8200cc7381667db2aa4277a0310c44c50a756f72e3c8352e1d0cb1ca",
+     "s10-t3.wav": "0d46955e6e60b80e187362cb8c1f48b303e9e642b6bdc875c4de6173f75e1c4c"
+    },
+    "inputsMatch": true,
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered."
+   },
+   {
+    "event": "sourceScreen",
+    "atUtc": "2026-12-13T09:17:02+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "screen": "the take screen, run before or after the render as the event order shows (script name and path omitted from this copy)",
+    "verdict": "pass",
+    "inputCount": 34,
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered."
+   },
+   {
+    "event": "timeline",
+    "atUtc": "2026-12-13T09:17:02+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "timelineSha256": "33097a899d59dbb03405074ce0f112932853b9cbbcf5abbe5036c2f87085a177",
+    "mode": "reused",
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "inputs": {
+     "intro-1.wav": "1d66ea8586d83173de85c405349b757cb4fa1c0b810e0725c122cf791006d252",
+     "intro-2.wav": "12bd1f9a71652be849ae1ffcf0292a9fab8c72b0ea74654d933ae43e2a7b03d9",
+     "outro-1.wav": "0032b5176d7f02b52257b71b397130658ed98bc8eaa0e99f85bb9d4bab59e4de",
+     "outro-2.wav": "8f490f9911e5b466d6ac9568f6544f301f71e8864a658d604fcf6a033ccaa7fa",
+     "s01-S.wav": "7da118f7b018716729cf711ed0d1572a1b2e9ac6f734f816f129e36cb1c9f83b",
+     "s01-a.wav": "63a9a96b03c4acbc71590b4cd894a0dcf1bb39b2edd1a259231f8e680c116b20",
+     "s01-t3.wav": "f2746becc1fc61115f03833ecb7deb455af66a148c45762cd6cc5f9470dbe713",
+     "s02-S.wav": "f62df3f79b4d8cecbb6bc31871baf2324c3146753fe82c4ac2ee662e37779762",
+     "s02-a.wav": "01b79f6bca0b51509ae2107b61126170e46cacc6849416f86d30772e53a9178a",
+     "s02-t3.wav": "f4bd7a8b15f74e707f4952d1a8cbcf5d44decd30f3b3ecc30cfc9889f0e3d9e3",
+     "s03-S.wav": "0cdc8b3eee7f6c37b8b7ba33af08cb3da4880918ff1433eae3be7ba420619628",
+     "s03-a.wav": "c2e8c6dd58b513d319e1d4b18a370c38fa965df750f3010f384e6430b2e190f4",
+     "s03-t3.wav": "61cadfdfa43e8a3bc3fbeea838e7165d5b06b8fd90c0dcf09038239091b1536b",
+     "s04-S.wav": "a97aeb41f07314d6ceb27561d6b52993fa15da6f65c46602db65d8f08352d2db",
+     "s04-a.wav": "decd65df1045b5726200b7267b00069f4922a1f7ff3c6c28969de4335688da08",
+     "s04-t3.wav": "76d354f586c307fff1f43328d5fe4877f1bc9f92e97cc3ca888313a565041f1b",
+     "s05-S.wav": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297",
+     "s05-a.wav": "e7096284ba9cfb04b04120aaa3d876022029a5bf4de6d94d21a118e8a8dc2508",
+     "s05-t3.wav": "6fbfb31cb14179a45c71d375117a0e4efd4525faef1aff8f97bbf74888d9b630",
+     "s06-S.wav": "4a23dabd52e05b4772a78e7b493289c80cf35d12bbf2db74d85427617825fd2d",
+     "s06-a.wav": "d7b222b00adb4b7e21c1a3b7d08182c96b65d51e7c2e60787d69a64209cd8dee",
+     "s06-t3.wav": "8dc547d068a5f658fc9cffcd9da05dd6ffa06cffa647f1828f2d1147be52e753",
+     "s07-S.wav": "f2c4eea87511019085937238fabb38d149381210fbcfe9be1153707e8bb097e2",
+     "s07-a.wav": "32340a8740eb756649c5210af72e0cbe4a6d25caf064360995124846d161728f",
+     "s07-t3.wav": "fede89502990ffe8014b044832c1a111df3e3580ae46cbc2c8f49e4d3f5fc1e4",
+     "s08-S.wav": "39ca04c64e8bfbbb5b16a33ff7b9ccba2d742cd8172f97000d6e0b27b0a63083",
+     "s08-a.wav": "2758b9baca8acdcc55a2644edafd464ac3a69314980210c031f0dcb606281965",
+     "s08-t3.wav": "215d6b2569fe1fab8dce379b18a0259bed215919d0cc4884166e136c0db0e244",
+     "s09-S.wav": "2eaae59038f61371a039a77e65d6810a86a744389406a8e1ab4e4e9f46077ab5",
+     "s09-a.wav": "c904fc07414929ff8dca7c5890f2eec1514c427f7b4d01e7fbee73ad1c1d3a28",
+     "s09-t3.wav": "078092952ddab69cb02a61b87afa75643f178e8a201a7f8dc6b878a9d766f115",
+     "s10-S.wav": "a36c0cb988c08c49ac67134cdbffc8d349bb09080af2d9e00ce70e79ab94dbe5",
+     "s10-a.wav": "7fc2dcea8200cc7381667db2aa4277a0310c44c50a756f72e3c8352e1d0cb1ca",
+     "s10-t3.wav": "0d46955e6e60b80e187362cb8c1f48b303e9e642b6bdc875c4de6173f75e1c4c"
+    },
+    "inputsMatch": true,
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered."
+   },
+   {
+    "event": "sourceScreen",
+    "atUtc": "2026-12-13T09:18:57+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "screen": "the take screen, run before or after the render as the event order shows (script name and path omitted from this copy)",
+    "verdict": "pass",
+    "inputCount": 34,
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered."
+   },
+   {
+    "event": "timeline",
+    "atUtc": "2026-12-13T09:18:57+00:00",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "timelineSha256": "33097a899d59dbb03405074ce0f112932853b9cbbcf5abbe5036c2f87085a177",
+    "mode": "reused",
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "inputs": {
+     "intro-1.wav": "1d66ea8586d83173de85c405349b757cb4fa1c0b810e0725c122cf791006d252",
+     "intro-2.wav": "12bd1f9a71652be849ae1ffcf0292a9fab8c72b0ea74654d933ae43e2a7b03d9",
+     "outro-1.wav": "0032b5176d7f02b52257b71b397130658ed98bc8eaa0e99f85bb9d4bab59e4de",
+     "outro-2.wav": "8f490f9911e5b466d6ac9568f6544f301f71e8864a658d604fcf6a033ccaa7fa",
+     "s01-S.wav": "7da118f7b018716729cf711ed0d1572a1b2e9ac6f734f816f129e36cb1c9f83b",
+     "s01-a.wav": "63a9a96b03c4acbc71590b4cd894a0dcf1bb39b2edd1a259231f8e680c116b20",
+     "s01-t3.wav": "f2746becc1fc61115f03833ecb7deb455af66a148c45762cd6cc5f9470dbe713",
+     "s02-S.wav": "f62df3f79b4d8cecbb6bc31871baf2324c3146753fe82c4ac2ee662e37779762",
+     "s02-a.wav": "01b79f6bca0b51509ae2107b61126170e46cacc6849416f86d30772e53a9178a",
+     "s02-t3.wav": "f4bd7a8b15f74e707f4952d1a8cbcf5d44decd30f3b3ecc30cfc9889f0e3d9e3",
+     "s03-S.wav": "0cdc8b3eee7f6c37b8b7ba33af08cb3da4880918ff1433eae3be7ba420619628",
+     "s03-a.wav": "c2e8c6dd58b513d319e1d4b18a370c38fa965df750f3010f384e6430b2e190f4",
+     "s03-t3.wav": "61cadfdfa43e8a3bc3fbeea838e7165d5b06b8fd90c0dcf09038239091b1536b",
+     "s04-S.wav": "a97aeb41f07314d6ceb27561d6b52993fa15da6f65c46602db65d8f08352d2db",
+     "s04-a.wav": "decd65df1045b5726200b7267b00069f4922a1f7ff3c6c28969de4335688da08",
+     "s04-t3.wav": "76d354f586c307fff1f43328d5fe4877f1bc9f92e97cc3ca888313a565041f1b",
+     "s05-S.wav": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297",
+     "s05-a.wav": "e7096284ba9cfb04b04120aaa3d876022029a5bf4de6d94d21a118e8a8dc2508",
+     "s05-t3.wav": "6fbfb31cb14179a45c71d375117a0e4efd4525faef1aff8f97bbf74888d9b630",
+     "s06-S.wav": "4a23dabd52e05b4772a78e7b493289c80cf35d12bbf2db74d85427617825fd2d",
+     "s06-a.wav": "d7b222b00adb4b7e21c1a3b7d08182c96b65d51e7c2e60787d69a64209cd8dee",
+     "s06-t3.wav": "8dc547d068a5f658fc9cffcd9da05dd6ffa06cffa647f1828f2d1147be52e753",
+     "s07-S.wav": "f2c4eea87511019085937238fabb38d149381210fbcfe9be1153707e8bb097e2",
+     "s07-a.wav": "32340a8740eb756649c5210af72e0cbe4a6d25caf064360995124846d161728f",
+     "s07-t3.wav": "fede89502990ffe8014b044832c1a111df3e3580ae46cbc2c8f49e4d3f5fc1e4",
+     "s08-S.wav": "39ca04c64e8bfbbb5b16a33ff7b9ccba2d742cd8172f97000d6e0b27b0a63083",
+     "s08-a.wav": "2758b9baca8acdcc55a2644edafd464ac3a69314980210c031f0dcb606281965",
+     "s08-t3.wav": "215d6b2569fe1fab8dce379b18a0259bed215919d0cc4884166e136c0db0e244",
+     "s09-S.wav": "2eaae59038f61371a039a77e65d6810a86a744389406a8e1ab4e4e9f46077ab5",
+     "s09-a.wav": "c904fc07414929ff8dca7c5890f2eec1514c427f7b4d01e7fbee73ad1c1d3a28",
+     "s09-t3.wav": "078092952ddab69cb02a61b87afa75643f178e8a201a7f8dc6b878a9d766f115",
+     "s10-S.wav": "a36c0cb988c08c49ac67134cdbffc8d349bb09080af2d9e00ce70e79ab94dbe5",
+     "s10-a.wav": "7fc2dcea8200cc7381667db2aa4277a0310c44c50a756f72e3c8352e1d0cb1ca",
+     "s10-t3.wav": "0d46955e6e60b80e187362cb8c1f48b303e9e642b6bdc875c4de6173f75e1c4c"
+    },
+    "inputsMatch": true,
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event.",
+    "annotationNote": "added by the build side at 20261213T092052.448Z, before the manifest was built, so this day events carry the same labels the runner now writes. No event time and no identity value was altered."
+   },
+   {
+    "event": "sourceScreen",
+    "atUtc": "2026-12-13T09:20:55+00:00",
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event, so this stamp is always at or after them.",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "screen": "the take screen, run before or after the render as the event order shows (script name and path omitted from this copy)",
+    "verdict": "pass",
+    "inputCount": 34,
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8"
+   },
+   {
+    "event": "timeline",
+    "atUtc": "2026-12-13T09:20:55+00:00",
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event, so this stamp is always at or after them.",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "timelineSha256": "33097a899d59dbb03405074ce0f112932853b9cbbcf5abbe5036c2f87085a177",
+    "mode": "reused",
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "inputs": {
+     "intro-1.wav": "1d66ea8586d83173de85c405349b757cb4fa1c0b810e0725c122cf791006d252",
+     "intro-2.wav": "12bd1f9a71652be849ae1ffcf0292a9fab8c72b0ea74654d933ae43e2a7b03d9",
+     "outro-1.wav": "0032b5176d7f02b52257b71b397130658ed98bc8eaa0e99f85bb9d4bab59e4de",
+     "outro-2.wav": "8f490f9911e5b466d6ac9568f6544f301f71e8864a658d604fcf6a033ccaa7fa",
+     "s01-S.wav": "7da118f7b018716729cf711ed0d1572a1b2e9ac6f734f816f129e36cb1c9f83b",
+     "s01-a.wav": "63a9a96b03c4acbc71590b4cd894a0dcf1bb39b2edd1a259231f8e680c116b20",
+     "s01-t3.wav": "f2746becc1fc61115f03833ecb7deb455af66a148c45762cd6cc5f9470dbe713",
+     "s02-S.wav": "f62df3f79b4d8cecbb6bc31871baf2324c3146753fe82c4ac2ee662e37779762",
+     "s02-a.wav": "01b79f6bca0b51509ae2107b61126170e46cacc6849416f86d30772e53a9178a",
+     "s02-t3.wav": "f4bd7a8b15f74e707f4952d1a8cbcf5d44decd30f3b3ecc30cfc9889f0e3d9e3",
+     "s03-S.wav": "0cdc8b3eee7f6c37b8b7ba33af08cb3da4880918ff1433eae3be7ba420619628",
+     "s03-a.wav": "c2e8c6dd58b513d319e1d4b18a370c38fa965df750f3010f384e6430b2e190f4",
+     "s03-t3.wav": "61cadfdfa43e8a3bc3fbeea838e7165d5b06b8fd90c0dcf09038239091b1536b",
+     "s04-S.wav": "a97aeb41f07314d6ceb27561d6b52993fa15da6f65c46602db65d8f08352d2db",
+     "s04-a.wav": "decd65df1045b5726200b7267b00069f4922a1f7ff3c6c28969de4335688da08",
+     "s04-t3.wav": "76d354f586c307fff1f43328d5fe4877f1bc9f92e97cc3ca888313a565041f1b",
+     "s05-S.wav": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297",
+     "s05-a.wav": "e7096284ba9cfb04b04120aaa3d876022029a5bf4de6d94d21a118e8a8dc2508",
+     "s05-t3.wav": "6fbfb31cb14179a45c71d375117a0e4efd4525faef1aff8f97bbf74888d9b630",
+     "s06-S.wav": "4a23dabd52e05b4772a78e7b493289c80cf35d12bbf2db74d85427617825fd2d",
+     "s06-a.wav": "d7b222b00adb4b7e21c1a3b7d08182c96b65d51e7c2e60787d69a64209cd8dee",
+     "s06-t3.wav": "8dc547d068a5f658fc9cffcd9da05dd6ffa06cffa647f1828f2d1147be52e753",
+     "s07-S.wav": "f2c4eea87511019085937238fabb38d149381210fbcfe9be1153707e8bb097e2",
+     "s07-a.wav": "32340a8740eb756649c5210af72e0cbe4a6d25caf064360995124846d161728f",
+     "s07-t3.wav": "fede89502990ffe8014b044832c1a111df3e3580ae46cbc2c8f49e4d3f5fc1e4",
+     "s08-S.wav": "39ca04c64e8bfbbb5b16a33ff7b9ccba2d742cd8172f97000d6e0b27b0a63083",
+     "s08-a.wav": "2758b9baca8acdcc55a2644edafd464ac3a69314980210c031f0dcb606281965",
+     "s08-t3.wav": "215d6b2569fe1fab8dce379b18a0259bed215919d0cc4884166e136c0db0e244",
+     "s09-S.wav": "2eaae59038f61371a039a77e65d6810a86a744389406a8e1ab4e4e9f46077ab5",
+     "s09-a.wav": "c904fc07414929ff8dca7c5890f2eec1514c427f7b4d01e7fbee73ad1c1d3a28",
+     "s09-t3.wav": "078092952ddab69cb02a61b87afa75643f178e8a201a7f8dc6b878a9d766f115",
+     "s10-S.wav": "a36c0cb988c08c49ac67134cdbffc8d349bb09080af2d9e00ce70e79ab94dbe5",
+     "s10-a.wav": "7fc2dcea8200cc7381667db2aa4277a0310c44c50a756f72e3c8352e1d0cb1ca",
+     "s10-t3.wav": "0d46955e6e60b80e187362cb8c1f48b303e9e642b6bdc875c4de6173f75e1c4c"
+    },
+    "inputsMatch": true
+   },
+   {
+    "event": "sourceScreen",
+    "atUtc": "2026-12-13T09:22:35+00:00",
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event, so this stamp is always at or after them.",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "screen": "the take screen, run before or after the render as the event order shows (script name and path omitted from this copy)",
+    "verdict": "pass",
+    "inputCount": 34,
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8"
+   },
+   {
+    "event": "timeline",
+    "atUtc": "2026-12-13T09:22:35+00:00",
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event, so this stamp is always at or after them.",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "timelineSha256": "33097a899d59dbb03405074ce0f112932853b9cbbcf5abbe5036c2f87085a177",
+    "mode": "reused",
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "inputs": {
+     "intro-1.wav": "1d66ea8586d83173de85c405349b757cb4fa1c0b810e0725c122cf791006d252",
+     "intro-2.wav": "12bd1f9a71652be849ae1ffcf0292a9fab8c72b0ea74654d933ae43e2a7b03d9",
+     "outro-1.wav": "0032b5176d7f02b52257b71b397130658ed98bc8eaa0e99f85bb9d4bab59e4de",
+     "outro-2.wav": "8f490f9911e5b466d6ac9568f6544f301f71e8864a658d604fcf6a033ccaa7fa",
+     "s01-S.wav": "7da118f7b018716729cf711ed0d1572a1b2e9ac6f734f816f129e36cb1c9f83b",
+     "s01-a.wav": "63a9a96b03c4acbc71590b4cd894a0dcf1bb39b2edd1a259231f8e680c116b20",
+     "s01-t3.wav": "f2746becc1fc61115f03833ecb7deb455af66a148c45762cd6cc5f9470dbe713",
+     "s02-S.wav": "f62df3f79b4d8cecbb6bc31871baf2324c3146753fe82c4ac2ee662e37779762",
+     "s02-a.wav": "01b79f6bca0b51509ae2107b61126170e46cacc6849416f86d30772e53a9178a",
+     "s02-t3.wav": "f4bd7a8b15f74e707f4952d1a8cbcf5d44decd30f3b3ecc30cfc9889f0e3d9e3",
+     "s03-S.wav": "0cdc8b3eee7f6c37b8b7ba33af08cb3da4880918ff1433eae3be7ba420619628",
+     "s03-a.wav": "c2e8c6dd58b513d319e1d4b18a370c38fa965df750f3010f384e6430b2e190f4",
+     "s03-t3.wav": "61cadfdfa43e8a3bc3fbeea838e7165d5b06b8fd90c0dcf09038239091b1536b",
+     "s04-S.wav": "a97aeb41f07314d6ceb27561d6b52993fa15da6f65c46602db65d8f08352d2db",
+     "s04-a.wav": "decd65df1045b5726200b7267b00069f4922a1f7ff3c6c28969de4335688da08",
+     "s04-t3.wav": "76d354f586c307fff1f43328d5fe4877f1bc9f92e97cc3ca888313a565041f1b",
+     "s05-S.wav": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297",
+     "s05-a.wav": "e7096284ba9cfb04b04120aaa3d876022029a5bf4de6d94d21a118e8a8dc2508",
+     "s05-t3.wav": "6fbfb31cb14179a45c71d375117a0e4efd4525faef1aff8f97bbf74888d9b630",
+     "s06-S.wav": "4a23dabd52e05b4772a78e7b493289c80cf35d12bbf2db74d85427617825fd2d",
+     "s06-a.wav": "d7b222b00adb4b7e21c1a3b7d08182c96b65d51e7c2e60787d69a64209cd8dee",
+     "s06-t3.wav": "8dc547d068a5f658fc9cffcd9da05dd6ffa06cffa647f1828f2d1147be52e753",
+     "s07-S.wav": "f2c4eea87511019085937238fabb38d149381210fbcfe9be1153707e8bb097e2",
+     "s07-a.wav": "32340a8740eb756649c5210af72e0cbe4a6d25caf064360995124846d161728f",
+     "s07-t3.wav": "fede89502990ffe8014b044832c1a111df3e3580ae46cbc2c8f49e4d3f5fc1e4",
+     "s08-S.wav": "39ca04c64e8bfbbb5b16a33ff7b9ccba2d742cd8172f97000d6e0b27b0a63083",
+     "s08-a.wav": "2758b9baca8acdcc55a2644edafd464ac3a69314980210c031f0dcb606281965",
+     "s08-t3.wav": "215d6b2569fe1fab8dce379b18a0259bed215919d0cc4884166e136c0db0e244",
+     "s09-S.wav": "2eaae59038f61371a039a77e65d6810a86a744389406a8e1ab4e4e9f46077ab5",
+     "s09-a.wav": "c904fc07414929ff8dca7c5890f2eec1514c427f7b4d01e7fbee73ad1c1d3a28",
+     "s09-t3.wav": "078092952ddab69cb02a61b87afa75643f178e8a201a7f8dc6b878a9d766f115",
+     "s10-S.wav": "a36c0cb988c08c49ac67134cdbffc8d349bb09080af2d9e00ce70e79ab94dbe5",
+     "s10-a.wav": "7fc2dcea8200cc7381667db2aa4277a0310c44c50a756f72e3c8352e1d0cb1ca",
+     "s10-t3.wav": "0d46955e6e60b80e187362cb8c1f48b303e9e642b6bdc875c4de6173f75e1c4c"
+    },
+    "inputsMatch": true
+   },
+   {
+    "event": "sourceScreen",
+    "atUtc": "2026-12-13T09:24:29+00:00",
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event, so this stamp is always at or after them.",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "screen": "the take screen, run before or after the render as the event order shows (script name and path omitted from this copy)",
+    "verdict": "pass",
+    "inputCount": 34,
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8"
+   },
+   {
+    "event": "timeline",
+    "atUtc": "2026-12-13T09:24:29+00:00",
+    "atUtcMeaning": "when this event was written by the build runner, not when the operation it records began. For sourceScreen events the screen own run and export times are in the screen record, which is written before this event, so this stamp is always at or after them.",
+    "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+    "timelineSha256": "33097a899d59dbb03405074ce0f112932853b9cbbcf5abbe5036c2f87085a177",
+    "mode": "reused",
+    "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+    "inputs": {
+     "intro-1.wav": "1d66ea8586d83173de85c405349b757cb4fa1c0b810e0725c122cf791006d252",
+     "intro-2.wav": "12bd1f9a71652be849ae1ffcf0292a9fab8c72b0ea74654d933ae43e2a7b03d9",
+     "outro-1.wav": "0032b5176d7f02b52257b71b397130658ed98bc8eaa0e99f85bb9d4bab59e4de",
+     "outro-2.wav": "8f490f9911e5b466d6ac9568f6544f301f71e8864a658d604fcf6a033ccaa7fa",
+     "s01-S.wav": "7da118f7b018716729cf711ed0d1572a1b2e9ac6f734f816f129e36cb1c9f83b",
+     "s01-a.wav": "63a9a96b03c4acbc71590b4cd894a0dcf1bb39b2edd1a259231f8e680c116b20",
+     "s01-t3.wav": "f2746becc1fc61115f03833ecb7deb455af66a148c45762cd6cc5f9470dbe713",
+     "s02-S.wav": "f62df3f79b4d8cecbb6bc31871baf2324c3146753fe82c4ac2ee662e37779762",
+     "s02-a.wav": "01b79f6bca0b51509ae2107b61126170e46cacc6849416f86d30772e53a9178a",
+     "s02-t3.wav": "f4bd7a8b15f74e707f4952d1a8cbcf5d44decd30f3b3ecc30cfc9889f0e3d9e3",
+     "s03-S.wav": "0cdc8b3eee7f6c37b8b7ba33af08cb3da4880918ff1433eae3be7ba420619628",
+     "s03-a.wav": "c2e8c6dd58b513d319e1d4b18a370c38fa965df750f3010f384e6430b2e190f4",
+     "s03-t3.wav": "61cadfdfa43e8a3bc3fbeea838e7165d5b06b8fd90c0dcf09038239091b1536b",
+     "s04-S.wav": "a97aeb41f07314d6ceb27561d6b52993fa15da6f65c46602db65d8f08352d2db",
+     "s04-a.wav": "decd65df1045b5726200b7267b00069f4922a1f7ff3c6c28969de4335688da08",
+     "s04-t3.wav": "76d354f586c307fff1f43328d5fe4877f1bc9f92e97cc3ca888313a565041f1b",
+     "s05-S.wav": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297",
+     "s05-a.wav": "e7096284ba9cfb04b04120aaa3d876022029a5bf4de6d94d21a118e8a8dc2508",
+     "s05-t3.wav": "6fbfb31cb14179a45c71d375117a0e4efd4525faef1aff8f97bbf74888d9b630",
+     "s06-S.wav": "4a23dabd52e05b4772a78e7b493289c80cf35d12bbf2db74d85427617825fd2d",
+     "s06-a.wav": "d7b222b00adb4b7e21c1a3b7d08182c96b65d51e7c2e60787d69a64209cd8dee",
+     "s06-t3.wav": "8dc547d068a5f658fc9cffcd9da05dd6ffa06cffa647f1828f2d1147be52e753",
+     "s07-S.wav": "f2c4eea87511019085937238fabb38d149381210fbcfe9be1153707e8bb097e2",
+     "s07-a.wav": "32340a8740eb756649c5210af72e0cbe4a6d25caf064360995124846d161728f",
+     "s07-t3.wav": "fede89502990ffe8014b044832c1a111df3e3580ae46cbc2c8f49e4d3f5fc1e4",
+     "s08-S.wav": "39ca04c64e8bfbbb5b16a33ff7b9ccba2d742cd8172f97000d6e0b27b0a63083",
+     "s08-a.wav": "2758b9baca8acdcc55a2644edafd464ac3a69314980210c031f0dcb606281965",
+     "s08-t3.wav": "215d6b2569fe1fab8dce379b18a0259bed215919d0cc4884166e136c0db0e244",
+     "s09-S.wav": "2eaae59038f61371a039a77e65d6810a86a744389406a8e1ab4e4e9f46077ab5",
+     "s09-a.wav": "c904fc07414929ff8dca7c5890f2eec1514c427f7b4d01e7fbee73ad1c1d3a28",
+     "s09-t3.wav": "078092952ddab69cb02a61b87afa75643f178e8a201a7f8dc6b878a9d766f115",
+     "s10-S.wav": "a36c0cb988c08c49ac67134cdbffc8d349bb09080af2d9e00ce70e79ab94dbe5",
+     "s10-a.wav": "7fc2dcea8200cc7381667db2aa4277a0310c44c50a756f72e3c8352e1d0cb1ca",
+     "s10-t3.wav": "0d46955e6e60b80e187362cb8c1f48b303e9e642b6bdc875c4de6173f75e1c4c"
+    },
+    "inputsMatch": true
+   }
+  ]
+ },
+ "encode": {
+  "videoSlicing": {
+   "1080.mp4": {
+    "chunkFrames": 900,
+    "chunkCount": 10,
+    "frameCounts": [
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     636
+    ],
+    "totalFrames": 8736,
+    "basis": "render chunks out/part_*.mp4 concatenated with -c copy"
+   },
+   "720.mp4": {
+    "chunkFrames": 1400,
+    "chunkCount": 7,
+    "frameCounts": [
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     336
+    ],
+    "totalFrames": 8736,
+    "basis": "encode slices out/seg/720_s*.mp4 concatenated with -c copy"
+   },
+   "480.mp4": {
+    "chunkFrames": 1400,
+    "chunkCount": 7,
+    "frameCounts": [
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     336
+    ],
+    "totalFrames": 8736,
+    "basis": "encode slices out/seg/480_s*.mp4 concatenated with -c copy"
+   }
+  },
+  "videoSlicingNote": "measured per rendition from the files the encoder produced, not from a constant: the 1080 is the render chunks concatenated with -c copy, and the 720 and 480 are the encode slices concatenated with -c copy",
+  "x264": {
+   "720.mp4": "preset medium, crf 21, scale 720:1280, aac 96k",
+   "480.mp4": "preset medium, crf 23, scale 480:854, aac 80k"
+  },
+  "audioSource": "out/mix44.pcm remuxed into each rendition (never the 1080 master audio)",
+  "audioBitratesShipped": {
+   "1080.mp4": 133063,
+   "720.mp4": 98760,
+   "480.mp4": 82277
+  },
+  "audioBitrateSettings": {
+   "1080.mp4": "128k",
+   "720.mp4": "96k",
+   "480.mp4": "80k"
+  },
+  "audioBitrateSettingsNote": "the AAC encoder setting used for each rendition; the measured stream rate above is the average ffprobe reports for the shipped file and is not the setting",
+  "audioBitrateNote": "default audio bitrates: 1080 128k, 720 96k, 480 80k; the encoder settings actually used are in audioBitrateSettings and the measured average stream rates are in audioBitratesShipped, which is not the setting"
+ },
+ "takeGate": {
+  "gate": "slowRatioGate",
+  "gateRule": "audible-span ratio, slow take over normal take: each clip peak-normalised to 0.9, trimmed to the first and last sample above 0.01 (10 ms lead-in, 50 ms tail kept), span measured between the first and last sample above 5% of that clip peak",
+  "band": "1.15-2.00, no allowance",
+  "governsOn": "staged media (the rendered 1080), same 5%-of-peak window rule, take windows below",
+  "linesOverBand": [],
+  "gateRange": [
+   1.467,
+   1.938
+  ],
+  "cpsScreen": {
+   "rule": "the whole-clip characters-per-second screen (normal 6-24 cps, slow at or below 13 cps) runs before the render and its per-line values are kept in the screen record takes_screen_<UTC>.json, not in this manifest. It is not the speech-rate measure speechCpsNormal and speechCpsSlow, which divide by speaking time with pauses removed.",
+   "normalRange": [
+    6.0,
+    24.0
+   ],
+   "slowMax": 13.0,
+   "valuesIn": "the take screen record this manifest names in screenRecord, which may have been run before or after the render"
+  },
+  "secondary": "slowRatioFullTake (whole-file slow over whole-file normal) and slowRatioGateDb (-40 dBFS window) are recorded per line but are not the gate",
+  "gateRangeMeaning": "verified staged audible-span range (staged 1080 at manifest take offsets), not the source-wav range",
+  "sourceWavRange": [
+   1.539,
+   1.892
+  ],
+  "stagedRangeFullClip": [
+   1.483,
+   1.834
+  ]
+ },
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "es-b2-day23-s01",
+   "es": "Me di cuenta de que había perdido las llaves cuando ya estaba dentro del portal y no podía salir.",
+   "ar": "أدركت أنني أضعت المفاتيح حين كنت قد دخلت العمارة ولم أستطع الخروج.",
+   "bytes": 215661,
+   "start_sec": 15.443,
+   "speech_end_sec": 38.022,
+   "cue_start_sec": 15.443,
+   "cue_end_sec": 42.322,
+   "line_audio_start_sec": 15.443,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.834,
+   "slowRatioGate": 1.892,
+   "slowRatioGateDb": 1.843,
+   "speechCpsSourceNormal": 19.26,
+   "speechCpsSourceSlow": 12.13,
+   "speechCpsPauseSecNormal": 0.0,
+   "speechCpsPauseSecSlow": 1.527,
+   "take1_start_sec": 15.443,
+   "take1_end_sec": 20.875,
+   "take2_start_sec": 21.375,
+   "take2_end_sec": 31.339,
+   "take3_start_sec": 31.839,
+   "take3_end_sec": 38.022,
+   "slow_ratio": 1.892,
+   "slow_ratio_db": 1.843,
+   "slow_ratio_gated": true,
+   "chars": 97,
+   "stagedGoverning": 1.938,
+   "speechCpsNormal": 19.0,
+   "speechCpsSlow": 11.39,
+   "speechCpsBasis": "staged 1080 at the manifest take offsets",
+   "stagedFullClip": 1.834,
+   "sourceToStagedDelta": 0.046,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.011,
+    "speechBody20pctSlow": 9.3407,
+    "speechBodyRatio20pct": 1.864,
+    "sustainedOnset5pctNormal": 5.11,
+    "sustainedOnset5pctSlow": 9.57,
+    "sustainedOnset5pctRatio": 1.8728
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.891,
+   "mp3FullClip": 1.872,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.27,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.09,
+     15.5
+    ],
+    "windowRatios": [
+     0.937,
+     0.956,
+     0.99
+    ],
+    "spread": 0.0528,
+    "quietRuns": 44
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.938,
+   "highestReadingBasis": "staged 1080",
+   "highestReadingBasisNote": "highestReading is the maximum over the staged 1080, the mp3 cross-check and the source WAV; this field names every basis that produced it",
+   "headroomToCeiling": 0.062,
+   "headroomToCeilingBasis": "2.00 minus highestReading, which INCLUDES the mp3 cross-check. The summary headroomRecord excludes the mp3 cross-check and is 2.00 minus the higher of the staged 1080 and the source wav only, so the two can differ where the mp3 reading is the highest. Acceptance is the staged 1080 reading alone.",
+   "nearCeiling": true
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "es-b2-day23-s02",
+   "es": "No me acuerdo de cómo se llamaba el profesor de historia, aunque me acuerdo perfectamente de su voz.",
+   "ar": "لا أتذكر ماذا كان اسم مدرّس التاريخ، لكنني أتذكر صوته تمامًا.",
+   "bytes": 197997,
+   "start_sec": 42.472,
+   "speech_end_sec": 62.833,
+   "cue_start_sec": 42.472,
+   "cue_end_sec": 67.133,
+   "line_audio_start_sec": 42.472,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.556,
+   "slowRatioGate": 1.58,
+   "slowRatioGateDb": 1.562,
+   "speechCpsSourceNormal": 20.27,
+   "speechCpsSourceSlow": 14.02,
+   "speechCpsPauseSecNormal": 0.35,
+   "speechCpsPauseSecSlow": 1.214,
+   "take1_start_sec": 42.472,
+   "take1_end_sec": 48.051,
+   "take2_start_sec": 48.551,
+   "take2_end_sec": 57.23,
+   "take3_start_sec": 57.73,
+   "take3_end_sec": 62.833,
+   "slow_ratio": 1.58,
+   "slow_ratio_db": 1.562,
+   "slow_ratio_gated": true,
+   "chars": 100,
+   "stagedGoverning": 1.522,
+   "speechCpsNormal": 19.48,
+   "speechCpsSlow": 13.93,
+   "speechCpsBasis": "staged 1080 at the manifest take offsets",
+   "stagedFullClip": 1.556,
+   "sourceToStagedDelta": -0.058,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.2412,
+    "speechBody20pctSlow": 8.2824,
+    "speechBodyRatio20pct": 1.5803,
+    "sustainedOnset5pctNormal": 5.5,
+    "sustainedOnset5pctSlow": 8.36,
+    "sustainedOnset5pctRatio": 1.52
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.58,
+   "mp3FullClip": 1.52,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.5,
+     14.68
+    ],
+    "windowRatios": [
+     0.986,
+     0.963,
+     0.948
+    ],
+    "spread": 0.0374,
+    "quietRuns": 46
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.58,
+   "highestReadingBasis": "mp3 cross-check and source WAV (tied)",
+   "highestReadingBasisNote": "highestReading is the maximum over the staged 1080, the mp3 cross-check and the source WAV; this field names every basis that produced it",
+   "headroomToCeiling": 0.42,
+   "headroomToCeilingBasis": "2.00 minus highestReading, which INCLUDES the mp3 cross-check. The summary headroomRecord excludes the mp3 cross-check and is 2.00 minus the higher of the staged 1080 and the source wav only, so the two can differ where the mp3 reading is the highest. Acceptance is the staged 1080 reading alone.",
+   "nearCeiling": false
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "es-b2-day23-s03",
+   "es": "Me enteré de la noticia por la radio, y todavía no me explico cómo nadie me había llamado.",
+   "ar": "علمت بالخبر من الراديو، وما زلت لا أفهم كيف لم يتصل بي أحد.",
+   "bytes": 207597,
+   "start_sec": 67.283,
+   "speech_end_sec": 88.853,
+   "cue_start_sec": 67.283,
+   "cue_end_sec": 93.153,
+   "line_audio_start_sec": 67.283,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.657,
+   "slowRatioGate": 1.661,
+   "slowRatioGateDb": 1.664,
+   "speechCpsSourceNormal": 17.99,
+   "speechCpsSourceSlow": 12.33,
+   "speechCpsPauseSecNormal": 0.647,
+   "speechCpsPauseSecSlow": 2.084,
+   "take1_start_sec": 67.283,
+   "take1_end_sec": 73.029,
+   "take2_start_sec": 73.529,
+   "take2_end_sec": 83.049,
+   "take3_start_sec": 83.549,
+   "take3_end_sec": 88.853,
+   "slow_ratio": 1.661,
+   "slow_ratio_db": 1.664,
+   "slow_ratio_gated": true,
+   "chars": 90,
+   "stagedGoverning": 1.659,
+   "speechCpsNormal": 17.63,
+   "speechCpsSlow": 11.94,
+   "speechCpsBasis": "staged 1080 at the manifest take offsets",
+   "stagedFullClip": 1.657,
+   "sourceToStagedDelta": -0.002,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.5819,
+    "speechBody20pctSlow": 9.1691,
+    "speechBodyRatio20pct": 1.6426,
+    "sustainedOnset5pctNormal": 5.7,
+    "sustainedOnset5pctSlow": 9.47,
+    "sustainedOnset5pctRatio": 1.6614
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.661,
+   "mp3FullClip": 1.66,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.67,
+     15.65
+    ],
+    "windowRatios": [
+     0.987,
+     0.988,
+     0.986
+    ],
+    "spread": 0.0024,
+    "quietRuns": 42
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.661,
+   "highestReadingBasis": "mp3 cross-check and source WAV (tied)",
+   "highestReadingBasisNote": "highestReading is the maximum over the staged 1080, the mp3 cross-check and the source WAV; this field names every basis that produced it",
+   "headroomToCeiling": 0.339,
+   "headroomToCeilingBasis": "2.00 minus highestReading, which INCLUDES the mp3 cross-check. The summary headroomRecord excludes the mp3 cross-check and is 2.00 minus the higher of the staged 1080 and the source wav only, so the two can differ where the mp3 reading is the highest. Acceptance is the staged 1080 reading alone.",
+   "nearCeiling": false
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "es-b2-day23-s04",
+   "es": "Soñé con aquel viaje durante años, y cuando por fin lo hice, no era como lo había imaginado.",
+   "ar": "حلمت بتلك الرحلة سنوات، وحين حققتها أخيرًا لم تكن كما تخيلتها.",
+   "bytes": 214701,
+   "start_sec": 93.303,
+   "speech_end_sec": 115.757,
+   "cue_start_sec": 93.303,
+   "cue_end_sec": 120.057,
+   "line_audio_start_sec": 93.303,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.588,
+   "slowRatioGate": 1.559,
+   "slowRatioGateDb": 1.594,
+   "speechCpsSourceNormal": 19.25,
+   "speechCpsSourceSlow": 13.52,
+   "speechCpsPauseSecNormal": 1.084,
+   "speechCpsPauseSecSlow": 2.335,
+   "take1_start_sec": 93.303,
+   "take1_end_sec": 99.297,
+   "take2_start_sec": 99.797,
+   "take2_end_sec": 109.314,
+   "take3_start_sec": 109.814,
+   "take3_end_sec": 115.757,
+   "slow_ratio": 1.559,
+   "slow_ratio_db": 1.594,
+   "slow_ratio_gated": true,
+   "chars": 92,
+   "stagedGoverning": 1.557,
+   "speechCpsNormal": 19.14,
+   "speechCpsSlow": 12.27,
+   "speechCpsBasis": "staged 1080 at the manifest take offsets",
+   "stagedFullClip": 1.588,
+   "sourceToStagedDelta": -0.002,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.7563,
+    "speechBody20pctSlow": 9.0596,
+    "speechBodyRatio20pct": 1.5738,
+    "sustainedOnset5pctNormal": 5.89,
+    "sustainedOnset5pctSlow": 9.17,
+    "sustainedOnset5pctRatio": 1.5569
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.559,
+   "mp3FullClip": 1.554,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.9,
+     15.94
+    ],
+    "windowRatios": [
+     0.984,
+     0.964,
+     0.988
+    ],
+    "spread": 0.0242,
+    "quietRuns": 38
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.559,
+   "highestReadingBasis": "mp3 cross-check and source WAV (tied)",
+   "highestReadingBasisNote": "highestReading is the maximum over the staged 1080, the mp3 cross-check and the source WAV; this field names every basis that produced it",
+   "headroomToCeiling": 0.441,
+   "headroomToCeilingBasis": "2.00 minus highestReading, which INCLUDES the mp3 cross-check. The summary headroomRecord excludes the mp3 cross-check and is 2.00 minus the higher of the staged 1080 and the source wav only, so the two can differ where the mp3 reading is the highest. Acceptance is the staged 1080 reading alone.",
+   "nearCeiling": false
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "es-b2-day23-s05",
+   "es": "Se quedó en casa todo el fin de semana porque se puso enfermo el viernes por la tarde.",
+   "ar": "بقي في البيت نهاية الأسبوع كلها لأنه مرض مساء الجمعة.",
+   "bytes": 182253,
+   "start_sec": 120.207,
+   "speech_end_sec": 138.588,
+   "cue_start_sec": 120.207,
+   "cue_end_sec": 142.888,
+   "line_audio_start_sec": 120.207,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.653,
+   "slowRatioGate": 1.667,
+   "slowRatioGateDb": 1.662,
+   "speechCpsSourceNormal": 20.12,
+   "speechCpsSourceSlow": 14.12,
+   "speechCpsPauseSecNormal": 0.166,
+   "speechCpsPauseSecSlow": 1.312,
+   "take1_start_sec": 120.207,
+   "take1_end_sec": 124.763,
+   "take2_start_sec": 125.263,
+   "take2_end_sec": 132.793,
+   "take3_start_sec": 133.293,
+   "take3_end_sec": 138.588,
+   "slow_ratio": 1.667,
+   "slow_ratio_db": 1.662,
+   "slow_ratio_gated": true,
+   "chars": 86,
+   "stagedGoverning": 1.682,
+   "speechCpsNormal": 19.96,
+   "speechCpsSlow": 13.71,
+   "speechCpsBasis": "staged 1080 at the manifest take offsets",
+   "stagedFullClip": 1.653,
+   "sourceToStagedDelta": 0.015,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 4.0695,
+    "speechBody20pctSlow": 7.2417,
+    "speechBodyRatio20pct": 1.7795,
+    "sustainedOnset5pctNormal": 4.48,
+    "sustainedOnset5pctSlow": 7.52,
+    "sustainedOnset5pctRatio": 1.6786
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.669,
+   "mp3FullClip": 1.666,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.02,
+    "chosenCutsSecRelativeToFirstAudible": [
+     4.46,
+     12.48
+    ],
+    "windowRatios": [
+     0.979,
+     0.987,
+     0.935
+    ],
+    "spread": 0.0519,
+    "quietRuns": 38
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.682,
+   "highestReadingBasis": "staged 1080",
+   "highestReadingBasisNote": "highestReading is the maximum over the staged 1080, the mp3 cross-check and the source WAV; this field names every basis that produced it",
+   "headroomToCeiling": 0.318,
+   "headroomToCeilingBasis": "2.00 minus highestReading, which INCLUDES the mp3 cross-check. The summary headroomRecord excludes the mp3 cross-check and is 2.00 minus the higher of the staged 1080 and the source wav only, so the two can differ where the mp3 reading is the highest. Acceptance is the staged 1080 reading alone.",
+   "nearCeiling": false
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "es-b2-day23-s06",
+   "es": "Con los años se ha vuelto muy tranquilo, aunque de joven se hacía el interesante con todo el mundo.",
+   "ar": "مع السنين صار هادئًا جدًا، وإن كان في شبابه يتصنّع الاهتمام بكل الناس.",
+   "bytes": 202029,
+   "start_sec": 143.038,
+   "speech_end_sec": 163.905,
+   "cue_start_sec": 143.038,
+   "cue_end_sec": 168.205,
+   "line_audio_start_sec": 143.038,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.483,
+   "slowRatioGate": 1.539,
+   "slowRatioGateDb": 1.488,
+   "speechCpsSourceNormal": 19.7,
+   "speechCpsSourceSlow": 14.11,
+   "speechCpsPauseSecNormal": 0.441,
+   "speechCpsPauseSecSlow": 1.397,
+   "take1_start_sec": 143.038,
+   "take1_end_sec": 148.875,
+   "take2_start_sec": 149.375,
+   "take2_end_sec": 158.029,
+   "take3_start_sec": 158.529,
+   "take3_end_sec": 163.905,
+   "slow_ratio": 1.539,
+   "slow_ratio_db": 1.488,
+   "slow_ratio_gated": true,
+   "chars": 99,
+   "stagedGoverning": 1.467,
+   "speechCpsNormal": 18.27,
+   "speechCpsSlow": 12.61,
+   "speechCpsBasis": "staged 1080 at the manifest take offsets",
+   "stagedFullClip": 1.483,
+   "sourceToStagedDelta": -0.072,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.4046,
+    "speechBody20pctSlow": 8.0534,
+    "speechBodyRatio20pct": 1.4901,
+    "sustainedOnset5pctNormal": 5.69,
+    "sustainedOnset5pctSlow": 8.44,
+    "sustainedOnset5pctRatio": 1.4833
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.539,
+   "mp3FullClip": 1.47,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.75,
+     14.93
+    ],
+    "windowRatios": [
+     0.985,
+     0.976,
+     0.986
+    ],
+    "spread": 0.0094,
+    "quietRuns": 42
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.539,
+   "highestReadingBasis": "mp3 cross-check and source WAV (tied)",
+   "highestReadingBasisNote": "highestReading is the maximum over the staged 1080, the mp3 cross-check and the source WAV; this field names every basis that produced it",
+   "headroomToCeiling": 0.461,
+   "headroomToCeilingBasis": "2.00 minus highestReading, which INCLUDES the mp3 cross-check. The summary headroomRecord excludes the mp3 cross-check and is 2.00 minus the higher of the staged 1080 and the source wav only, so the two can differ where the mp3 reading is the highest. Acceptance is the staged 1080 reading alone.",
+   "nearCeiling": false
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "es-b2-day23-s07",
+   "es": "Me acordé de que tenía que llamar al fontanero justo cuando se rompió la tubería del baño de arriba.",
+   "ar": "تذكرت أن عليّ الاتصال بالسبّاك في اللحظة نفسها التي انفجر فيها أنبوب الحمام في الطابق العلوي.",
+   "bytes": 205677,
+   "start_sec": 168.355,
+   "speech_end_sec": 189.673,
+   "cue_start_sec": 168.355,
+   "cue_end_sec": 193.973,
+   "line_audio_start_sec": 168.355,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.777,
+   "slowRatioGate": 1.79,
+   "slowRatioGateDb": 1.786,
+   "speechCpsSourceNormal": 19.56,
+   "speechCpsSourceSlow": 12.0,
+   "speechCpsPauseSecNormal": 0.19,
+   "speechCpsPauseSecSlow": 1.154,
+   "take1_start_sec": 168.355,
+   "take1_end_sec": 173.746,
+   "take2_start_sec": 174.246,
+   "take2_end_sec": 183.828,
+   "take3_start_sec": 184.328,
+   "take3_end_sec": 189.673,
+   "slow_ratio": 1.79,
+   "slow_ratio_db": 1.786,
+   "slow_ratio_gated": true,
+   "chars": 100,
+   "stagedGoverning": 1.79,
+   "speechCpsNormal": 19.46,
+   "speechCpsSlow": 11.6,
+   "speechCpsBasis": "staged 1080 at the manifest take offsets",
+   "stagedFullClip": 1.777,
+   "sourceToStagedDelta": 0.0,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.0606,
+    "speechBody20pctSlow": 9.2214,
+    "speechBodyRatio20pct": 1.8222,
+    "sustainedOnset5pctNormal": 5.14,
+    "sustainedOnset5pctSlow": 9.54,
+    "sustainedOnset5pctRatio": 1.856
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.79,
+   "mp3FullClip": 1.788,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.32,
+     15.4
+    ],
+    "windowRatios": [
+     0.987,
+     0.992,
+     0.986
+    ],
+    "spread": 0.0065,
+    "quietRuns": 48
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.79,
+   "highestReadingBasis": "staged 1080 and mp3 cross-check and source WAV (tied)",
+   "highestReadingBasisNote": "highestReading is the maximum over the staged 1080, the mp3 cross-check and the source WAV; this field names every basis that produced it",
+   "headroomToCeiling": 0.21,
+   "headroomToCeilingBasis": "2.00 minus highestReading, which INCLUDES the mp3 cross-check. The summary headroomRecord excludes the mp3 cross-check and is 2.00 minus the higher of the staged 1080 and the source wav only, so the two can differ where the mp3 reading is the highest. Acceptance is the staged 1080 reading alone.",
+   "nearCeiling": false
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "es-b2-day23-s08",
+   "es": "Nos dimos cuenta de que nos habían cobrado dos veces cuando revisamos juntos la cuenta del banco por internet.",
+   "ar": "أدركنا أنهم حصّلوا منا المبلغ مرتين حين راجعنا حساب المصرف معًا على الإنترنت.",
+   "bytes": 222573,
+   "start_sec": 194.123,
+   "speech_end_sec": 217.555,
+   "cue_start_sec": 194.123,
+   "cue_end_sec": 221.855,
+   "line_audio_start_sec": 194.123,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.768,
+   "slowRatioGate": 1.759,
+   "slowRatioGateDb": 1.776,
+   "speechCpsSourceNormal": 20.39,
+   "speechCpsSourceSlow": 12.36,
+   "speechCpsPauseSecNormal": 0.261,
+   "speechCpsPauseSecSlow": 1.051,
+   "take1_start_sec": 194.123,
+   "take1_end_sec": 199.975,
+   "take2_start_sec": 200.475,
+   "take2_end_sec": 210.824,
+   "take3_start_sec": 211.324,
+   "take3_end_sec": 217.555,
+   "slow_ratio": 1.759,
+   "slow_ratio_db": 1.776,
+   "slow_ratio_gated": true,
+   "chars": 110,
+   "stagedGoverning": 1.813,
+   "speechCpsNormal": 20.23,
+   "speechCpsSlow": 11.95,
+   "speechCpsBasis": "staged 1080 at the manifest take offsets",
+   "stagedFullClip": 1.768,
+   "sourceToStagedDelta": 0.054,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.3758,
+    "speechBody20pctSlow": 9.7166,
+    "speechBodyRatio20pct": 1.8075,
+    "sustainedOnset5pctNormal": 5.42,
+    "sustainedOnset5pctSlow": 9.99,
+    "sustainedOnset5pctRatio": 1.8432
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.759,
+   "mp3FullClip": 1.806,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.67,
+     16.59
+    ],
+    "windowRatios": [
+     0.969,
+     0.989,
+     0.989
+    ],
+    "spread": 0.0206,
+    "quietRuns": 57
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.813,
+   "highestReadingBasis": "staged 1080",
+   "highestReadingBasisNote": "highestReading is the maximum over the staged 1080, the mp3 cross-check and the source WAV; this field names every basis that produced it",
+   "headroomToCeiling": 0.187,
+   "headroomToCeilingBasis": "2.00 minus highestReading, which INCLUDES the mp3 cross-check. The summary headroomRecord excludes the mp3 cross-check and is 2.00 minus the higher of the staged 1080 and the source wav only, so the two can differ where the mp3 reading is the highest. Acceptance is the staged 1080 reading alone.",
+   "nearCeiling": false
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "es-b2-day23-s09",
+   "es": "Se ha hecho famoso en el barrio por arreglar bicicletas viejas sin cobrar nada a los niños de la calle.",
+   "ar": "صار مشهورًا في الحي لأنه يصلح الدراجات القديمة دون أن يأخذ شيئًا من أطفال الشارع.",
+   "bytes": 188589,
+   "start_sec": 222.005,
+   "speech_end_sec": 241.196,
+   "cue_start_sec": 222.005,
+   "cue_end_sec": 245.496,
+   "line_audio_start_sec": 222.005,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.551,
+   "slowRatioGate": 1.554,
+   "slowRatioGateDb": 1.558,
+   "speechCpsSourceNormal": 21.11,
+   "speechCpsSourceSlow": 15.28,
+   "speechCpsPauseSecNormal": 0.0,
+   "speechCpsPauseSecSlow": 0.842,
+   "take1_start_sec": 222.005,
+   "take1_end_sec": 226.982,
+   "take2_start_sec": 227.482,
+   "take2_end_sec": 235.201,
+   "take3_start_sec": 235.701,
+   "take3_end_sec": 241.196,
+   "slow_ratio": 1.554,
+   "slow_ratio_db": 1.558,
+   "slow_ratio_gated": true,
+   "chars": 103,
+   "stagedGoverning": 1.549,
+   "speechCpsNormal": 20.97,
+   "speechCpsSlow": 14.56,
+   "speechCpsBasis": "staged 1080 at the manifest take offsets",
+   "stagedFullClip": 1.551,
+   "sourceToStagedDelta": -0.005,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 4.7145,
+    "speechBody20pctSlow": 7.4503,
+    "speechBodyRatio20pct": 1.5803,
+    "sustainedOnset5pctNormal": 4.92,
+    "sustainedOnset5pctSlow": 7.58,
+    "sustainedOnset5pctRatio": 1.5407
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.554,
+   "mp3FullClip": 1.55,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     4.91,
+     13.09
+    ],
+    "windowRatios": [
+     0.987,
+     0.986,
+     0.97
+    ],
+    "spread": 0.0166,
+    "quietRuns": 39
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.554,
+   "highestReadingBasis": "mp3 cross-check and source WAV (tied)",
+   "highestReadingBasisNote": "highestReading is the maximum over the staged 1080, the mp3 cross-check and the source WAV; this field names every basis that produced it",
+   "headroomToCeiling": 0.446,
+   "headroomToCeilingBasis": "2.00 minus highestReading, which INCLUDES the mp3 cross-check. The summary headroomRecord excludes the mp3 cross-check and is 2.00 minus the higher of the staged 1080 and the source wav only, so the two can differ where the mp3 reading is the highest. Acceptance is the staged 1080 reading alone.",
+   "nearCeiling": false
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "es-b2-day23-s10",
+   "es": "Me enteré de que mi vecino se había mudado por otra vecina, y no me acordé de llamarlo para despedirme.",
+   "ar": "علمت من جارة أخرى أن جاري انتقل، ولم أتذكر أن أتصل به لأودّعه.",
+   "bytes": 173229,
+   "start_sec": 245.646,
+   "speech_end_sec": 267.056,
+   "cue_start_sec": 245.646,
+   "cue_end_sec": 267.206,
+   "line_audio_start_sec": 245.646,
+   "tail_after_sec": 0.0,
+   "slowRatioFullTake": 1.706,
+   "slowRatioGate": 1.809,
+   "slowRatioGateDb": 1.713,
+   "speechCpsSourceNormal": 21.0,
+   "speechCpsSourceSlow": 13.7,
+   "speechCpsPauseSecNormal": 0.277,
+   "speechCpsPauseSecSlow": 1.858,
+   "take1_start_sec": 245.646,
+   "take1_end_sec": 251.2,
+   "take2_start_sec": 251.7,
+   "take2_end_sec": 261.172,
+   "take3_start_sec": 261.672,
+   "take3_end_sec": 267.056,
+   "slow_ratio": 1.809,
+   "slow_ratio_db": 1.713,
+   "slow_ratio_gated": true,
+   "chars": 103,
+   "stagedGoverning": 1.805,
+   "speechCpsNormal": 20.89,
+   "speechCpsSlow": 13.11,
+   "speechCpsBasis": "staged 1080 at the manifest take offsets",
+   "stagedFullClip": 1.705,
+   "sourceToStagedDelta": -0.004,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.1527,
+    "speechBody20pctSlow": 9.1547,
+    "speechBodyRatio20pct": 1.7767,
+    "sustainedOnset5pctNormal": 5.22,
+    "sustainedOnset5pctSlow": 9.41,
+    "sustainedOnset5pctRatio": 1.8027
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.809,
+   "mp3FullClip": 1.714,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.48,
+     15.45
+    ],
+    "windowRatios": [
+     0.987,
+     0.991,
+     0.934
+    ],
+    "spread": 0.0571,
+    "quietRuns": 38
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.809,
+   "highestReadingBasis": "mp3 cross-check and source WAV (tied)",
+   "highestReadingBasisNote": "highestReading is the maximum over the staged 1080, the mp3 cross-check and the source WAV; this field names every basis that produced it",
+   "headroomToCeiling": 0.191,
+   "headroomToCeilingBasis": "2.00 minus highestReading, which INCLUDES the mp3 cross-check. The summary headroomRecord excludes the mp3 cross-check and is 2.00 minus the higher of the staged 1080 and the source wav only, so the two can differ where the mp3 reading is the highest. Acceptance is the staged 1080 reading alone.",
+   "nearCeiling": false
+  }
+ ],
+ "replacements": [
+  {
+   "line": "s05",
+   "before": {
+    "file": "s05-S.wav",
+    "bytes": 447440,
+    "sha256": "8511fe37f625b956bce44a7ed4c85355d5aefd944ddd82a8357b3be947ea9672",
+    "sourceScreen": 1.9414
+   },
+   "after": {
+    "file": "s05-S.wav",
+    "bytes": 397520,
+    "sha256": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297",
+    "sourceScreen": 1.6668,
+    "fullDurationRatio": 1.5984
+   },
+   "reason": "pack slow take screened 1.9414 on the 5%-of-peak audible-span rule: inside the 1.15-2.00 band, but the only line above 1.90, and on day 22 the staged figure ran up to 0.086 above source, so 1.9414 could stage near 2.027 and cost a render. Replaced before the identity was sent for clearance.",
+   "source_of_replacement": "voice side, neutral fallback wording, candidate speech-20261213-090900.wav",
+   "installedUtc": "20261213T090943.460Z",
+   "normalTakeDenominator": {
+    "file": "s05-a.wav",
+    "sha256": "e7096284ba9cfb04b04120aaa3d876022029a5bf4de6d94d21a118e8a8dc2508",
+    "bytes": 251600,
+    "seconds": 5.08,
+    "audibleSpanSec": 4.4405,
+    "note": "pinned before any candidate was measured; identical in the r2 pack and in the voice side copy"
+   },
+   "wordingBatches": {
+    "note": "two batches were voiced for this line. The standard slow wording produced four takes at 1.8947, 1.8772, 1.9590 and 2.2320; the best of them would still sit near 1.96 on day 22 worst drift. The neutral fallback wording was then used for four more, 1.6668, 1.6152, 1.5994 and 1.4827. The instruction change is why the two groups sit in different ranges and is recorded so they are not read as a change in measurement.",
+    "standardSlowWording": {
+     "count": 4,
+     "figures": [
+      1.8947,
+      1.8772,
+      1.959,
+      2.232
+     ]
+    },
+    "neutralFallbackWording": {
+     "count": 4,
+     "figures": [
+      1.6668,
+      1.6152,
+      1.5994,
+      1.4827
+     ]
+    }
+   },
+   "selectionRule": "lowest figure with a genuine slow take rather than a rushed one; the 1.4827 take was faster than a slow take should be, and the two standard-wording takes at 1.8947 and 1.8772 were kept as fallbacks",
+   "candidates": [
+    {
+     "candidate": "speech-20261213-090840-0500b0a4",
+     "wording": "standard slow wording",
+     "file": "speech-20261213-090840-0500b0a4.wav",
+     "bytes": 437840,
+     "sha256": "e712d81a394b6b6e0377c6173ddff691e9cd403db967a39b59d2594804ce2b10",
+     "slowSec": 8.96,
+     "windowRatio": 1.8947,
+     "fullDurationRatio": 1.7638,
+     "measuredHere": true,
+     "installed": false
+    },
+    {
+     "candidate": "speech-20261213-090843-2f7c93ea",
+     "wording": "standard slow wording",
+     "file": "speech-20261213-090843-2f7c93ea.wav",
+     "bytes": 439760,
+     "sha256": "969843f1f623abdaa563d5ee3a9ed4d98ebfc161a9bb5239c1f5a1aa2cbb3397",
+     "slowSec": 9.0,
+     "windowRatio": 1.8772,
+     "fullDurationRatio": 1.7717,
+     "measuredHere": true,
+     "installed": false
+    },
+    {
+     "candidate": "speech-20261213-090900-9ed9129f",
+     "wording": "neutral fallback wording",
+     "file": "speech-20261213-090900-9ed9129f.wav",
+     "bytes": 397520,
+     "sha256": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297",
+     "slowSec": 8.12,
+     "windowRatio": 1.6668,
+     "fullDurationRatio": 1.5984,
+     "measuredHere": true,
+     "installed": true
+    },
+    {
+     "candidate": "speech-20261213-090903-9ae2c115",
+     "wording": "neutral fallback wording",
+     "file": "speech-20261213-090903-9ae2c115.wav",
+     "bytes": 382160,
+     "sha256": "b5701cf201327a48dd5bc1edbc2681492ceb16e3682340457512a13d0118efc4",
+     "slowSec": 7.8,
+     "windowRatio": 1.6152,
+     "fullDurationRatio": 1.5354,
+     "measuredHere": true,
+     "installed": false
+    },
+    {
+     "candidate": "speech-20261213-090906-98b8fc61",
+     "wording": "neutral fallback wording",
+     "file": "speech-20261213-090906-98b8fc61.wav",
+     "bytes": 378320,
+     "sha256": "00b3810f8e0f57ee7c18c2d4389996b27d32e074d2c4eab5316b928e1cec6f9c",
+     "slowSec": 7.72,
+     "windowRatio": 1.5994,
+     "fullDurationRatio": 1.5197,
+     "measuredHere": true,
+     "installed": false
+    },
+    {
+     "candidate": "speech-20261213-090909-cf6d8058",
+     "wording": "neutral fallback wording",
+     "file": "speech-20261213-090909-cf6d8058.wav",
+     "bytes": 355280,
+     "sha256": "bc235bbee7bd8eafa64806e2cdf331e5e0f1fc045f6fba0f26c318eae966eee7",
+     "slowSec": 7.24,
+     "windowRatio": 1.4827,
+     "fullDurationRatio": 1.4252,
+     "measuredHere": true,
+     "installed": false
+    },
+    {
+     "candidate": "standard-wording take 3",
+     "wording": "standard slow wording",
+     "windowRatio": 1.959,
+     "measuredHere": false,
+     "note": "reported by the voice side, file not attached and not measured here"
+    },
+    {
+     "candidate": "standard-wording take 4",
+     "wording": "standard slow wording",
+     "windowRatio": 2.232,
+     "measuredHere": false,
+     "note": "reported by the voice side, file not attached and not measured here"
+    }
+   ],
+   "refusedTakeShippedInPackage": {
+    "name": "s05-S-refused-8511fe37.wav",
+    "bytes": 447440,
+    "sha256": "8511fe37f625b956bce44a7ed4c85355d5aefd944ddd82a8357b3be947ea9672",
+    "note": "the slow take that was refused for s05, shipped in this package so the hash in this record can be checked against the bytes rather than taken on trust. It is not part of the installed set and is not in the canonical take list."
+   }
+  }
+ ],
+ "screenRecord": {
+  "screenRunUtc": "20261213T092428.582Z",
+  "screenEndUtc": "20261213T092429.030Z",
+  "recordExportedUtc": "20261213T092429.030Z",
+  "screenElapsedSec": 0.448,
+  "timestampFormat": "YYYYMMDDTHHMMSS.sssZ",
+  "timestampFormatNote": "Z means UTC. This is the one format string for every timestamp here, fixed from day 23 onward, with no second variant. screenRunUtc is written by the screen before the first take is measured, screenEndUtc when the last take has been measured, recordExportedUtc when the record is written to disk, and screenElapsedSec is the wall clock between the first two.",
+  "elapsedValidation": "screenRunUtc plus screenElapsedSec equals screenEndUtc at the recorded millisecond precision, and recordExportedUtc is at or after screenEndUtc. Completion and export are allowed to share a millisecond and are not forced apart.",
+  "verdict": "pass",
+  "rule": "B2 audible-span ratio on the wav takes, band 1.15 to 2.00 with no short-line allowance",
+  "note": "screenRunUtc is when the screen actually ran; recordExportedUtc is when its record was written. They are kept as two fields so a record written later cannot read as a run that happened later.",
+  "refusedTakes": [
+   {
+    "line": "s05",
+    "refusedFigure": 1.9414,
+    "refusedFigureBasis": "source screen",
+    "refusedFileSha256": "8511fe37f625b956bce44a7ed4c85355d5aefd944ddd82a8357b3be947ea9672",
+    "installedSha256": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297",
+    "installedSourceFigure": 1.6668,
+    "source_of_replacement": "voice side, neutral fallback wording, candidate speech-20261213-090900.wav"
+   }
+  ]
+ },
+ "tailFade": {
+  "outroEndSec": 289.677,
+  "fadeStartSec": 289.677,
+  "fadeEndSec": 290.67,
+  "fadeSpanSec": 0.993,
+  "trueSilenceSec": 0.5,
+  "audioEndSec": 291.17,
+  "pcmLastNonZeroSampleSec": 290.658,
+  "note": "the bed-only region after the final outro clip is ramped linearly to zero and the last 0.50 s of the PCM is held at exactly zero; the video is copied untouched and the audio re-encoded from this PCM in all three renditions",
+  "trimToVideo": "PCM trimmed from 291.227 s to 291.170 s so the decoded audio ends at or before the video end at 291.200 s",
+  "videoEndSec": 291.2
+ },
+ "takeSetRecord": {
+  "takeSetDigest": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+  "takeCount": 34,
+  "digestRule": "sort filenames in ascending byte order; each line is the filename, two spaces, and the lowercase file SHA-256; join with LF and no trailing newline; hash the resulting UTF-8 bytes. The same digest is written at the source screen, at timeline generation and at every render start or restart. If this scheme is ever changed it gets a new name rather than an edit in place.",
+  "digestSchemeName": "takeset-v1",
+  "covers": "every .wav take file in the day pack: the normal, slow and repeat takes for each line, plus the four narration clips",
+  "takes": [
+   {
+    "file": "intro-1.wav",
+    "bytes": 353360,
+    "sha256": "1d66ea8586d83173de85c405349b757cb4fa1c0b810e0725c122cf791006d252"
+   },
+   {
+    "file": "intro-2.wav",
+    "bytes": 380240,
+    "sha256": "12bd1f9a71652be849ae1ffcf0292a9fab8c72b0ea74654d933ae43e2a7b03d9"
+   },
+   {
+    "file": "outro-1.wav",
+    "bytes": 422480,
+    "sha256": "0032b5176d7f02b52257b71b397130658ed98bc8eaa0e99f85bb9d4bab59e4de"
+   },
+   {
+    "file": "outro-2.wav",
+    "bytes": 460880,
+    "sha256": "8f490f9911e5b466d6ac9568f6544f301f71e8864a658d604fcf6a033ccaa7fa"
+   },
+   {
+    "file": "s01-S.wav",
+    "bytes": 497360,
+    "sha256": "7da118f7b018716729cf711ed0d1572a1b2e9ac6f734f816f129e36cb1c9f83b"
+   },
+   {
+    "file": "s01-a.wav",
+    "bytes": 286160,
+    "sha256": "63a9a96b03c4acbc71590b4cd894a0dcf1bb39b2edd1a259231f8e680c116b20"
+   },
+   {
+    "file": "s01-t3.wav",
+    "bytes": 320720,
+    "sha256": "f2746becc1fc61115f03833ecb7deb455af66a148c45762cd6cc5f9470dbe713"
+   },
+   {
+    "file": "s02-S.wav",
+    "bytes": 437840,
+    "sha256": "f62df3f79b4d8cecbb6bc31871baf2324c3146753fe82c4ac2ee662e37779762"
+   },
+   {
+    "file": "s02-a.wav",
+    "bytes": 286160,
+    "sha256": "01b79f6bca0b51509ae2107b61126170e46cacc6849416f86d30772e53a9178a"
+   },
+   {
+    "file": "s02-t3.wav",
+    "bytes": 265040,
+    "sha256": "f4bd7a8b15f74e707f4952d1a8cbcf5d44decd30f3b3ecc30cfc9889f0e3d9e3"
+   },
+   {
+    "file": "s03-S.wav",
+    "bytes": 491600,
+    "sha256": "0cdc8b3eee7f6c37b8b7ba33af08cb3da4880918ff1433eae3be7ba420619628"
+   },
+   {
+    "file": "s03-a.wav",
+    "bytes": 311120,
+    "sha256": "c2e8c6dd58b513d319e1d4b18a370c38fa965df750f3010f384e6430b2e190f4"
+   },
+   {
+    "file": "s03-t3.wav",
+    "bytes": 291920,
+    "sha256": "61cadfdfa43e8a3bc3fbeea838e7165d5b06b8fd90c0dcf09038239091b1536b"
+   },
+   {
+    "file": "s04-S.wav",
+    "bytes": 482000,
+    "sha256": "a97aeb41f07314d6ceb27561d6b52993fa15da6f65c46602db65d8f08352d2db"
+   },
+   {
+    "file": "s04-a.wav",
+    "bytes": 322640,
+    "sha256": "decd65df1045b5726200b7267b00069f4922a1f7ff3c6c28969de4335688da08"
+   },
+   {
+    "file": "s04-t3.wav",
+    "bytes": 307280,
+    "sha256": "76d354f586c307fff1f43328d5fe4877f1bc9f92e97cc3ca888313a565041f1b"
+   },
+   {
+    "file": "s05-S.wav",
+    "bytes": 397520,
+    "sha256": "43140154c3a24f46692dbb1c0dc384f9cfc4b301d6effb5724815d096f2ee297"
+   },
+   {
+    "file": "s05-a.wav",
+    "bytes": 251600,
+    "sha256": "e7096284ba9cfb04b04120aaa3d876022029a5bf4de6d94d21a118e8a8dc2508"
+   },
+   {
+    "file": "s05-t3.wav",
+    "bytes": 272720,
+    "sha256": "6fbfb31cb14179a45c71d375117a0e4efd4525faef1aff8f97bbf74888d9b630"
+   },
+   {
+    "file": "s06-S.wav",
+    "bytes": 439760,
+    "sha256": "4a23dabd52e05b4772a78e7b493289c80cf35d12bbf2db74d85427617825fd2d"
+   },
+   {
+    "file": "s06-a.wav",
+    "bytes": 297680,
+    "sha256": "d7b222b00adb4b7e21c1a3b7d08182c96b65d51e7c2e60787d69a64209cd8dee"
+   },
+   {
+    "file": "s06-t3.wav",
+    "bytes": 282320,
+    "sha256": "8dc547d068a5f658fc9cffcd9da05dd6ffa06cffa647f1828f2d1147be52e753"
+   },
+   {
+    "file": "s07-S.wav",
+    "bytes": 495440,
+    "sha256": "f2c4eea87511019085937238fabb38d149381210fbcfe9be1153707e8bb097e2"
+   },
+   {
+    "file": "s07-a.wav",
+    "bytes": 282320,
+    "sha256": "32340a8740eb756649c5210af72e0cbe4a6d25caf064360995124846d161728f"
+   },
+   {
+    "file": "s07-t3.wav",
+    "bytes": 293840,
+    "sha256": "fede89502990ffe8014b044832c1a111df3e3580ae46cbc2c8f49e4d3f5fc1e4"
+   },
+   {
+    "file": "s08-S.wav",
+    "bytes": 512720,
+    "sha256": "39ca04c64e8bfbbb5b16a33ff7b9ccba2d742cd8172f97000d6e0b27b0a63083"
+   },
+   {
+    "file": "s08-a.wav",
+    "bytes": 303440,
+    "sha256": "2758b9baca8acdcc55a2644edafd464ac3a69314980210c031f0dcb606281965"
+   },
+   {
+    "file": "s08-t3.wav",
+    "bytes": 322640,
+    "sha256": "215d6b2569fe1fab8dce379b18a0259bed215919d0cc4884166e136c0db0e244"
+   },
+   {
+    "file": "s09-S.wav",
+    "bytes": 405200,
+    "sha256": "2eaae59038f61371a039a77e65d6810a86a744389406a8e1ab4e4e9f46077ab5"
+   },
+   {
+    "file": "s09-a.wav",
+    "bytes": 265040,
+    "sha256": "c904fc07414929ff8dca7c5890f2eec1514c427f7b4d01e7fbee73ad1c1d3a28"
+   },
+   {
+    "file": "s09-t3.wav",
+    "bytes": 297680,
+    "sha256": "078092952ddab69cb02a61b87afa75643f178e8a201a7f8dc6b878a9d766f115"
+   },
+   {
+    "file": "s10-S.wav",
+    "bytes": 485840,
+    "sha256": "a36c0cb988c08c49ac67134cdbffc8d349bb09080af2d9e00ce70e79ab94dbe5"
+   },
+   {
+    "file": "s10-a.wav",
+    "bytes": 288080,
+    "sha256": "7fc2dcea8200cc7381667db2aa4277a0310c44c50a756f72e3c8352e1d0cb1ca"
+   },
+   {
+    "file": "s10-t3.wav",
+    "bytes": 276560,
+    "sha256": "0d46955e6e60b80e187362cb8c1f48b303e9e642b6bdc875c4de6173f75e1c4c"
+   }
+  ],
+  "doesNotCover": [
+   "config.json (line order, speakers, timing constants)",
+   "notes.md (the pack voicing note)",
+   "the prepared timeline (segmeta.json, recorded separately as packRecord.timelineSha256)",
+   "the rendered narration track and mix (narration44.npy, mix44.pcm)",
+   "the encoded renditions and captions"
+  ],
+  "canonicalInputFile": {
+   "name": "day23-takes.txt",
+   "bytes": 2601,
+   "sha256": "85302fecf0275c9103cc4b5a2081ab8c9ca642d847535fdb8248a08b756253d8",
+   "lineCount": 34,
+   "note": "the exact bytes that hash to takeSetDigest, shipped in this package and listed in SHA256SUMS, so the digest can be rebuilt from the package alone"
+  }
+ },
+ "packRecord": {
+  "note": "the exact inputs this day was built from",
+  "packName": "b2-day23-w-r2.tar-c62e9e42.gz",
+  "packSha256": "855e0ab6917df3068bd6c74914449a7800baadaaa7fc4d7e1b8cc731f7d9c484",
+  "packBytes": 10285317
+ },
+ "headroomRecord": {
+  "basis": "reported headroom is 2.00 minus the higher of the staged 1080 reading and the source-wav reading; acceptance is governed by the staged reading alone",
+  "nearCeilingRule": "flagged when the higher of the two is at or above 1.95",
+  "includesMp3CrossCheck": false,
+  "basisVsPerLineNote": "this summary figure EXCLUDES the mp3 cross-check. The per-line headroomToCeiling INCLUDES it, and per-line highestReadingBasis names which measurement produced that line figure, so the two are never read as one basis. Where they differ, the mp3 reading is the higher.",
+  "lines": [
+   {
+    "line": 1,
+    "staged": 1.938,
+    "source": 1.892,
+    "higher": 1.938,
+    "reportedHeadroom": 0.062,
+    "nearCeiling": false
+   },
+   {
+    "line": 2,
+    "staged": 1.522,
+    "source": 1.58,
+    "higher": 1.58,
+    "reportedHeadroom": 0.42,
+    "nearCeiling": false
+   },
+   {
+    "line": 3,
+    "staged": 1.659,
+    "source": 1.661,
+    "higher": 1.661,
+    "reportedHeadroom": 0.339,
+    "nearCeiling": false
+   },
+   {
+    "line": 4,
+    "staged": 1.557,
+    "source": 1.559,
+    "higher": 1.559,
+    "reportedHeadroom": 0.441,
+    "nearCeiling": false
+   },
+   {
+    "line": 5,
+    "staged": 1.682,
+    "source": 1.667,
+    "higher": 1.682,
+    "reportedHeadroom": 0.318,
+    "nearCeiling": false
+   },
+   {
+    "line": 6,
+    "staged": 1.467,
+    "source": 1.539,
+    "higher": 1.539,
+    "reportedHeadroom": 0.461,
+    "nearCeiling": false
+   },
+   {
+    "line": 7,
+    "staged": 1.79,
+    "source": 1.79,
+    "higher": 1.79,
+    "reportedHeadroom": 0.21,
+    "nearCeiling": false
+   },
+   {
+    "line": 8,
+    "staged": 1.813,
+    "source": 1.759,
+    "higher": 1.813,
+    "reportedHeadroom": 0.187,
+    "nearCeiling": false
+   },
+   {
+    "line": 9,
+    "staged": 1.549,
+    "source": 1.554,
+    "higher": 1.554,
+    "reportedHeadroom": 0.446,
+    "nearCeiling": false
+   },
+   {
+    "line": 10,
+    "staged": 1.805,
+    "source": 1.809,
+    "higher": 1.809,
+    "reportedHeadroom": 0.191,
+    "nearCeiling": false
+   }
+  ],
+  "flagged": []
+ },
+ "sourceToStagedDeltaNote": "diagnostic only: staged 1080 audible-span ratio minus the final-pack source wav audible-span ratio, both the 5%-of-peak measurement. Not the mp3 cross-check and not either full-clip figure. The staged 1080 figure at the manifest take offsets still governs; the sign and size of this shift are not predictable from the shipped audio.",
+ "replacementsNote": "takes replaced after the pack was issued: line, what it read before, what it reads now, and why. An empty list means the day shipped with its pack takes.",
+ "methods": {
+  "stagedGoverning": "decode the staged 1080 audio to mono 44.1 kHz; slice the normal take from take1_start_sec to take1_end_sec and the slow take from take2_start_sec to take2_end_sec; for each slice peak-normalise to 0.9, trim to the first and last sample above 0.01 keeping 10 ms before and 50 ms after, then take the span between the first and last sample above 5% of that slice peak; stagedGoverning is slow span over normal span. stagedFullClip is the same two windows by duration, (take2_end_sec - take2_start_sec) / (take1_end_sec - take1_start_sec), with no trimming and no normalisation. This is the governing gate, band 1.15-2.00 inclusive. stagedFullClip is a DURATION ratio that does not govern: it is the ratio of the two trimmed clip durations at the manifest take windows (timeline basis), and it differs from the audible-span figure by however much silence each take window carries and can fall either side of it, so the two are never presented as if they should agree. A duration ratio taken on the untrimmed wav files instead (10.760 s over 6.040 s on day 17 s01 = 1.7815 against 10.411 over 5.485 = 1.8982 on the trimmed clips) is a different denominator and is never quoted without naming its basis.",
+  "mp3CrossCheck": "decode the shipped line mp3 to mono 44.1 kHz, RMS in 10 ms frames, audible extent from the first to the last frame above -40 dBFS, candidate cuts at every ordered pair of sub--40 dBFS runs inside it, keep pairs leaving three blocks of at least 0.5 s whose duration over its manifest take window is 0.85-1.02, take the smallest spread; governing is the 5%-of-peak span ratio on the chosen blocks, full clip their duration ratio. Evidence that the three expected takes are present, not a gate: its block edges are the frame-level quiet points, not the manifest windows, so it can differ from the staged figure by 0.05-0.08 where the takes differ in lead and tail silence, and the direction of that difference is not predictable from the shipped audio. Per line, mp3Diagnostics records the admissible-pair count, the chosen cuts relative to the first audible frame, the window ratios and the spread. mp3FullClip is a duration ratio that does not govern and is never a second gate.",
+  "dryTakeCrossCheck": "mp3Governing and mp3FullClip are a DRY-TAKE CROSS-CHECK on the shipped line mp3. It tracks the source wav, not the staged mix, so it is not a second measurement of the staged audio and the two are never averaged. The staged 1080 audible-span ratio alone governs acceptance. Per line, headroomToCeiling is 2.00 minus the higher of the staged and dry-take readings, and nearCeiling is true when that higher reading is 1.92 or above (within 0.08 of the ceiling)."
+ },
+ "methodNotes": {
+  "whySustainedOnsetExists": "on day 19 s01 the normal take window carries a 10 ms onset transient. At a threshold of 5.4 percent of peak instead of 5 that transient drops out and the staged ratio rises from 1.904 to 2.003, which is over the ceiling. The line sits close enough to the ceiling that a small threshold change moves it across, which is what the sustained-onset diagnostic in lines[].diagnostics is for: it shows whether a marginal figure depends on a brief transient rather than on the speech body. Neither diagnostic gates anything; the governing figure remains the 5 percent staged audible span at the manifest take offsets.",
+  "voicingNoteRatioDefinition": "where the pack voicing note quotes a slow/normal figure it is the untrimmed WAV file-duration ratio: the slow wav duration over the normal wav duration, edge pauses included. It is not the 5 percent-of-peak audible-span ratio the gate uses, and the two are different quantities on the same take pair, so they are never competing readings of one thing. Day 21 s05 shows it: 1.930 by duration, 2.059 by audible span, on the same two pack files. Only the audible-span figure gates, measured on the staged 1080 at the take offsets below.",
+  "sustainedOnsetEnvelope": "the sustained-onset diagnostic runs on a 10 ms peak envelope: the window is cut into 10 ms frames and each frame takes the maximum absolute sample in it, and an onset counts only when the envelope stays above 5 percent of the window peak for at least 20 ms, that is two consecutive frames. A 10 ms RMS frame envelope is not equivalent: on the same takes it gives different span figures, so any recheck must use the peak envelope to reproduce these numbers.",
+  "headDifferenceExplanation": "where a staged head figure differs from the dry take, the heads themselves agree within 0.3 ms; the difference comes from the dry normal take being cut while content is still above threshold, not from the music bed"
+ },
+ "editListCheck": {
+  "note": "first video presentation timestamp minus the audio start, per rendition; a derived rendition must not start its picture after its audio, which is what an empty edit before the video track does",
+  "renditions": {
+   "1080.mp4": {
+    "videoStartSec": 0.0,
+    "audioStartSec": 0.0,
+    "deltaMs": 0.0
+   },
+   "720.mp4": {
+    "videoStartSec": 0.0,
+    "audioStartSec": 0.0,
+    "deltaMs": 0.0
+   },
+   "480.mp4": {
+    "videoStartSec": 0.0,
+    "audioStartSec": 0.0,
+    "deltaMs": 0.0
+   }
+  }
+ },
+ "frameCheck": {
+  "expectedFrames": 8736,
+  "expectedFramesBasis": "the decoded frame count of the 1080, which is the source video copied through to the 720 and 480; not the audio timeline length",
+  "timelineSec": 291.227,
+  "timelineSecLabel": "rendered timeline length, recorded separately and not a frame expectation",
+  "fps": 30,
+  "renditions": {
+   "1080.mp4": 8736,
+   "720.mp4": 8736,
+   "480.mp4": 8736
+  },
+  "pass": true
+ },
+ "measuredStreams": {
+  "1080.mp4": {
+   "frames": 8736,
+   "videoSec": 291.2,
+   "audioSec": 291.17,
+   "bytes": 29288661
+  },
+  "720.mp4": {
+   "frames": 8736,
+   "videoSec": 291.2,
+   "audioSec": 291.17,
+   "bytes": 18082692
+  },
+  "480.mp4": {
+   "frames": 8736,
+   "videoSec": 291.2,
+   "audioSec": 291.17,
+   "bytes": 11881756
+  }
+ },
+ "audio": {
+  "gainAppliedDb": -1.1,
+  "gainMethod": "ebur128 integrated on mix44.pcm, gain = round(-17.3 - integrated, 2), applied once on PCM, no second pass; refused if the computed gain leaves +-6 dB",
+  "mixIntegratedBeforeGainLufs": -16.2,
+  "mixTruePeakBeforeGainDbtp": 0.2,
+  "targetLufs": -17.3,
+  "targetLufsNote": "the gain is computed so the mix integrates to -17.3 LUFS before delivery normalisation; the delivered renditions then measure about -17.35 to -17.45, inside the -17.2 delivery target with true peak at or below -0.2 dBTP",
+  "renditions": {
+   "1080.mp4": {
+    "lufs": -17.4,
+    "truePeakDbtp": -0.98,
+    "lra": 7.0,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "720.mp4": {
+    "lufs": -17.42,
+    "truePeakDbtp": -1.1,
+    "lra": 7.1,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "480.mp4": {
+    "lufs": -17.41,
+    "truePeakDbtp": -1.12,
+    "lra": 7.1,
+    "fullScaleSamples": 0,
+    "pass": true
+   }
+  },
+  "truePeakGate": "every rendition at or below -0.2 dBTP"
+ }
+}
