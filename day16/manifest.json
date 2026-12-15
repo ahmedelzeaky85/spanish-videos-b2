@@ -1,0 +1,669 @@
+{
+ "level": "b2",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "slowRatioMethod": "ONE METHOD: audible span at 5% of peak, measured on the source wav takes here and on the staged 1080 in the report block. slowRatioGate and slowRatio are the SOURCE WAV governing figure; the staged governing and staged full-clip figures are measured after render from the take windows below and are quoted in the block. Definitions: span ratio measured on the wav takes, each clip peak-normalised to 0.9, trimmed to the first and last sample above 0.01 keeping 10 ms before and 50 ms after, span between the first and last sample above 5% of that clip peak. slowRatioGateDb is the same span at a -40 dBFS floor. slowRatioFullTake (whole-file slow over whole-file normal, edge pauses included) is REPORTING ONLY and is not a gate. slowRatioGateDb is the same span at a -40 dBFS floor and is a DIAGNOSTIC ONLY: it is never the number quoted in a report block. The gate is the staged governing figure, never the mp3 file durations, which carry every take for the line and encoder padding at both edges.",
+ "slowRatioNote": "logged, not used to pass or fail a day by itself; the pre-render duration gate refuses a day whose slow take is below 1.15 or above 2.00 times its normal take",
+ "timeline": {
+  "video_sec": 313.8,
+  "audio_sec": 313.793991,
+  "intro_end_sec": 16.179,
+  "first_outro_sound_sec": 295.583,
+  "timelineAudioSec": 313.819,
+  "note": "video_sec and audio_sec are the measured 1080 streams; timelineAudioSec is the rendered timeline length"
+ },
+ "encode": {
+  "sliceFrames": 1100,
+  "sliceNote": "each rendition is encoded in 1100-frame slices and concatenated with -c copy, because a longer slice outruns a single run on this one-CPU box",
+  "x264": {
+   "720.mp4": "preset medium, crf 21, scale 720:1280, aac 96k",
+   "480.mp4": "preset medium, crf 23, scale 480:854, aac 80k"
+  },
+  "audioSource": "out/mix44.pcm remuxed into each rendition (never the 1080 master audio)",
+  "audioBitratesShipped": {
+   "1080.mp4": 133477,
+   "720.mp4": 98849,
+   "480.mp4": 82325
+  },
+  "audioBitrateNote": "nominal audio bitrates: 1080 128k, 720 96k, 480 80k"
+ },
+ "takeGate": {
+  "gate": "slowRatioGate",
+  "gateRule": "audible-span ratio, slow take over normal take: each clip peak-normalised to 0.9, trimmed to the first and last sample above 0.01 (10 ms lead-in, 50 ms tail kept), span measured between the first and last sample above 5% of that clip peak",
+  "band": "1.15-2.00, no allowance",
+  "governsOn": "staged media (the rendered 1080), same 5%-of-peak window rule, take windows below",
+  "linesOverBand": [],
+  "gateRange": [
+   1.445,
+   1.936
+  ],
+  "secondary": "slowRatioFullTake (whole-file slow over whole-file normal) and slowRatioGateDb (-40 dBFS window) are recorded per line but are not the gate",
+  "gateRangeMeaning": "verified staged audible-span range (staged 1080 at manifest take offsets), not the source-wav range",
+  "sourceWavRange": [
+   1.525,
+   1.928
+  ],
+  "stagedRangeFullClip": [
+   1.433,
+   1.968
+  ]
+ },
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "es-b2-day16-s01",
+   "es": "Me dirijo a usted para solicitar la devolución del importe cobrado dos veces en mi factura del mes pasado.",
+   "ar": "أتوجه إليكم لطلب استرداد المبلغ الذي حُصّل مرتين في فاتورتي الشهر الماضي.",
+   "bytes": 221421,
+   "start_sec": 17.129,
+   "speech_end_sec": 40.428,
+   "cue_start_sec": 17.129,
+   "cue_end_sec": 44.728,
+   "line_audio_start_sec": 17.129,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.853,
+   "slowRatioGate": 1.891,
+   "slowRatioGateDb": 1.861,
+   "take1_start_sec": 17.129,
+   "take1_end_sec": 22.933,
+   "take2_start_sec": 23.433,
+   "take2_end_sec": 34.185,
+   "take3_start_sec": 34.685,
+   "take3_end_sec": 40.428,
+   "slow_ratio": 1.891,
+   "slow_ratio_db": 1.861,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.927,
+   "stagedFullClip": 1.853,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.891,
+   "mp3FullClip": 1.887,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.25,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.5,
+     16.73
+    ],
+    "windowRatios": [
+     0.948,
+     0.965,
+     0.939
+    ],
+    "spread": 0.0269,
+    "quietRuns": 41
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.927,
+   "headroomToCeiling": 0.073,
+   "nearCeiling": true
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "es-b2-day16-s02",
+   "es": "Le agradecería que me confirmara por escrito la fecha en que se resolvió mi solicitud de cambio de titular.",
+   "ar": "أرجو أن تؤكدوا لي كتابةً التاريخ الذي رُدّ فيه طلبي لتغيير اسم صاحب الحساب.",
+   "bytes": 220077,
+   "start_sec": 44.878,
+   "speech_end_sec": 67.992,
+   "cue_start_sec": 44.878,
+   "cue_end_sec": 72.292,
+   "line_audio_start_sec": 44.878,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.969,
+   "slowRatioGate": 1.928,
+   "slowRatioGateDb": 1.979,
+   "take1_start_sec": 44.878,
+   "take1_end_sec": 50.579,
+   "take2_start_sec": 51.079,
+   "take2_end_sec": 62.301,
+   "take3_start_sec": 62.801,
+   "take3_end_sec": 67.992,
+   "slow_ratio": 1.928,
+   "slow_ratio_db": 1.979,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.936,
+   "stagedFullClip": 1.968,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.928,
+   "mp3FullClip": 1.979,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.62,
+     17.32
+    ],
+    "windowRatios": [
+     0.986,
+     0.991,
+     0.982
+    ],
+    "spread": 0.0084,
+    "quietRuns": 49
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.936,
+   "headroomToCeiling": 0.064,
+   "nearCeiling": true
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "es-b2-day16-s03",
+   "es": "Adjunto copia del contrato firmado y el justificante de pago, tal como se indica en su página web.",
+   "ar": "أُرفق نسخة من العقد الموقّع وإيصال الدفع، كما هو مذكور في موقعكم.",
+   "bytes": 222381,
+   "start_sec": 72.442,
+   "speech_end_sec": 95.839,
+   "cue_start_sec": 72.442,
+   "cue_end_sec": 100.139,
+   "line_audio_start_sec": 72.442,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.832,
+   "slowRatioGate": 1.79,
+   "slowRatioGateDb": 1.841,
+   "take1_start_sec": 72.442,
+   "take1_end_sec": 78.374,
+   "take2_start_sec": 78.874,
+   "take2_end_sec": 89.745,
+   "take3_start_sec": 90.245,
+   "take3_end_sec": 95.839,
+   "slow_ratio": 1.79,
+   "slow_ratio_db": 1.841,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.799,
+   "stagedFullClip": 1.833,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.79,
+   "mp3FullClip": 1.791,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.85,
+     17.21
+    ],
+    "windowRatios": [
+     0.986,
+     0.964,
+     0.985
+    ],
+    "spread": 0.0221,
+    "quietRuns": 65
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.799,
+   "headroomToCeiling": 0.201,
+   "nearCeiling": false
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "es-b2-day16-s04",
+   "es": "Quedo a la espera de su respuesta y les ruego que me indiquen si necesitan algún documento adicional.",
+   "ar": "أنتظر ردّكم، وأرجو أن تبلغوني إن كنتم تحتاجون أي وثيقة إضافية.",
+   "bytes": 211437,
+   "start_sec": 100.289,
+   "speech_end_sec": 122.323,
+   "cue_start_sec": 100.289,
+   "cue_end_sec": 126.623,
+   "line_audio_start_sec": 100.289,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.709,
+   "slowRatioGate": 1.847,
+   "slowRatioGateDb": 1.716,
+   "take1_start_sec": 100.289,
+   "take1_end_sec": 105.913,
+   "take2_start_sec": 106.413,
+   "take2_end_sec": 116.022,
+   "take3_start_sec": 116.522,
+   "take3_end_sec": 122.323,
+   "slow_ratio": 1.847,
+   "slow_ratio_db": 1.716,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.819,
+   "stagedFullClip": 1.709,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.847,
+   "mp3FullClip": 1.837,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.4,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.16,
+     15.21
+    ],
+    "windowRatios": [
+     0.917,
+     0.987,
+     0.983
+    ],
+    "spread": 0.0691,
+    "quietRuns": 41
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.847,
+   "headroomToCeiling": 0.153,
+   "nearCeiling": false
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "es-b2-day16-s05",
+   "es": "Por la presente les comunico que he cancelado la reserva y que espero la devolución en un plazo de diez días.",
+   "ar": "أُعلمكم بهذا أنني ألغيت الحجز وأنني أنتظر استرداد المبلغ خلال عشرة أيام.",
+   "bytes": 245997,
+   "start_sec": 126.773,
+   "speech_end_sec": 153.121,
+   "cue_start_sec": 126.773,
+   "cue_end_sec": 157.421,
+   "line_audio_start_sec": 126.773,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.709,
+   "slowRatioGate": 1.795,
+   "slowRatioGateDb": 1.715,
+   "take1_start_sec": 126.773,
+   "take1_end_sec": 133.459,
+   "take2_start_sec": 133.959,
+   "take2_end_sec": 145.385,
+   "take3_start_sec": 145.885,
+   "take3_end_sec": 153.121,
+   "slow_ratio": 1.795,
+   "slow_ratio_db": 1.715,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.783,
+   "stagedFullClip": 1.709,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.795,
+   "mp3FullClip": 1.793,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.29,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.34,
+     18.27
+    ],
+    "windowRatios": [
+     0.948,
+     0.995,
+     0.991
+    ],
+    "spread": 0.0468,
+    "quietRuns": 49
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.795,
+   "headroomToCeiling": 0.205,
+   "nearCeiling": false
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "es-b2-day16-s06",
+   "es": "Les escribo en relación con el retraso de la entrega, que ya se ha producido en tres pedidos consecutivos.",
+   "ar": "أكتب إليكم بشأن تأخر التسليم، وقد تكرر ذلك في ثلاثة طلبات متتالية.",
+   "bytes": 208173,
+   "start_sec": 157.571,
+   "speech_end_sec": 179.202,
+   "cue_start_sec": 157.571,
+   "cue_end_sec": 183.502,
+   "line_audio_start_sec": 157.571,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.636,
+   "slowRatioGate": 1.649,
+   "slowRatioGateDb": 1.643,
+   "take1_start_sec": 157.571,
+   "take1_end_sec": 163.21,
+   "take2_start_sec": 163.71,
+   "take2_end_sec": 172.938,
+   "take3_start_sec": 173.438,
+   "take3_end_sec": 179.202,
+   "slow_ratio": 1.649,
+   "slow_ratio_db": 1.643,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.649,
+   "stagedFullClip": 1.636,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.651,
+   "mp3FullClip": 1.647,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.02,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.56,
+     15.29
+    ],
+    "windowRatios": [
+     0.986,
+     0.993,
+     0.989
+    ],
+    "spread": 0.0066,
+    "quietRuns": 56
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.651,
+   "headroomToCeiling": 0.349,
+   "nearCeiling": false
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "es-b2-day16-s07",
+   "es": "En caso de que no recibamos respuesta antes del viernes, nos veremos obligados a presentar una reclamación formal.",
+   "ar": "إن لم نتلقَّ ردًّا قبل يوم الجمعة، سنضطر إلى تقديم شكوى رسمية.",
+   "bytes": 213165,
+   "start_sec": 183.652,
+   "speech_end_sec": 205.899,
+   "cue_start_sec": 183.652,
+   "cue_end_sec": 210.199,
+   "line_audio_start_sec": 183.652,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.621,
+   "slowRatioGate": 1.647,
+   "slowRatioGateDb": 1.628,
+   "take1_start_sec": 183.652,
+   "take1_end_sec": 189.461,
+   "take2_start_sec": 189.961,
+   "take2_end_sec": 199.38,
+   "take3_start_sec": 199.88,
+   "take3_end_sec": 205.899,
+   "slow_ratio": 1.647,
+   "slow_ratio_db": 1.628,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.647,
+   "stagedFullClip": 1.621,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.646,
+   "mp3FullClip": 1.619,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.72,
+     15.57
+    ],
+    "windowRatios": [
+     0.985,
+     0.983,
+     0.935
+    ],
+    "spread": 0.0493,
+    "quietRuns": 46
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.647,
+   "headroomToCeiling": 0.353,
+   "nearCeiling": false
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "es-b2-day16-s08",
+   "es": "Agradezco de antemano su atención y quedo a su entera disposición para aclarar cualquier duda sobre este asunto.",
+   "ar": "أشكر لكم اهتمامكم مسبقًا، وأبقى رهن إشارتكم لتوضيح أي استفسار في هذا الشأن.",
+   "bytes": 226797,
+   "start_sec": 210.349,
+   "speech_end_sec": 234.299,
+   "cue_start_sec": 210.349,
+   "cue_end_sec": 238.599,
+   "line_audio_start_sec": 210.349,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.433,
+   "slowRatioGate": 1.525,
+   "slowRatioGateDb": 1.436,
+   "take1_start_sec": 210.349,
+   "take1_end_sec": 217.331,
+   "take2_start_sec": 217.831,
+   "take2_end_sec": 227.835,
+   "take3_start_sec": 228.335,
+   "take3_end_sec": 234.299,
+   "slow_ratio": 1.525,
+   "slow_ratio_db": 1.436,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.445,
+   "stagedFullClip": 1.433,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.525,
+   "mp3FullClip": 1.438,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.9,
+     17.4
+    ],
+    "windowRatios": [
+     0.988,
+     0.992,
+     0.944
+    ],
+    "spread": 0.0476,
+    "quietRuns": 47
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.525,
+   "headroomToCeiling": 0.475,
+   "nearCeiling": false
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "es-b2-day16-s09",
+   "es": "Les ruego que revisen el expediente y me informen de los pasos que debo seguir para completar el trámite.",
+   "ar": "أرجو أن تراجعوا الملف وأن تبلغوني بالخطوات التي عليّ اتباعها لإتمام المعاملة.",
+   "bytes": 216045,
+   "start_sec": 238.749,
+   "speech_end_sec": 261.374,
+   "cue_start_sec": 238.749,
+   "cue_end_sec": 265.674,
+   "line_audio_start_sec": 238.749,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.757,
+   "slowRatioGate": 1.71,
+   "slowRatioGateDb": 1.765,
+   "take1_start_sec": 238.749,
+   "take1_end_sec": 244.477,
+   "take2_start_sec": 244.977,
+   "take2_end_sec": 255.039,
+   "take3_start_sec": 255.539,
+   "take3_end_sec": 261.374,
+   "slow_ratio": 1.71,
+   "slow_ratio_db": 1.765,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.795,
+   "stagedFullClip": 1.757,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.713,
+   "mp3FullClip": 1.707,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.63,
+     16.19
+    ],
+    "windowRatios": [
+     0.983,
+     0.955,
+     0.943
+    ],
+    "spread": 0.0403,
+    "quietRuns": 50
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.795,
+   "headroomToCeiling": 0.205,
+   "nearCeiling": false
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "es-b2-day16-s10",
+   "es": "Sin otro particular, y a la espera de sus noticias, les saluda atentamente quien suscribe esta carta de reclamación.",
+   "ar": "وإلى أن نسمع منكم، وتفضلوا بقبول فائق الاحترام، الموقّع أدناه على هذه الرسالة.",
+   "bytes": 199533,
+   "start_sec": 265.824,
+   "speech_end_sec": 290.533,
+   "cue_start_sec": 265.824,
+   "cue_end_sec": 290.683,
+   "line_audio_start_sec": 265.824,
+   "tail_after_sec": 0.0,
+   "slowRatioFullTake": 1.702,
+   "slowRatioGate": 1.715,
+   "slowRatioGateDb": 1.709,
+   "take1_start_sec": 265.824,
+   "take1_end_sec": 272.109,
+   "take2_start_sec": 272.609,
+   "take2_end_sec": 283.309,
+   "take3_start_sec": 283.809,
+   "take3_end_sec": 290.533,
+   "slow_ratio": 1.715,
+   "slow_ratio_db": 1.709,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.711,
+   "stagedFullClip": 1.702,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.717,
+   "mp3FullClip": 1.717,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.02,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.18,
+     17.39
+    ],
+    "windowRatios": [
+     0.983,
+     0.992,
+     0.989
+    ],
+    "spread": 0.0083,
+    "quietRuns": 60
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.717,
+   "headroomToCeiling": 0.283,
+   "nearCeiling": false
+  }
+ ],
+ "replacements": [],
+ "replacementsNote": "takes replaced after the pack was issued: line, what it read before, what it reads now, and why. An empty list means the day shipped with its pack takes.",
+ "methods": {
+  "stagedGoverning": "decode the staged 1080 audio to mono 44.1 kHz; slice the normal take from take1_start_sec to take1_end_sec and the slow take from take2_start_sec to take2_end_sec; for each slice peak-normalise to 0.9, trim to the first and last sample above 0.01 keeping 10 ms before and 50 ms after, then take the span between the first and last sample above 5% of that slice peak; stagedGoverning is slow span over normal span. stagedFullClip is the same two windows by duration, (take2_end_sec - take2_start_sec) / (take1_end_sec - take1_start_sec), with no trimming and no normalisation. This is the governing gate, band 1.15-2.00 inclusive.",
+  "mp3CrossCheck": "decode the shipped line mp3 to mono 44.1 kHz, RMS in 10 ms frames, audible extent from the first to the last frame above -40 dBFS, candidate cuts at every ordered pair of sub--40 dBFS runs inside it, keep pairs leaving three blocks of at least 0.5 s whose duration over its manifest take window is 0.85-1.02, take the smallest spread; governing is the 5%-of-peak span ratio on the chosen blocks, full clip their duration ratio. Evidence that the three expected takes are present, not a gate: its block edges are the frame-level quiet points, not the manifest windows, so it can differ from the staged figure by 0.05-0.08 where the takes differ in lead and tail silence. Per line, mp3Diagnostics records the admissible-pair count, the chosen cuts and the spread.",
+  "dryTakeCrossCheck": "mp3Governing and mp3FullClip are a DRY-TAKE CROSS-CHECK on the shipped line mp3. It tracks the source wav, not the staged mix, so it is not a second measurement of the staged audio and the two are never averaged. The staged 1080 audible-span ratio alone governs acceptance. Per line, headroomToCeiling is 2.00 minus the higher of the staged and dry-take readings, and nearCeiling is true when that higher reading is 1.92 or above (within 0.08 of the ceiling)."
+ },
+ "frameCheck": {
+  "expectedFrames": 9414,
+  "timelineSec": 313.819,
+  "timelineSecLabel": "rendered timeline length, not the measured 1080 stream duration",
+  "fps": 30,
+  "renditions": {
+   "1080.mp4": 9414,
+   "720.mp4": 9414,
+   "480.mp4": 9414
+  },
+  "pass": true
+ },
+ "measuredStreams": {
+  "1080.mp4": {
+   "frames": 9414,
+   "videoSec": 313.8,
+   "audioSec": 313.793991,
+   "bytes": 32715262
+  },
+  "720.mp4": {
+   "frames": 9414,
+   "videoSec": 313.8,
+   "audioSec": 313.819002,
+   "bytes": 20043172
+  },
+  "480.mp4": {
+   "frames": 9414,
+   "videoSec": 313.8,
+   "audioSec": 313.819002,
+   "bytes": 13128984
+  }
+ },
+ "audio": {
+  "gainAppliedDb": -1.1,
+  "gainMethod": "ebur128 integrated on mix44.pcm, gain = round(-17.3 - integrated, 2), applied once on PCM, no second pass; refused if the computed gain leaves +-6 dB",
+  "mixIntegratedBeforeGainLufs": -16.2,
+  "mixTruePeakBeforeGainDbtp": -0.5,
+  "targetLufs": -17.3,
+  "targetLufsNote": "the gain is computed so the mix integrates to -17.3 LUFS before delivery normalisation; the delivered renditions then measure about -17.35 to -17.45, inside the -17.2 delivery target with true peak at or below -0.2 dBTP",
+  "renditions": {
+   "1080.mp4": {
+    "lufs": -17.38,
+    "truePeakDbtp": -1.56,
+    "lra": 6.3,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "720.mp4": {
+    "lufs": -17.39,
+    "truePeakDbtp": -1.54,
+    "lra": 6.3,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "480.mp4": {
+    "lufs": -17.39,
+    "truePeakDbtp": -1.44,
+    "lra": 6.3,
+    "fullScaleSamples": 0,
+    "pass": true
+   }
+  },
+  "truePeakGate": "every rendition at or below -0.2 dBTP"
+ },
+ "renditions": {
+  "1080.mp4": {
+   "joinedSha256": "cedc26353c3a3c71ffb61329476d698abf4e83638988e161c67a27cddb0fb3d3",
+   "joinedBytes": 32715262,
+   "parts": [
+    "1080.mp4.part01",
+    "1080.mp4.part02"
+   ],
+   "partBytes": [
+    24000000,
+    8715262
+   ]
+  },
+  "720.mp4": {
+   "joinedSha256": "03a55167c01266f7ceed96993c47e4abcdc257dc4ad63b4e62855fe69423272e",
+   "joinedBytes": 20043172,
+   "parts": [
+    "720.mp4.part01"
+   ],
+   "partBytes": [
+    20043172
+   ]
+  },
+  "480.mp4": {
+   "joinedSha256": "1dfe80c35baddd3acff823cb076afc2378d0e3da81f1c7741dd2509667b74754",
+   "joinedBytes": 13128984,
+   "parts": [
+    "480.mp4.part01"
+   ],
+   "partBytes": [
+    13128984
+   ]
+  }
+ }
+}
