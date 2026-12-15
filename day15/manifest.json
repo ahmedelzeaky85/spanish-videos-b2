@@ -1,0 +1,627 @@
+{
+ "level": "b2",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "slowRatioMethod": "ONE METHOD: audible span at 5% of peak, measured on the source wav takes here and on the staged 1080 in the report block. slowRatioGate and slowRatio are the SOURCE WAV governing figure; the staged governing and staged full-clip figures are measured after render from the take windows below and are quoted in the block. Definitions: span ratio measured on the wav takes, each clip peak-normalised to 0.9, trimmed to the first and last sample above 0.01 keeping 10 ms before and 50 ms after, span between the first and last sample above 5% of that clip peak. slowRatioGateDb is the same span at a -40 dBFS floor. slowRatioFullTake (whole-file slow over whole-file normal, edge pauses included) is REPORTING ONLY and is not a gate. slowRatioGateDb is the same span at a -40 dBFS floor and is a DIAGNOSTIC ONLY: it is never the number quoted in a report block. The gate is the staged governing figure, never the mp3 file durations, which carry every take for the line and encoder padding at both edges.",
+ "slowRatioNote": "logged, not used to pass or fail a day by itself; the pre-render duration gate refuses a day whose slow take is below 1.15 or above 2.00 times its normal take",
+ "timeline": {
+  "video_sec": 306.833333,
+  "audio_sec": 306.828005,
+  "intro_end_sec": 14.49,
+  "first_outro_sound_sec": 293.281,
+  "timelineAudioSec": 306.835,
+  "note": "video_sec and audio_sec are the measured 1080 streams; timelineAudioSec is the rendered timeline length"
+ },
+ "encode": {
+  "sliceFrames": 1100,
+  "sliceNote": "each rendition is encoded in 1100-frame slices and concatenated with -c copy, because a longer slice outruns a single run on this one-CPU box",
+  "x264": {
+   "720.mp4": "preset medium, crf 21, scale 720:1280, aac 96k",
+   "480.mp4": "preset medium, crf 23, scale 480:854, aac 80k"
+  },
+  "audioSource": "out/mix44.pcm remuxed into each rendition (never the 1080 master audio)",
+  "audioBitratesShipped": {
+   "1080.mp4": 133473,
+   "720.mp4": 99075,
+   "480.mp4": 82400
+  },
+  "audioBitrateNote": "nominal audio bitrates: 1080 128k, 720 96k, 480 80k"
+ },
+ "takeGate": {
+  "gate": "slowRatioGate",
+  "gateRule": "audible-span ratio, slow take over normal take: each clip peak-normalised to 0.9, trimmed to the first and last sample above 0.01 (10 ms lead-in, 50 ms tail kept), span measured between the first and last sample above 5% of that clip peak",
+  "band": "1.15-2.00, no allowance",
+  "governsOn": "staged media (the rendered 1080), same 5%-of-peak window rule, take windows below",
+  "linesOverBand": [],
+  "gateRange": [
+   1.36,
+   1.92
+  ],
+  "secondary": "slowRatioFullTake (whole-file slow over whole-file normal) and slowRatioGateDb (-40 dBFS window) are recorded per line but are not the gate",
+  "gateRangeMeaning": "verified staged audible-span range (staged 1080 at manifest take offsets), not the source-wav range",
+  "sourceWavRange": [
+   1.414,
+   1.966
+  ],
+  "stagedRangeFullClip": [
+   1.355,
+   1.9
+  ]
+ },
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "es-b2-day15-s01",
+   "es": "Dado que el presupuesto se ha reducido este año, tendremos que aplazar dos proyectos y explicarlo al equipo.",
+   "ar": "بما أن الميزانية خُفّضت هذا العام، سنؤجّل مشروعين ونشرح الأمر للفريق.",
+   "bytes": 208941,
+   "start_sec": 15.44,
+   "speech_end_sec": 37.158,
+   "cue_start_sec": 15.44,
+   "cue_end_sec": 41.458,
+   "line_audio_start_sec": 15.44,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.407,
+   "slowRatioGate": 1.414,
+   "slowRatioGateDb": 1.411,
+   "take1_start_sec": 15.44,
+   "take1_end_sec": 21.546,
+   "take2_start_sec": 22.046,
+   "take2_end_sec": 30.633,
+   "take3_start_sec": 31.133,
+   "take3_end_sec": 37.158,
+   "slow_ratio": 1.414,
+   "slow_ratio_db": 1.411,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.407,
+   "stagedFullClip": 1.406,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.416,
+   "mp3FullClip": 1.421,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "chosenCutsSec": [
+     6.0,
+     15.13
+    ],
+    "windowRatios": [
+     0.981,
+     0.991,
+     0.983
+    ],
+    "spread": 0.01,
+    "quietRuns": 58
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck"
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "es-b2-day15-s02",
+   "es": "Debido a la huelga de transportes, mucha gente llegó tarde y la reunión empezó casi una hora después.",
+   "ar": "بسبب إضراب النقل، وصل كثيرون متأخرين وبدأ الاجتماع بعد قرابة ساعة.",
+   "bytes": 219501,
+   "start_sec": 41.608,
+   "speech_end_sec": 64.645,
+   "cue_start_sec": 41.608,
+   "cue_end_sec": 68.945,
+   "line_audio_start_sec": 41.608,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.524,
+   "slowRatioGate": 1.594,
+   "slowRatioGateDb": 1.529,
+   "take1_start_sec": 41.608,
+   "take1_end_sec": 48.046,
+   "take2_start_sec": 48.546,
+   "take2_end_sec": 58.359,
+   "take3_start_sec": 58.859,
+   "take3_end_sec": 64.645,
+   "slow_ratio": 1.594,
+   "slow_ratio_db": 1.529,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.541,
+   "stagedFullClip": 1.524,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.595,
+   "mp3FullClip": 1.593,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "chosenCutsSec": [
+     6.38,
+     16.7
+    ],
+    "windowRatios": [
+     0.951,
+     0.994,
+     0.987
+    ],
+    "spread": 0.043,
+    "quietRuns": 46
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck"
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "es-b2-day15-s03",
+   "es": "Puesto que nadie se opuso en la reunión, dimos el proyecto por aprobado y pasamos a la fase siguiente.",
+   "ar": "بما أن أحدًا لم يعترض في الاجتماع، اعتبرنا المشروع مقررًا وانتقلنا إلى المرحلة التالية.",
+   "bytes": 207981,
+   "start_sec": 69.095,
+   "speech_end_sec": 90.703,
+   "cue_start_sec": 69.095,
+   "cue_end_sec": 95.003,
+   "line_audio_start_sec": 69.095,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.878,
+   "slowRatioGate": 1.852,
+   "slowRatioGateDb": 1.888,
+   "take1_start_sec": 69.095,
+   "take1_end_sec": 74.385,
+   "take2_start_sec": 74.885,
+   "take2_end_sec": 84.822,
+   "take3_start_sec": 85.322,
+   "take3_end_sec": 90.703,
+   "slow_ratio": 1.852,
+   "slow_ratio_db": 1.888,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.838,
+   "stagedFullClip": 1.878,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.852,
+   "mp3FullClip": 1.853,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "chosenCutsSec": [
+     5.19,
+     15.67
+    ],
+    "windowRatios": [
+     0.979,
+     0.966,
+     0.938
+    ],
+    "spread": 0.0407,
+    "quietRuns": 46
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck"
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "es-b2-day15-s04",
+   "es": "El precio del alquiler ha subido tanto este año que muchas familias han tenido que mudarse a las afueras.",
+   "ar": "ارتفع سعر الإيجار هذا العام إلى حد أن كثيرًا من الأسر اضطرت إلى الانتقال إلى الضواحي.",
+   "bytes": 220461,
+   "start_sec": 95.153,
+   "speech_end_sec": 118.31,
+   "cue_start_sec": 95.153,
+   "cue_end_sec": 122.61,
+   "line_audio_start_sec": 95.153,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.651,
+   "slowRatioGate": 1.697,
+   "slowRatioGateDb": 1.658,
+   "take1_start_sec": 95.153,
+   "take1_end_sec": 101.314,
+   "take2_start_sec": 101.814,
+   "take2_end_sec": 111.987,
+   "take3_start_sec": 112.487,
+   "take3_end_sec": 118.31,
+   "slow_ratio": 1.697,
+   "slow_ratio_db": 1.658,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.747,
+   "stagedFullClip": 1.651,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.697,
+   "mp3FullClip": 1.661,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "chosenCutsSec": [
+     6.09,
+     16.77
+    ],
+    "windowRatios": [
+     0.987,
+     0.993,
+     0.943
+    ],
+    "spread": 0.05,
+    "quietRuns": 47
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck"
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "es-b2-day15-s05",
+   "es": "A causa de la sequía, se han perdido muchas cosechas y, por lo tanto, los precios subirán en otoño.",
+   "ar": "بسبب الجفاف، فُقدت محاصيل كثيرة، ولذلك سترتفع الأسعار في الخريف.",
+   "bytes": 228141,
+   "start_sec": 122.76,
+   "speech_end_sec": 146.883,
+   "cue_start_sec": 122.76,
+   "cue_end_sec": 151.183,
+   "line_audio_start_sec": 122.76,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.707,
+   "slowRatioGate": 1.728,
+   "slowRatioGateDb": 1.714,
+   "take1_start_sec": 122.76,
+   "take1_end_sec": 129.147,
+   "take2_start_sec": 129.647,
+   "take2_end_sec": 140.551,
+   "take3_start_sec": 141.051,
+   "take3_end_sec": 146.883,
+   "slow_ratio": 1.728,
+   "slow_ratio_db": 1.714,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.718,
+   "stagedFullClip": 1.707,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.728,
+   "mp3FullClip": 1.725,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "chosenCutsSec": [
+     6.32,
+     17.73
+    ],
+    "windowRatios": [
+     0.983,
+     0.993,
+     0.986
+    ],
+    "spread": 0.01,
+    "quietRuns": 54
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck"
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "es-b2-day15-s06",
+   "es": "De ahí que hayamos decidido cambiar de proveedor, aunque el anterior nos haya atendido bien durante tantos años.",
+   "ar": "من هنا جاء قرارنا بتغيير المورّد، وإن كان السابق قد خدمنا جيدًا لسنوات طويلة.",
+   "bytes": 233325,
+   "start_sec": 151.333,
+   "speech_end_sec": 176.113,
+   "cue_start_sec": 151.333,
+   "cue_end_sec": 180.413,
+   "line_audio_start_sec": 151.333,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.804,
+   "slowRatioGate": 1.884,
+   "slowRatioGateDb": 1.812,
+   "take1_start_sec": 151.333,
+   "take1_end_sec": 157.635,
+   "take2_start_sec": 158.135,
+   "take2_end_sec": 169.507,
+   "take3_start_sec": 170.007,
+   "take3_end_sec": 176.113,
+   "slow_ratio": 1.884,
+   "slow_ratio_db": 1.812,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.786,
+   "stagedFullClip": 1.805,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.884,
+   "mp3FullClip": 1.78,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "chosenCutsSec": [
+     6.25,
+     18.11
+    ],
+    "windowRatios": [
+     0.99,
+     0.977,
+     0.989
+    ],
+    "spread": 0.0132,
+    "quietRuns": 45
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck"
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "es-b2-day15-s07",
+   "es": "Como el tren llegaba con dos horas de retraso, perdimos la conexión y tuvimos que dormir en la estación.",
+   "ar": "لأن القطار كان متأخرًا ساعتين، فوّتنا الرحلة التالية واضطررنا إلى النوم في المحطة.",
+   "bytes": 205869,
+   "start_sec": 180.563,
+   "speech_end_sec": 201.9,
+   "cue_start_sec": 180.563,
+   "cue_end_sec": 206.2,
+   "line_audio_start_sec": 180.563,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.637,
+   "slowRatioGate": 1.596,
+   "slowRatioGateDb": 1.644,
+   "take1_start_sec": 180.563,
+   "take1_end_sec": 186.245,
+   "take2_start_sec": 186.745,
+   "take2_end_sec": 196.047,
+   "take3_start_sec": 196.547,
+   "take3_end_sec": 201.9,
+   "slow_ratio": 1.596,
+   "slow_ratio_db": 1.644,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.594,
+   "stagedFullClip": 1.637,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.596,
+   "mp3FullClip": 1.593,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "chosenCutsSec": [
+     5.61,
+     15.39
+    ],
+    "windowRatios": [
+     0.986,
+     0.959,
+     0.988
+    ],
+    "spread": 0.0293,
+    "quietRuns": 38
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck"
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "es-b2-day15-s08",
+   "es": "Así que, si nadie dice lo contrario, cerramos el plazo el viernes y publicamos la lista el lunes.",
+   "ar": "لذا، إن لم يعترض أحد، سنغلق باب التقديم يوم الجمعة وننشر القائمة يوم الاثنين.",
+   "bytes": 213549,
+   "start_sec": 206.35,
+   "speech_end_sec": 228.645,
+   "cue_start_sec": 206.35,
+   "cue_end_sec": 232.945,
+   "line_audio_start_sec": 206.35,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.588,
+   "slowRatioGate": 1.655,
+   "slowRatioGateDb": 1.593,
+   "take1_start_sec": 206.35,
+   "take1_end_sec": 212.346,
+   "take2_start_sec": 212.846,
+   "take2_end_sec": 222.366,
+   "take3_start_sec": 222.866,
+   "take3_end_sec": 228.645,
+   "slow_ratio": 1.655,
+   "slow_ratio_db": 1.593,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.664,
+   "stagedFullClip": 1.588,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.654,
+   "mp3FullClip": 1.652,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "chosenCutsSec": [
+     5.93,
+     15.95
+    ],
+    "windowRatios": [
+     0.944,
+     0.982,
+     0.986
+    ],
+    "spread": 0.0424,
+    "quietRuns": 41
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck"
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "es-b2-day15-s09",
+   "es": "Su explicación fue tan confusa que al final nadie sabía qué habíamos decidido ni quién lo había aprobado.",
+   "ar": "كان شرحه مرتبكًا إلى حد أن أحدًا لم يعرف في النهاية ماذا قررنا ولا من أقره.",
+   "bytes": 241581,
+   "start_sec": 233.095,
+   "speech_end_sec": 258.915,
+   "cue_start_sec": 233.095,
+   "cue_end_sec": 263.215,
+   "line_audio_start_sec": 233.095,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.9,
+   "slowRatioGate": 1.966,
+   "slowRatioGateDb": 1.909,
+   "take1_start_sec": 233.095,
+   "take1_end_sec": 239.507,
+   "take2_start_sec": 240.007,
+   "take2_end_sec": 252.192,
+   "take3_start_sec": 252.692,
+   "take3_end_sec": 258.915,
+   "slow_ratio": 1.966,
+   "slow_ratio_db": 1.909,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.92,
+   "stagedFullClip": 1.9,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.966,
+   "mp3FullClip": 1.877,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "chosenCutsSec": [
+     6.35,
+     19.04
+    ],
+    "windowRatios": [
+     0.989,
+     0.977,
+     0.942
+    ],
+    "spread": 0.0471,
+    "quietRuns": 55
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck"
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "es-b2-day15-s10",
+   "es": "Por consiguiente, y dado que el plazo acaba mañana, necesitamos tu firma hoy mismo para no perder la plaza.",
+   "ar": "وعليه، وبما أن الموعد ينتهي غدًا، نحتاج توقيعك اليوم نفسه حتى لا نفقد المكان.",
+   "bytes": 200877,
+   "start_sec": 263.365,
+   "speech_end_sec": 288.231,
+   "cue_start_sec": 263.365,
+   "cue_end_sec": 288.381,
+   "line_audio_start_sec": 263.365,
+   "tail_after_sec": 0.0,
+   "slowRatioFullTake": 1.355,
+   "slowRatioGate": 1.421,
+   "slowRatioGateDb": 1.358,
+   "take1_start_sec": 263.365,
+   "take1_end_sec": 270.624,
+   "take2_start_sec": 271.124,
+   "take2_end_sec": 280.961,
+   "take3_start_sec": 281.461,
+   "take3_end_sec": 288.231,
+   "slow_ratio": 1.421,
+   "slow_ratio_db": 1.358,
+   "slow_ratio_gated": true,
+   "stagedGoverning": 1.36,
+   "stagedFullClip": 1.355,
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.42,
+   "mp3FullClip": 1.423,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "chosenCutsSec": [
+     7.2,
+     17.53
+    ],
+    "windowRatios": [
+     0.945,
+     0.992,
+     0.988
+    ],
+    "spread": 0.0471,
+    "quietRuns": 44
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck"
+  }
+ ],
+ "methods": {
+  "stagedGoverning": "decode the staged 1080 audio to mono 44.1 kHz; slice the normal take from take1_start_sec to take1_end_sec and the slow take from take2_start_sec to take2_end_sec; for each slice peak-normalise to 0.9, trim to the first and last sample above 0.01 keeping 10 ms before and 50 ms after, then take the span between the first and last sample above 5% of that slice peak; stagedGoverning is slow span over normal span. stagedFullClip is the same two windows by duration, (take2_end_sec - take2_start_sec) / (take1_end_sec - take1_start_sec), with no trimming and no normalisation. This is the governing gate, band 1.15-2.00 inclusive.",
+  "mp3CrossCheck": "decode the shipped line mp3 to mono 44.1 kHz, RMS in 10 ms frames, audible extent from the first to the last frame above -40 dBFS, candidate cuts at every ordered pair of sub--40 dBFS runs inside it, keep pairs leaving three blocks of at least 0.5 s whose duration over its manifest take window is 0.85-1.02, take the smallest spread; governing is the 5%-of-peak span ratio on the chosen blocks, full clip their duration ratio. Evidence that the three expected takes are present, not a gate: its block edges are the frame-level quiet points, not the manifest windows, so it can differ from the staged figure by 0.05-0.08 where the takes differ in lead and tail silence. Per line, mp3Diagnostics records the admissible-pair count, the chosen cuts and the spread.",
+  "dryTakeCrossCheck": "for any line whose staged governing figure is within 0.08 of 2.00, the mp3 cross-check figure is reported beside it, with its input labelled, and neither figure is averaged and the staged 1080 figure remains the gate."
+ },
+ "frameCheck": {
+  "expectedFrames": 9205,
+  "timelineSec": 306.835,
+  "timelineSecLabel": "rendered timeline length, not the measured 1080 stream duration",
+  "fps": 30,
+  "renditions": {
+   "1080.mp4": 9205,
+   "720.mp4": 9205,
+   "480.mp4": 9205
+  },
+  "pass": true
+ },
+ "measuredStreams": {
+  "1080.mp4": {
+   "frames": 9205,
+   "videoSec": 306.833333,
+   "audioSec": 306.828005,
+   "bytes": 31434631
+  },
+  "720.mp4": {
+   "frames": 9205,
+   "videoSec": 306.833333,
+   "audioSec": 306.835011,
+   "bytes": 19372064
+  },
+  "480.mp4": {
+   "frames": 9205,
+   "videoSec": 306.833333,
+   "audioSec": 306.835011,
+   "bytes": 12702000
+  }
+ },
+ "audio": {
+  "gainAppliedDb": -1.0,
+  "gainMethod": "ebur128 integrated on mix44.pcm, gain = round(-17.3 - integrated, 2), applied once on PCM, no second pass; refused if the computed gain leaves +-6 dB",
+  "mixIntegratedBeforeGainLufs": -16.3,
+  "mixTruePeakBeforeGainDbtp": -0.6,
+  "targetLufs": -17.3,
+  "targetLufsNote": "the gain is computed so the mix integrates to -17.3 LUFS before delivery normalisation; the delivered renditions then measure about -17.35 to -17.45, inside the -17.2 delivery target with true peak at or below -0.2 dBTP",
+  "renditions": {
+   "1080.mp4": {
+    "lufs": -17.39,
+    "truePeakDbtp": -1.58,
+    "lra": 6.7,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "720.mp4": {
+    "lufs": -17.41,
+    "truePeakDbtp": -1.42,
+    "lra": 6.7,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "480.mp4": {
+    "lufs": -17.4,
+    "truePeakDbtp": -1.42,
+    "lra": 6.7,
+    "fullScaleSamples": 0,
+    "pass": true
+   }
+  },
+  "truePeakGate": "every rendition at or below -0.2 dBTP"
+ },
+ "renditions": {
+  "1080.mp4": {
+   "joinedSha256": "bf61ad497b79e58f07e1d8a20a2329cc812081c33bec796013c878f5815b0d27",
+   "joinedBytes": 31434631,
+   "parts": [
+    "1080.mp4.part01",
+    "1080.mp4.part02"
+   ],
+   "partBytes": [
+    24000000,
+    7434631
+   ]
+  },
+  "720.mp4": {
+   "joinedSha256": "3dddf1a085848dead9fa2c33af32625884d8e9f3b2b021ac1b65c449f11b4be3",
+   "joinedBytes": 19372064,
+   "parts": [
+    "720.mp4.part01"
+   ],
+   "partBytes": [
+    19372064
+   ]
+  },
+  "480.mp4": {
+   "joinedSha256": "898c93998929db0fa9c5ff80c42fa2475e291d51e2ee8a5e4157d924dd6d7ecc",
+   "joinedBytes": 12702000,
+   "parts": [
+    "480.mp4.part01"
+   ],
+   "partBytes": [
+    12702000
+   ]
+  }
+ }
+}
