@@ -1,0 +1,945 @@
+{
+ "level": "b2",
+ "day": 20,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "slowRatioMethod": "ONE METHOD: audible span at 5% of peak, measured on the source wav takes here and on the staged 1080 in the report block. slowRatioGate and slowRatio are the SOURCE WAV governing figure; the staged governing and staged full-clip figures are measured after render from the take windows below and are quoted in the block. Definitions: span ratio measured on the wav takes, each clip peak-normalised to 0.9, trimmed to the first and last sample above 0.01 keeping 10 ms before and 50 ms after, span between the first and last sample above 5% of that clip peak. slowRatioGateDb is the same span at a -40 dBFS floor. slowRatioFullTake (whole-file slow over whole-file normal, edge pauses included) is REPORTING ONLY and is not a gate. slowRatioGateDb is the same span at a -40 dBFS floor and is a DIAGNOSTIC ONLY: it is never the number quoted in a report block. The gate is the staged governing figure, never the mp3 file durations, which carry every take for the line and encoder padding at both edges.",
+ "slowRatioNote": "logged, not used to pass or fail a day by itself; the pre-render duration gate refuses a day whose slow take is below 1.15 or above 2.00 times its normal take",
+ "timeline": {
+  "video_sec": 320.966667,
+  "audio_sec": 320.936009,
+  "intro_end_sec": 13.866,
+  "first_outro_sound_sec": 302.859,
+  "timelineAudioSec": 320.974,
+  "note": "video_sec and audio_sec are the measured 1080 streams; timelineAudioSec is the rendered timeline length"
+ },
+ "encode": {
+  "videoSlicing": {
+   "1080.mp4": {
+    "chunkFrames": 900,
+    "chunkCount": 11,
+    "frameCounts": [
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     900,
+     629
+    ],
+    "totalFrames": 9629,
+    "basis": "render chunks out/part_*.mp4 concatenated with -c copy"
+   },
+   "720.mp4": {
+    "chunkFrames": 1400,
+    "chunkCount": 7,
+    "frameCounts": [
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1229
+    ],
+    "totalFrames": 9629,
+    "basis": "encode slices out/seg/720_s*.mp4 concatenated with -c copy"
+   },
+   "480.mp4": {
+    "chunkFrames": 1400,
+    "chunkCount": 7,
+    "frameCounts": [
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1400,
+     1229
+    ],
+    "totalFrames": 9629,
+    "basis": "encode slices out/seg/480_s*.mp4 concatenated with -c copy"
+   }
+  },
+  "videoSlicingNote": "measured per rendition from the files the encoder produced, not from a constant: the 1080 is the render chunks concatenated with -c copy, and the 720 and 480 are the encode slices concatenated with -c copy",
+  "x264": {
+   "720.mp4": "preset medium, crf 21, scale 720:1280, aac 96k",
+   "480.mp4": "preset medium, crf 23, scale 480:854, aac 80k"
+  },
+  "audioSource": "out/mix44.pcm remuxed into each rendition (never the 1080 master audio)",
+  "audioBitratesShipped": {
+   "1080.mp4": 132242,
+   "720.mp4": 98874,
+   "480.mp4": 82347
+  },
+  "audioBitrateSettings": {
+   "1080.mp4": "128k",
+   "720.mp4": "96k",
+   "480.mp4": "80k"
+  },
+  "audioBitrateSettingsNote": "the AAC encoder setting used for each rendition; the measured stream rate above is the average ffprobe reports for the shipped file and is not the setting",
+  "audioBitrateNote": "default audio bitrates: 1080 128k, 720 96k, 480 80k; the encoder settings actually used are in audioBitrateSettings and the measured average stream rates are in audioBitratesShipped, which is not the setting"
+ },
+ "takeGate": {
+  "gate": "slowRatioGate",
+  "gateRule": "audible-span ratio, slow take over normal take: each clip peak-normalised to 0.9, trimmed to the first and last sample above 0.01 (10 ms lead-in, 50 ms tail kept), span measured between the first and last sample above 5% of that clip peak",
+  "band": "1.15-2.00, no allowance",
+  "governsOn": "staged media (the rendered 1080), same 5%-of-peak window rule, take windows below",
+  "linesOverBand": [],
+  "gateRange": [
+   1.487,
+   1.881
+  ],
+  "cpsScreen": {
+   "rule": "characters per second beside the ratio, because a ratio cannot see two takes that are both wrong: normal 6-24 cps, slow at or below 13 cps",
+   "normalRange": [
+    6.0,
+    24.0
+   ],
+   "slowMax": 13.0,
+   "normal": [
+    15.12,
+    16.94,
+    17.39,
+    16.75,
+    16.24,
+    15.15,
+    15.89,
+    16.57,
+    17.34,
+    16.3
+   ],
+   "slow": [
+    9.17,
+    9.06,
+    11.76,
+    10.34,
+    9.64,
+    9.83,
+    10.22,
+    9.3,
+    9.73,
+    10.35
+   ],
+   "linesOutside": []
+  },
+  "secondary": "slowRatioFullTake (whole-file slow over whole-file normal) and slowRatioGateDb (-40 dBFS window) are recorded per line but are not the gate",
+  "gateRangeMeaning": "verified staged audible-span range (staged 1080 at manifest take offsets), not the source-wav range",
+  "sourceWavRange": [
+   1.486,
+   1.923
+  ],
+  "stagedRangeFullClip": [
+   1.479,
+   1.869
+  ]
+ },
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "es-b2-day20-s01",
+   "es": "El titular dice «suben los precios», sin sujeto y sin cifras, y así parece que nadie tiene la culpa.",
+   "ar": "يقول العنوان «ترتفع الأسعار»، بلا فاعل وبلا أرقام، فيبدو الأمر وكأن لا أحد مسؤول.",
+   "bytes": 235437,
+   "start_sec": 14.816,
+   "speech_end_sec": 39.847,
+   "cue_start_sec": 14.816,
+   "cue_end_sec": 44.147,
+   "line_audio_start_sec": 14.816,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.65,
+   "slowRatioGate": 1.666,
+   "slowRatioGateDb": 1.656,
+   "take1_start_sec": 14.816,
+   "take1_end_sec": 21.428,
+   "take2_start_sec": 21.928,
+   "take2_end_sec": 32.835,
+   "take3_start_sec": 33.335,
+   "take3_end_sec": 39.847,
+   "slow_ratio": 1.666,
+   "slow_ratio_db": 1.656,
+   "slow_ratio_gated": true,
+   "chars": 100,
+   "cpsNormal": 15.12,
+   "cpsSlow": 9.17,
+   "stagedGoverning": 1.723,
+   "stagedFullClip": 1.65,
+   "sourceToStagedDelta": 0.057,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 6.1889,
+    "speechBody20pctSlow": 10.4503,
+    "speechBodyRatio20pct": 1.6886,
+    "sustainedOnset5pctNormal": 6.33,
+    "sustainedOnset5pctSlow": 10.83,
+    "sustainedOnset5pctRatio": 1.7109
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.665,
+   "mp3FullClip": 1.609,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.55,
+     17.92
+    ],
+    "windowRatios": [
+     0.991,
+     0.966,
+     0.989
+    ],
+    "spread": 0.0243,
+    "quietRuns": 45
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.723,
+   "headroomToCeiling": 0.277,
+   "nearCeiling": false
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "es-b2-day20-s02",
+   "es": "La noticia está escrita en pasiva para no nombrar a quien tomó la decisión, y eso ya dice algo.",
+   "ar": "الخبر مكتوب بصيغة المبني للمجهول حتى لا يُذكر من اتخذ القرار، وهذا في نفسه يقول شيئًا.",
+   "bytes": 216045,
+   "start_sec": 44.297,
+   "speech_end_sec": 66.904,
+   "cue_start_sec": 44.297,
+   "cue_end_sec": 71.204,
+   "line_audio_start_sec": 44.297,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.869,
+   "slowRatioGate": 1.923,
+   "slowRatioGateDb": 1.878,
+   "take1_start_sec": 44.297,
+   "take1_end_sec": 49.904,
+   "take2_start_sec": 50.404,
+   "take2_end_sec": 60.885,
+   "take3_start_sec": 61.385,
+   "take3_end_sec": 66.904,
+   "slow_ratio": 1.923,
+   "slow_ratio_db": 1.878,
+   "slow_ratio_gated": true,
+   "chars": 95,
+   "cpsNormal": 16.94,
+   "cpsSlow": 9.06,
+   "stagedGoverning": 1.881,
+   "stagedFullClip": 1.869,
+   "sourceToStagedDelta": -0.042,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.0263,
+    "speechBody20pctSlow": 9.8757,
+    "speechBodyRatio20pct": 1.9648,
+    "sustainedOnset5pctNormal": 5.53,
+    "sustainedOnset5pctSlow": 10.19,
+    "sustainedOnset5pctRatio": 1.8427
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.923,
+   "mp3FullClip": 1.884,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.52,
+     16.51
+    ],
+    "windowRatios": [
+     0.984,
+     0.992,
+     0.977
+    ],
+    "spread": 0.0156,
+    "quietRuns": 42
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.923,
+   "headroomToCeiling": 0.077,
+   "nearCeiling": true
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "es-b2-day20-s03",
+   "es": "Cuando leemos «fuentes cercanas al gobierno», conviene preguntarse quién habla y por qué no da su nombre completo.",
+   "ar": "حين نقرأ «مصادر مقربة من الحكومة»، يجدر بنا أن نسأل من يتحدث ولماذا لا يذكر اسمه كاملًا.",
+   "bytes": 228141,
+   "start_sec": 71.354,
+   "speech_end_sec": 95.49,
+   "cue_start_sec": 71.354,
+   "cue_end_sec": 99.79,
+   "line_audio_start_sec": 71.354,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.479,
+   "slowRatioGate": 1.486,
+   "slowRatioGateDb": 1.483,
+   "take1_start_sec": 71.354,
+   "take1_end_sec": 77.908,
+   "take2_start_sec": 78.408,
+   "take2_end_sec": 88.1,
+   "take3_start_sec": 88.6,
+   "take3_end_sec": 95.49,
+   "slow_ratio": 1.486,
+   "slow_ratio_db": 1.483,
+   "slow_ratio_gated": true,
+   "chars": 114,
+   "cpsNormal": 17.39,
+   "cpsSlow": 11.76,
+   "stagedGoverning": 1.487,
+   "stagedFullClip": 1.479,
+   "sourceToStagedDelta": 0.001,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 6.1189,
+    "speechBody20pctSlow": 9.2347,
+    "speechBodyRatio20pct": 1.5092,
+    "sustainedOnset5pctNormal": 6.21,
+    "sustainedOnset5pctSlow": 9.28,
+    "sustainedOnset5pctRatio": 1.4944
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.491,
+   "mp3FullClip": 1.534,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.24,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.25,
+     16.41
+    ],
+    "windowRatios": [
+     0.954,
+     0.989,
+     0.942
+    ],
+    "spread": 0.0475,
+    "quietRuns": 50
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.491,
+   "headroomToCeiling": 0.509,
+   "nearCeiling": false
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "es-b2-day20-s04",
+   "es": "Este periódico titula con adjetivos y aquel con números, y los dos dicen que solo informan de lo que pasa.",
+   "ar": "هذه الصحيفة تعنون بالصفات وتلك بالأرقام، وكلتاهما تقول إنها تنقل ما يحدث فقط.",
+   "bytes": 226413,
+   "start_sec": 99.94,
+   "speech_end_sec": 123.846,
+   "cue_start_sec": 99.94,
+   "cue_end_sec": 128.146,
+   "line_audio_start_sec": 99.94,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.621,
+   "slowRatioGate": 1.651,
+   "slowRatioGateDb": 1.627,
+   "take1_start_sec": 99.94,
+   "take1_end_sec": 106.268,
+   "take2_start_sec": 106.768,
+   "take2_end_sec": 117.022,
+   "take3_start_sec": 117.522,
+   "take3_end_sec": 123.846,
+   "slow_ratio": 1.651,
+   "slow_ratio_db": 1.627,
+   "slow_ratio_gated": true,
+   "chars": 106,
+   "cpsNormal": 16.75,
+   "cpsSlow": 10.34,
+   "stagedGoverning": 1.646,
+   "stagedFullClip": 1.62,
+   "sourceToStagedDelta": -0.005,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.9381,
+    "speechBody20pctSlow": 9.8021,
+    "speechBodyRatio20pct": 1.6507,
+    "sustainedOnset5pctNormal": 6.05,
+    "sustainedOnset5pctSlow": 9.92,
+    "sustainedOnset5pctRatio": 1.6397
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.651,
+   "mp3FullClip": 1.643,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.2,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.05,
+     16.82
+    ],
+    "windowRatios": [
+     0.956,
+     0.969,
+     0.988
+    ],
+    "spread": 0.0322,
+    "quietRuns": 60
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.651,
+   "headroomToCeiling": 0.349,
+   "nearCeiling": false
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "es-b2-day20-s05",
+   "es": "Una opinión bien escrita puede parecer un hecho, sobre todo cuando va acompañada de una foto muy impactante.",
+   "ar": "رأي مكتوب بجودة قد يبدو حقيقة، خصوصًا حين تصحبه صورة شديدة التأثير.",
+   "bytes": 240813,
+   "start_sec": 128.296,
+   "speech_end_sec": 153.996,
+   "cue_start_sec": 128.296,
+   "cue_end_sec": 158.296,
+   "line_audio_start_sec": 128.296,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.684,
+   "slowRatioGate": 1.641,
+   "slowRatioGateDb": 1.69,
+   "take1_start_sec": 128.296,
+   "take1_end_sec": 134.948,
+   "take2_start_sec": 135.448,
+   "take2_end_sec": 146.652,
+   "take3_start_sec": 147.152,
+   "take3_end_sec": 153.996,
+   "slow_ratio": 1.641,
+   "slow_ratio_db": 1.69,
+   "slow_ratio_gated": true,
+   "chars": 108,
+   "cpsNormal": 16.24,
+   "cpsSlow": 9.64,
+   "stagedGoverning": 1.634,
+   "stagedFullClip": 1.684,
+   "sourceToStagedDelta": -0.007,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 6.3785,
+    "speechBody20pctSlow": 10.6423,
+    "speechBodyRatio20pct": 1.6685,
+    "sustainedOnset5pctNormal": 6.57,
+    "sustainedOnset5pctSlow": 10.73,
+    "sustainedOnset5pctRatio": 1.6332
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.641,
+   "mp3FullClip": 1.637,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.56,
+     18.27
+    ],
+    "windowRatios": [
+     0.986,
+     0.959,
+     0.944
+    ],
+    "spread": 0.0423,
+    "quietRuns": 59
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.641,
+   "headroomToCeiling": 0.359,
+   "nearCeiling": false
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "es-b2-day20-s06",
+   "es": "Fíjate en lo que no se cuenta: si la noticia habla de cifras pero no de personas, algo falta.",
+   "ar": "انظر إلى ما لا يُقال: إن كان الخبر يتحدث بالأرقام لا بالناس، فشيء ما ناقص.",
+   "bytes": 216813,
+   "start_sec": 158.446,
+   "speech_end_sec": 181.151,
+   "cue_start_sec": 158.446,
+   "cue_end_sec": 185.451,
+   "line_audio_start_sec": 158.446,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.541,
+   "slowRatioGate": 1.635,
+   "slowRatioGateDb": 1.547,
+   "take1_start_sec": 158.446,
+   "take1_end_sec": 164.583,
+   "take2_start_sec": 165.083,
+   "take2_end_sec": 174.543,
+   "take3_start_sec": 175.043,
+   "take3_end_sec": 181.151,
+   "slow_ratio": 1.635,
+   "slow_ratio_db": 1.547,
+   "slow_ratio_gated": true,
+   "chars": 93,
+   "cpsNormal": 15.15,
+   "cpsSlow": 9.83,
+   "stagedGoverning": 1.632,
+   "stagedFullClip": 1.541,
+   "sourceToStagedDelta": -0.003,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.5926,
+    "speechBody20pctSlow": 9.1954,
+    "speechBodyRatio20pct": 1.6442,
+    "sustainedOnset5pctNormal": 5.75,
+    "sustainedOnset5pctSlow": 9.38,
+    "sustainedOnset5pctRatio": 1.6313
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.635,
+   "mp3FullClip": 1.631,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.31,
+    "chosenCutsSecRelativeToFirstAudible": [
+     5.75,
+     15.72
+    ],
+    "windowRatios": [
+     0.937,
+     0.992,
+     0.989
+    ],
+    "spread": 0.0546,
+    "quietRuns": 48
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.635,
+   "headroomToCeiling": 0.365,
+   "nearCeiling": false
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "es-b2-day20-s07",
+   "es": "Los titulares nominales ahorran espacio y esconden al que actúa, y por eso se usan tanto en la portada.",
+   "ar": "العناوين الاسمية توفّر المساحة وتخفي من يقوم بالفعل، ولهذا تُستخدم كثيرًا على الغلاف.",
+   "bytes": 234093,
+   "start_sec": 185.601,
+   "speech_end_sec": 210.479,
+   "cue_start_sec": 185.601,
+   "cue_end_sec": 214.779,
+   "line_audio_start_sec": 185.601,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.556,
+   "slowRatioGate": 1.563,
+   "slowRatioGateDb": 1.561,
+   "take1_start_sec": 185.601,
+   "take1_end_sec": 192.082,
+   "take2_start_sec": 192.582,
+   "take2_end_sec": 202.664,
+   "take3_start_sec": 203.164,
+   "take3_end_sec": 210.479,
+   "slow_ratio": 1.563,
+   "slow_ratio_db": 1.561,
+   "slow_ratio_gated": true,
+   "chars": 103,
+   "cpsNormal": 15.89,
+   "cpsSlow": 10.22,
+   "stagedGoverning": 1.558,
+   "stagedFullClip": 1.556,
+   "sourceToStagedDelta": -0.005,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 6.2536,
+    "speechBody20pctSlow": 9.7615,
+    "speechBodyRatio20pct": 1.561,
+    "sustainedOnset5pctNormal": 6.47,
+    "sustainedOnset5pctSlow": 10.08,
+    "sustainedOnset5pctRatio": 1.558
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.563,
+   "mp3FullClip": 1.56,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.41,
+     16.98
+    ],
+    "windowRatios": [
+     0.989,
+     0.992,
+     0.99
+    ],
+    "spread": 0.0028,
+    "quietRuns": 70
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.563,
+   "headroomToCeiling": 0.437,
+   "nearCeiling": false
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "es-b2-day20-s08",
+   "es": "Antes de compartir una noticia, comprueba quién la firma, cuándo se publicó y qué fuente cita el texto.",
+   "ar": "قبل أن تشارك خبرًا، تحقق من الذي وقّعه، ومن تاريخ نشره، ومن المصدر الذي يستشهد به النص.",
+   "bytes": 230445,
+   "start_sec": 214.929,
+   "speech_end_sec": 239.345,
+   "cue_start_sec": 214.929,
+   "cue_end_sec": 243.645,
+   "line_audio_start_sec": 214.929,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.782,
+   "slowRatioGate": 1.816,
+   "slowRatioGateDb": 1.79,
+   "take1_start_sec": 214.929,
+   "take1_end_sec": 221.145,
+   "take2_start_sec": 221.645,
+   "take2_end_sec": 232.722,
+   "take3_start_sec": 233.222,
+   "take3_end_sec": 239.345,
+   "slow_ratio": 1.816,
+   "slow_ratio_db": 1.79,
+   "slow_ratio_gated": true,
+   "chars": 103,
+   "cpsNormal": 16.57,
+   "cpsSlow": 9.3,
+   "stagedGoverning": 1.811,
+   "stagedFullClip": 1.782,
+   "sourceToStagedDelta": -0.005,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.9717,
+    "speechBody20pctSlow": 10.7818,
+    "speechBodyRatio20pct": 1.8055,
+    "sustainedOnset5pctNormal": 6.07,
+    "sustainedOnset5pctSlow": 11.03,
+    "sustainedOnset5pctRatio": 1.8171
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.813,
+   "mp3FullClip": 1.815,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.06,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.06,
+     17.66
+    ],
+    "windowRatios": [
+     0.975,
+     0.993,
+     0.973
+    ],
+    "spread": 0.0197,
+    "quietRuns": 64
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.813,
+   "headroomToCeiling": 0.187,
+   "nearCeiling": false
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "es-b2-day20-s09",
+   "es": "La misma noticia contada por dos medios parece dos historias distintas, y sin embargo las dos pueden ser ciertas.",
+   "ar": "الخبر نفسه يرويه وسيطان فيبدو قصتين مختلفتين، ومع ذلك قد يكون كلاهما صحيحًا.",
+   "bytes": 241005,
+   "start_sec": 243.795,
+   "speech_end_sec": 269.533,
+   "cue_start_sec": 243.795,
+   "cue_end_sec": 273.833,
+   "line_audio_start_sec": 243.795,
+   "tail_after_sec": 4.45,
+   "slowRatioFullTake": 1.781,
+   "slowRatioGate": 1.793,
+   "slowRatioGateDb": 1.789,
+   "take1_start_sec": 243.795,
+   "take1_end_sec": 250.312,
+   "take2_start_sec": 250.812,
+   "take2_end_sec": 262.421,
+   "take3_start_sec": 262.921,
+   "take3_end_sec": 269.533,
+   "slow_ratio": 1.793,
+   "slow_ratio_db": 1.789,
+   "slow_ratio_gated": true,
+   "chars": 113,
+   "cpsNormal": 17.34,
+   "cpsSlow": 9.73,
+   "stagedGoverning": 1.853,
+   "stagedFullClip": 1.781,
+   "sourceToStagedDelta": 0.06,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 6.1772,
+    "speechBody20pctSlow": 11.1459,
+    "speechBodyRatio20pct": 1.8044,
+    "sustainedOnset5pctNormal": 6.26,
+    "sustainedOnset5pctSlow": 11.25,
+    "sustainedOnset5pctRatio": 1.7971
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.792,
+   "mp3FullClip": 1.736,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.01,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.45,
+     18.56
+    ],
+    "windowRatios": [
+     0.99,
+     0.965,
+     0.962
+    ],
+    "spread": 0.0278,
+    "quietRuns": 44
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.853,
+   "headroomToCeiling": 0.147,
+   "nearCeiling": false
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "es-b2-day20-s10",
+   "es": "Leer entre líneas no es desconfiar de todo, es saber qué preguntas hacerle al texto que tenemos delante.",
+   "ar": "القراءة بين السطور ليست شكًّا في كل شيء، بل معرفة الأسئلة التي نسألها للنص الذي أمامنا.",
+   "bytes": 192621,
+   "start_sec": 273.983,
+   "speech_end_sec": 297.809,
+   "cue_start_sec": 273.983,
+   "cue_end_sec": 297.959,
+   "line_audio_start_sec": 273.983,
+   "tail_after_sec": 0.0,
+   "slowRatioFullTake": 1.574,
+   "slowRatioGate": 1.596,
+   "slowRatioGateDb": 1.58,
+   "take1_start_sec": 273.983,
+   "take1_end_sec": 280.365,
+   "take2_start_sec": 280.865,
+   "take2_end_sec": 290.911,
+   "take3_start_sec": 291.411,
+   "take3_end_sec": 297.809,
+   "slow_ratio": 1.596,
+   "slow_ratio_db": 1.58,
+   "slow_ratio_gated": true,
+   "chars": 104,
+   "cpsNormal": 16.3,
+   "cpsSlow": 10.35,
+   "stagedGoverning": 1.65,
+   "stagedFullClip": 1.574,
+   "sourceToStagedDelta": 0.054,
+   "diagnostics": {
+    "note": "diagnostic only, never a gate: the governing figure is stagedGoverning, the 5%-of-peak audible span at the manifest take offsets",
+    "speechBody20pctNormal": 5.8776,
+    "speechBody20pctSlow": 9.5795,
+    "speechBodyRatio20pct": 1.6298,
+    "sustainedOnset5pctNormal": 6.01,
+    "sustainedOnset5pctSlow": 9.68,
+    "sustainedOnset5pctRatio": 1.6106
+   },
+   "stagedMethodRef": "methods.stagedGoverning",
+   "mp3Governing": 1.605,
+   "mp3FullClip": 1.612,
+   "mp3CrossCheck": "ok",
+   "mp3Diagnostics": {
+    "admissiblePairs": 1,
+    "firstAudibleSec": 0.31,
+    "chosenCutsSecRelativeToFirstAudible": [
+     6.0,
+     16.54
+    ],
+    "windowRatios": [
+     0.94,
+     0.963,
+     0.986
+    ],
+    "spread": 0.0461,
+    "quietRuns": 49
+   },
+   "mp3MethodRef": "methods.mp3CrossCheck",
+   "highestReading": 1.65,
+   "headroomToCeiling": 0.35,
+   "nearCeiling": false
+  }
+ ],
+ "replacements": [],
+ "tailFade": {
+  "outroEndSec": 319.424,
+  "fadeStartSec": 319.424,
+  "fadeEndSec": 320.437,
+  "fadeSpanSec": 1.013,
+  "trueSilenceSec": 0.5,
+  "audioEndSec": 320.937,
+  "pcmLastNonZeroSampleSec": 320.426,
+  "note": "the bed-only region after the final outro clip is ramped linearly to zero and the last 0.50 s of the PCM is held at exactly zero; the video is copied untouched and the audio re-encoded from this PCM in all three renditions",
+  "trimToVideo": "PCM trimmed from 320.974 s to 320.937 s so the decoded audio ends at or before the video end at 320.967 s",
+  "videoEndSec": 320.966667
+ },
+ "packRecord": {
+  "note": "the exact inputs this day was built from",
+  "packPath": "/downloads/b2-day20-w.tar-1c1d8bae.gz",
+  "packSha256": "a41052c4ec5aa6a0c41386e03e75776dbda323869215f07012c75bf47cfd9d22",
+  "packBytes": 11293522,
+  "sourcePackSha256": "a41052c4ec5aa6a0c41386e03e75776dbda323869215f07012c75bf47cfd9d22",
+  "timelinePath": "jobs/day20/segmeta.json",
+  "timelineSha256": "36275560a8903043265f54e856b0550dbaa176de550bc0a7d34acad65f7587ca",
+  "timelineSamples": 14154943,
+  "timelineSampleRate": 44100,
+  "timelineSeconds": 320.974,
+  "installedTakes": [],
+  "tailFade": {
+   "see": "manifest.tailFade"
+  },
+  "derivedRenditionEditList": {
+   "note": "the 720 and 480 were re-muxed with the video timestamp shifted by -0.022005 s to remove the empty edit that delayed their picture against the audio; content unchanged, verified by comparing decoded frames at 60, 100 and 200 s against the 1080 (mean abs difference 0.27-0.30 of 255, i.e. scaling noise only) and by unchanged frame counts"
+  }
+ },
+ "sourceToStagedDeltaNote": "diagnostic only: staged 1080 audible-span ratio minus the final-pack source wav audible-span ratio, both the 5%-of-peak measurement. Not the mp3 cross-check and not either full-clip figure. The staged 1080 figure at the manifest take offsets still governs; the sign and size of this shift are not predictable from the shipped audio.",
+ "replacementsNote": "takes replaced after the pack was issued: line, what it read before, what it reads now, and why. An empty list means the day shipped with its pack takes.",
+ "methods": {
+  "stagedGoverning": "decode the staged 1080 audio to mono 44.1 kHz; slice the normal take from take1_start_sec to take1_end_sec and the slow take from take2_start_sec to take2_end_sec; for each slice peak-normalise to 0.9, trim to the first and last sample above 0.01 keeping 10 ms before and 50 ms after, then take the span between the first and last sample above 5% of that slice peak; stagedGoverning is slow span over normal span. stagedFullClip is the same two windows by duration, (take2_end_sec - take2_start_sec) / (take1_end_sec - take1_start_sec), with no trimming and no normalisation. This is the governing gate, band 1.15-2.00 inclusive. stagedFullClip is a DURATION ratio that does not govern: it is the ratio of the two trimmed clip durations at the manifest take windows (timeline basis), and it differs from the audible-span figure by however much silence each take window carries and can fall either side of it, so the two are never presented as if they should agree. A duration ratio taken on the untrimmed wav files instead (10.760 s over 6.040 s on day 17 s01 = 1.7815 against 10.411 over 5.485 = 1.8982 on the trimmed clips) is a different denominator and is never quoted without naming its basis.",
+  "mp3CrossCheck": "decode the shipped line mp3 to mono 44.1 kHz, RMS in 10 ms frames, audible extent from the first to the last frame above -40 dBFS, candidate cuts at every ordered pair of sub--40 dBFS runs inside it, keep pairs leaving three blocks of at least 0.5 s whose duration over its manifest take window is 0.85-1.02, take the smallest spread; governing is the 5%-of-peak span ratio on the chosen blocks, full clip their duration ratio. Evidence that the three expected takes are present, not a gate: its block edges are the frame-level quiet points, not the manifest windows, so it can differ from the staged figure by 0.05-0.08 where the takes differ in lead and tail silence, and the direction of that difference is not predictable from the shipped audio. Per line, mp3Diagnostics records the admissible-pair count, the chosen cuts relative to the first audible frame, the window ratios and the spread. mp3FullClip is a duration ratio that does not govern and is never a second gate.",
+  "dryTakeCrossCheck": "mp3Governing and mp3FullClip are a DRY-TAKE CROSS-CHECK on the shipped line mp3. It tracks the source wav, not the staged mix, so it is not a second measurement of the staged audio and the two are never averaged. The staged 1080 audible-span ratio alone governs acceptance. Per line, headroomToCeiling is 2.00 minus the higher of the staged and dry-take readings, and nearCeiling is true when that higher reading is 1.92 or above (within 0.08 of the ceiling)."
+ },
+ "methodNotes": {
+  "whySustainedOnsetExists": "on day 19 s01 the normal take window carries a 10 ms onset transient. At a threshold of 5.4 percent of peak instead of 5 that transient drops out and the staged ratio rises from 1.904 to 2.003, which is over the ceiling. The line sits close enough to the ceiling that a small threshold change moves it across, which is what the sustained-onset diagnostic in lines[].diagnostics is for: it shows whether a marginal figure depends on a brief transient rather than on the speech body. Neither diagnostic gates anything; the governing figure remains the 5 percent staged audible span at the manifest take offsets.",
+  "headDifferenceExplanation": "where a staged head figure differs from the dry take, the heads themselves agree within 0.3 ms; the difference comes from the dry normal take being cut while content is still above threshold, not from the music bed"
+ },
+ "editListCheck": {
+  "note": "first video presentation timestamp minus the audio start, per rendition; a derived rendition must not start its picture after its audio, which is what an empty edit before the video track does",
+  "renditions": {
+   "1080.mp4": {
+    "videoStartSec": 0.0,
+    "audioStartSec": 0.0,
+    "deltaMs": 0.0
+   },
+   "720.mp4": {
+    "videoStartSec": 0.0,
+    "audioStartSec": 0.0,
+    "deltaMs": 0.0
+   },
+   "480.mp4": {
+    "videoStartSec": 0.0,
+    "audioStartSec": 0.0,
+    "deltaMs": 0.0
+   }
+  }
+ },
+ "frameCheck": {
+  "expectedFrames": 9629,
+  "expectedFramesBasis": "the decoded frame count of the 1080, which is the source video copied through to the 720 and 480; not the audio timeline length",
+  "timelineSec": 320.974,
+  "timelineSecLabel": "rendered timeline length, recorded separately and not a frame expectation",
+  "fps": 30,
+  "renditions": {
+   "1080.mp4": 9629,
+   "720.mp4": 9629,
+   "480.mp4": 9629
+  },
+  "pass": true
+ },
+ "measuredStreams": {
+  "1080.mp4": {
+   "frames": 9629,
+   "videoSec": 320.966667,
+   "audioSec": 320.936009,
+   "bytes": 32126060
+  },
+  "720.mp4": {
+   "frames": 9629,
+   "videoSec": 320.966667,
+   "audioSec": 320.936009,
+   "bytes": 19905195
+  },
+  "480.mp4": {
+   "frames": 9629,
+   "videoSec": 320.966667,
+   "audioSec": 320.936009,
+   "bytes": 13008389
+  }
+ },
+ "audio": {
+  "gainAppliedDb": -1.3,
+  "gainMethod": "ebur128 integrated on mix44.pcm, gain = round(-17.3 - integrated, 2), applied once on PCM, no second pass; refused if the computed gain leaves +-6 dB",
+  "mixIntegratedBeforeGainLufs": -16.0,
+  "mixTruePeakBeforeGainDbtp": -0.5,
+  "targetLufs": -17.3,
+  "targetLufsNote": "the gain is computed so the mix integrates to -17.3 LUFS before delivery normalisation; the delivered renditions then measure about -17.35 to -17.45, inside the -17.2 delivery target with true peak at or below -0.2 dBTP",
+  "renditions": {
+   "1080.mp4": {
+    "lufs": -17.42,
+    "truePeakDbtp": -1.74,
+    "lra": 6.5,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "720.mp4": {
+    "lufs": -17.44,
+    "truePeakDbtp": -1.77,
+    "lra": 6.6,
+    "fullScaleSamples": 0,
+    "pass": true
+   },
+   "480.mp4": {
+    "lufs": -17.43,
+    "truePeakDbtp": -1.59,
+    "lra": 6.5,
+    "fullScaleSamples": 0,
+    "pass": true
+   }
+  },
+  "truePeakGate": "every rendition at or below -0.2 dBTP"
+ },
+ "renditions": {
+  "1080.mp4": {
+   "joinedSha256": "e56ba579e777122fbb30231fa26ff1c98a9819e61cf87701b4dc7641b0ef512f",
+   "joinedBytes": 32126060,
+   "parts": [
+    "1080.mp4.part01",
+    "1080.mp4.part02"
+   ],
+   "partBytes": [
+    24000000,
+    8126060
+   ]
+  },
+  "720.mp4": {
+   "joinedSha256": "22cb4ce4e46b6711bfd20f524fbbcb85840622f6dd5499cbe06b90713579faad",
+   "joinedBytes": 19905195,
+   "parts": [
+    "720.mp4.part01"
+   ],
+   "partBytes": [
+    19905195
+   ]
+  },
+  "480.mp4": {
+   "joinedSha256": "7455d3eca5dabe6725d08fcf39f9d17556006edef518458866497610d0faebf2",
+   "joinedBytes": 13008389,
+   "parts": [
+    "480.mp4.part01"
+   ],
+   "partBytes": [
+    13008389
+   ]
+  }
+ }
+}
